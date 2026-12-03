@@ -40,3 +40,18 @@ footer { padding: 0.3rem 1rem; font-size: 0.75rem; background: #131a33; color: #
 .stories strong { color: #c8aa6e; margin-right: 0.4rem; }
 .stories a { color: #7fb8ff; margin-right: 0.8rem; white-space: nowrap; }
 .stories a:hover { color: #c8aa6e; }
+.place-icon { background: none; border: none; }
+.place-icon .ring {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  border: 4px solid #c8aa6e;
+  border-radius: 50%;
+  background: #0b1020;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.place-icon img { width: 78%; height: 78%; object-fit: contain; }
+.place-icon.dim { opacity: 0.45; }

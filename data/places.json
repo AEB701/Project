@@ -1,6 +1,7 @@
 [
     {
         "name":  "Demacia",
+    "icon": "images/symbols/demacia.png",
         "x":  430,
         "y":  360,
         "story":  "A proud kingdom in the west. It fears magic and values order and honor.",
@@ -24,6 +25,7 @@
     },
     {
         "name":  "Noxus",
+    "icon": "images/symbols/noxus.png",
         "x":  800,
         "y":  310,
         "story":  "A strong empire that rewards power, no matter where you were born.",
@@ -52,6 +54,7 @@
     },
     {
         "name":  "Freljord",
+    "icon": "images/symbols/freljord.png",
         "x":  450,
         "y":  170,
         "story":  "A cold northern land of tribes that fight to survive.",
@@ -76,6 +79,7 @@
     },
     {
         "name":  "Piltover",
+    "icon": "images/symbols/piltover_crest.png",
         "x":  1040,
         "y":  395,
         "story":  "A rich city of invention. Its people build new tools with magic and science.",
@@ -92,6 +96,7 @@
     },
     {
         "name":  "Zaun",
+    "icon": "images/symbols/zaun_crest.png",
         "x":  1030,
         "y":  435,
         "story":  "The dark city under Piltover. It is full of strange chemicals and inventors.",
@@ -114,6 +119,7 @@
     },
     {
         "name":  "Ionia",
+    "icon": "images/symbols/ionia.png",
         "x":  1150,
         "y":  160,
         "story":  "A chain of islands in the east. Its people live close to nature and spirits.",
@@ -145,6 +151,7 @@
     },
     {
         "name":  "Shurima",
+    "icon": "images/symbols/shurima.png",
         "x":  800,
         "y":  680,
         "story":  "A fallen desert empire. Old ruins hide its lost power.",
@@ -167,6 +174,7 @@
     },
     {
         "name":  "Bilgewater",
+    "icon": "images/symbols/bilgewater.png",
         "x":  1195,
         "y":  515,
         "story":  "A port of pirates and sea monsters. Anything can be bought or stolen here.",
@@ -186,6 +194,7 @@
     },
     {
         "name":  "Shadow Isles",
+    "icon": "images/symbols/shadowisles.png",
         "x":  1405,
         "y":  680,
         "story":  "Islands hidden in a deadly mist. Ghosts and the dead walk there.",
@@ -206,6 +215,7 @@
     },
     {
         "name":  "Targon",
+    "icon": "images/symbols/targon.png",
         "x":  640,
         "y":  720,
         "story":  "A huge mountain that touches the sky. Its people look to the stars.",
@@ -222,6 +232,7 @@
     },
     {
         "name":  "Ixtal",
+    "icon": "images/symbols/ixtal.png",
         "x":  1050,
         "y":  590,
         "story":  "A hidden jungle land. Its people command the elements.",
@@ -238,6 +249,7 @@
     },
     {
         "name":  "Bandle City",
+    "icon": "images/symbols/bandlecity.png",
         "x":  270,
         "y":  515,
         "story":  "Home of the yordles. It hides from the world and is hard to find.",
@@ -282,6 +294,7 @@
     },
     {
         "name":  "The Void (Icathia)",
+    "icon": "images/symbols/void.png",
         "x":  1015,
         "y":  815,
         "story":  "A dark place outside the world. Its monsters want to eat everything.",
@@ -300,6 +313,7 @@
     },
     {
         "name":  "Wanderers",
+    "icon": "images/symbols/runeterra.png",
         "x":  700,
         "y":  450,
         "story":  "Champions with no fixed home. They travel, hunt or hide, so this pin moves every time you load the page.",

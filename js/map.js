@@ -109,14 +109,18 @@ function drawMarkers() {
       here.some((c) => c.toLowerCase().includes(q));
     if (!match) return;
     const color = STATE_COLORS[status.state] || STATE_COLORS.normal;
-    const marker = L.circleMarker(toLatLng(place.x, place.y), {
-      radius: here.length ? 12 : 8,
-      color: "#000",
-      weight: 2,
-      fillColor: color,
-      // Places with nobody in this event are dimmed.
-      fillOpacity: here.length ? 0.95 : 0.35,
-    }).addTo(map);
+    // Each place shows its own symbol. The ring colour shows its state.
+    // Places with nobody in this event are smaller and dimmed.
+    const size = here.length ? 44 : 32;
+    const icon = L.divIcon({
+      className: "place-icon" + (here.length ? "" : " dim"),
+      html:
+        '<div class="ring" style="border-color:' + color + '">' +
+        '<img src="' + (place.icon || "") + '" alt="' + place.name + '"></div>',
+      iconSize: [size, size],
+      iconAnchor: [size / 2, size / 2],
+    });
+    const marker = L.marker(toLatLng(place.x, place.y), { icon }).addTo(map);
     marker.bindTooltip(
       place.name +
         " (" + here.length + " in this event)" +
