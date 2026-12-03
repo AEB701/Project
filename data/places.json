@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Demacia",
+    "x": 300,
+    "y": 250,
+    "story": "A proud kingdom in the west. It fears magic and values order and honor.",
+    "champions": ["Garen", "Lux"]
+  },
+  {
+    "name": "Noxus",
+    "x": 650,
+    "y": 300,
+    "story": "A strong empire that rewards power, no matter where you were born.",
+    "champions": ["Darius", "Swain"]
+  },
+  {
+    "name": "Freljord",
+    "x": 600,
+    "y": 650,
+    "story": "A cold northern land of tribes that fight to survive.",
+    "champions": ["Ashe", "Sejuani"]
+  },
+  {
+    "name": "Piltover",
+    "x": 800,
+    "y": 450,
+    "story": "A rich city of invention. Its people build new tools with magic and science.",
+    "champions": ["Caitlyn", "Jayce"]
+  },
+  {
+    "name": "Shurima",
+    "x": 500,
+    "y": 100,
+    "story": "A fallen desert empire. Old ruins hide its lost power.",
+    "champions": ["Azir", "Sivir"]
+  }
+]

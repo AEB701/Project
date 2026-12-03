@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800">
+  <rect width="1000" height="800" fill="#1b2a4a"/>
+  <path d="M120 300 Q150 150 350 140 Q600 60 800 200 Q900 350 850 550 Q750 750 500 740 Q250 730 150 560 Z" fill="#3d5a3a" stroke="#c8aa6e" stroke-width="4"/>
+  <text x="500" y="780" fill="#c8aa6e" font-size="24" text-anchor="middle" font-family="sans-serif">Placeholder map: replace with your own Runeterra image</text>
+</svg>
