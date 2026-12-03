@@ -28,7 +28,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Targon"
     },
     {
         "label":  "Titan War · about 9000 BN",
@@ -52,7 +53,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Ionia"
     },
     {
         "label":  "War of the Three Sisters · about 8000 BN",
@@ -120,7 +122,34 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Freljord"
+    },
+    {
+        "label":  "War of the Three Sisters - about 8000 BN",
+        "title":  "Ivern sails to the First Lands",
+        "text":  "Ivern the Cruel, a Freljord raider, sails to the First Lands to stop the Three Sisters. He fights the Vastaya at the God-Willow and is turned into the sapling of the next one.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Ivern"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "War of the Three Sisters (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:War_of_the_Three_Sisters"
+                        }
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Ivern",
+                          "from":  "Freljord",
+                          "to":  "Ionia"
+                      }
+                  ],
+        "where":  "Ionia"
     },
     {
         "label":  "Westward Migration · 6000 to 5000 BN",
@@ -144,7 +173,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  null
     },
     {
         "label":  "Golden Age of Shurima · 5000 to 2500 BN",
@@ -184,7 +214,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Shurima"
     },
     {
         "label":  "Rebellion of Icathia · 2500 to 2000 BN",
@@ -233,7 +264,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "The Void (Icathia)"
     },
     {
         "label":  "Fall of Shurima · 2000 BN",
@@ -275,7 +307,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Shurima"
     },
     {
         "label":  "Great Darkin War · 2000 to 550 BN",
@@ -311,7 +344,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Shurima"
     },
     {
         "label":  "Great Darkin War · 600 to 550 BN",
@@ -339,7 +373,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  null
     },
     {
         "label":  "Great Darkin War · 600 to 550 BN",
@@ -384,7 +419,8 @@
                           "from":  "Shurima",
                           "to":  "Ionia"
                       }
-                  ]
+                  ],
+        "where":  "Ionia"
     },
     {
         "label":  "Great Darkin War · 550 BN",
@@ -423,7 +459,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Targon"
     },
     {
         "label":  "Reign of the Iron Revenant · 400 to 100 BN",
@@ -455,7 +492,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Noxus"
     },
     {
         "label":  "Ruination of Helia · 25 BN",
@@ -514,7 +552,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Shadow Isles"
     },
     {
         "label":  "Rune Wars · 25 to 13 BN",
@@ -538,7 +577,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Noxus"
     },
     {
         "label":  "Rune Wars · 13 BN",
@@ -569,7 +609,30 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Rune Wars - 13 to 3 BN",
+        "title":  "Ryze vows to guard the World Runes",
+        "text":  "Ryze tries to hide the World Runes. When his master Tyrus tries to use two of them, Ryze kills him and vows to protect the Runes from misuse.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Ryze"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Rune Wars (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Rune_Wars"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
     },
     {
         "label":  "Rune Wars · 13 to 3 BN",
@@ -593,7 +656,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Ixtal"
     },
     {
         "label":  "Rune Wars · 13 to 3 BN",
@@ -629,7 +693,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Targon"
     },
     {
         "label":  "Rune Wars · 13 to 3 BN",
@@ -676,7 +741,8 @@
                           "from":  "Bandle City",
                           "to":  "Demacia"
                       }
-                  ]
+                  ],
+        "where":  "Demacia"
     },
     {
         "label":  "Rune Wars · 13 to 3 BN",
@@ -703,7 +769,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  null
     },
     {
         "label":  "Resurgence of Civilizations · 0 AN",
@@ -730,7 +797,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Noxus"
     },
     {
         "label":  "Resurgence of Civilizations · 0 to 292 AN",
@@ -754,7 +822,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Ionia"
     },
     {
         "label":  "Resurgence of Civilizations · 0 to 97 AN",
@@ -787,7 +856,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Demacia"
     },
     {
         "label":  "Resurgence of Civilizations · about 97 AN",
@@ -827,7 +897,8 @@
                           "from":  "Demacia",
                           "to":  "Targon"
                       }
-                  ]
+                  ],
+        "where":  "Demacia"
     },
     {
         "label":  "Resurgence of Civilizations · about 97 AN",
@@ -851,7 +922,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Demacia"
     },
     {
         "label":  "Resurgence of Civilizations · 292 AN",
@@ -875,7 +947,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Demacia"
     },
     {
         "label":  "Resurgence of Civilizations · 292 to 349 AN",
@@ -903,7 +976,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Demacia"
     },
     {
         "label":  "Resurgence of Civilizations · 349 AN",
@@ -927,7 +1001,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Noxus"
     },
     {
         "label":  "Resurgence of Civilizations · 498 AN",
@@ -951,7 +1026,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Shurima"
     },
     {
         "label":  "Resurgence of Civilizations · 772 AN",
@@ -982,7 +1058,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Zaun"
     },
     {
         "label":  "Resurgence of Civilizations · 787 AN",
@@ -1009,7 +1086,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Bilgewater"
     },
     {
         "label":  "Resurgence of Civilizations · 789 AN",
@@ -1040,7 +1118,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Piltover"
     },
     {
         "label":  "First Demacian-Noxian War · 892 to 895 AN",
@@ -1081,7 +1160,8 @@
                           "from":  "Noxus",
                           "to":  "Demacia"
                       }
-                  ]
+                  ],
+        "where":  "Demacia"
     },
     {
         "label":  "First Demacian-Noxian War · 895 to 942 AN",
@@ -1116,7 +1196,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  null
     },
     {
         "label":  "Recent History · about 945 to 978 AN",
@@ -1140,7 +1221,76 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Noxus"
+    },
+    {
+        "label":  "Recent History - 977 AN",
+        "title":  "Darius fights in the Freljord",
+        "text":  "Boram Darkwill recalls his generals to prepare for Ionia. Only General Darius stays to lead the Noxian war in the Freljord.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Darius"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Noxian Invasion of Ionia (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Noxian_Invasion_of_Ionia"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Freljord"
+    },
+    {
+        "label":  "Era of Hextech - 977 AN",
+        "title":  "The Day of Ash",
+        "text":  "Zaun rebels Vander and Silco rise up against the Enforcers on the Bridge of Progress. The Enforcers crush the uprising. Vander later takes in two orphans, Vi and Powder, who becomes Jinx.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Vi",
+                          "Jinx"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Era of Hextech (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Era_of_Hextech"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Zaun"
+    },
+    {
+        "label":  "Fall of the Reaver King - 978 AN",
+        "title":  "Sarah Fortune is shot by Gangplank",
+        "text":  "Gangplank refuses to pay gunsmith Abigale Fortune and kills her. He shoots her young daughter Sarah and leaves them to burn. Sarah lives and swears revenge.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Miss Fortune",
+                          "Gangplank"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Fall of the Reaver King (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Fall_of_the_Reaver_King"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
     },
     {
         "label":  "Recent History · 978 AN",
@@ -1162,7 +1312,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Noxus"
     },
     {
         "label":  "Recent History · 981 AN",
@@ -1186,7 +1337,31 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Noxus"
+    },
+    {
+        "label":  "Fall of the Reaver King - about 981 AN",
+        "title":  "Graves is jailed after a Piltover heist",
+        "text":  "Malcolm Graves and Tobias Felix are chased by Enforcers after a heist. Graves is captured, and Tobias flees and later becomes Twisted Fate.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Graves",
+                          "Twisted Fate"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Fall of the Reaver King (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Fall_of_the_Reaver_King"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Piltover"
     },
     {
         "label":  "Recent History · 982 to 989 AN",
@@ -1231,7 +1406,106 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Piltover"
+    },
+    {
+        "label":  "Era of Hextech - 982 AN",
+        "title":  "Jayce and Viktor invent hextech",
+        "text":  "Jayce is expelled from the Academy for illegal experiments. Viktor helps him finish them, and Mel Medarda and the Council back their work.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Jayce",
+                          "Viktor",
+                          "Mel"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Era of Hextech (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Era_of_Hextech"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Piltover"
+    },
+    {
+        "label":  "Era of Hextech - 982 AN",
+        "title":  "Vander is kidnapped and Powder builds a bomb",
+        "text":  "Silco has Singed make shimmer and kidnaps Vander. Powder builds a bomb from hexite and blows up Silco\u0027s hideout. The blast kills her foster siblings. Vi leaves her and is sent to Stillwater Hold.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Jinx",
+                          "Vi",
+                          "Singed"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Era of Hextech (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Era_of_Hextech"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Zaun"
+    },
+    {
+        "label":  "Era of Hextech - 983 to 988 AN",
+        "title":  "Silco rises and Ekko founds the Firelights",
+        "text":  "Silco becomes leader of the Chem-Barons. Powder, now Jinx, becomes his trusted henchman. Her childhood friend Ekko founds the Firelights to fight him.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Jinx",
+                          "Ekko"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Era of Hextech (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Era_of_Hextech"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Zaun"
+    },
+    {
+        "label":  "Era of Hextech - 983 to 988 AN",
+        "title":  "Singed turns Vander into Warwick",
+        "text":  "After a trip to Ionia, Singed experiments on Vander\u0027s body with chemtech implants and murk wolf DNA until he becomes Warwick.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Singed",
+                          "Warwick"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Era of Hextech (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Era_of_Hextech"
+                        }
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Singed",
+                          "from":  "Ionia",
+                          "to":  "Zaun"
+                      }
+                  ],
+        "where":  "Zaun"
     },
     {
         "label":  "Recent History · 984 to 989 AN",
@@ -1265,7 +1539,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Freljord"
     },
     {
         "label":  "Recent History · 984 to 989 AN",
@@ -1325,7 +1600,123 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Ionia"
+    },
+    {
+        "label":  "Noxian Invasion of Ionia - 984 AN",
+        "title":  "Irelia\u0027s village falls",
+        "text":  "Noxian forces under Admiral Duqual destroy Irelia\u0027s village. As she runs, Irelia wakes her family\u0027s ancient dance and uses it to defend herself.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Irelia"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Noxian Invasion of Ionia (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Noxian_Invasion_of_Ionia"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Ionia"
+    },
+    {
+        "label":  "Noxian Invasion of Ionia - 984 AN",
+        "title":  "Yasuo and Yone join the war",
+        "text":  "The sword school of Yasuo and Yone joins the war. Yone fights with the others while Yasuo is ordered to stay and guard Elder Souma.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Yasuo",
+                          "Yone"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Noxian Invasion of Ionia (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Noxian_Invasion_of_Ionia"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Ionia"
+    },
+    {
+        "label":  "Noxian Invasion of Ionia - 984 AN",
+        "title":  "Master Yi leaves his village to fight",
+        "text":  "The Wuju style was kept secret. A young Master Yi cannot watch his homeland be invaded and leaves to fight, and his fellow disciples follow.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Master Yi"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Noxian Invasion of Ionia (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Noxian_Invasion_of_Ionia"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Ionia"
+    },
+    {
+        "label":  "Noxian Invasion of Ionia - 984 AN",
+        "title":  "Karma destroys a Noxian frigate",
+        "text":  "Darha, the current Karma, preaches peace until too many die. Guided by the spirit of Ionia, she destroys a whole frigate with her divine power.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Karma"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Noxian Invasion of Ionia (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Noxian_Invasion_of_Ionia"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Ionia"
+    },
+    {
+        "label":  "Noxian Invasion of Ionia - 985 AN",
+        "title":  "Sona escapes Ionia",
+        "text":  "The monks of Galrin send their orphans, including Sona, out on one of the last ships before the Noxian blockade. After months at sea they reach Demacia, and the Buvelle family takes Sona in.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Sona"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Noxian Invasion of Ionia (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Noxian_Invasion_of_Ionia"
+                        }
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Sona",
+                          "from":  "Ionia",
+                          "to":  "Demacia"
+                      }
+                  ],
+        "where":  "Demacia"
     },
     {
         "label":  "Recent History · 989 to 991 AN",
@@ -1361,7 +1752,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Noxus"
     },
     {
         "label":  "Recent History · 989 to 991 AN",
@@ -1420,7 +1812,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Shurima"
     },
     {
         "label":  "Recent History · 990 AN",
@@ -1448,7 +1841,8 @@
                           "from":  "Ionia",
                           "to":  "Shurima"
                       }
-                  ]
+                  ],
+        "where":  "Shurima"
     },
     {
         "label":  "Recent History · 990 AN",
@@ -1493,7 +1887,8 @@
                           "from":  "Noxus",
                           "to":  "Ionia"
                       }
-                  ]
+                  ],
+        "where":  "Ionia"
     },
     {
         "label":  "Recent History · 990 AN",
@@ -1539,7 +1934,76 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Demacia"
+    },
+    {
+        "label":  "Rescue of the Demacian Prince - 990 AN",
+        "title":  "Shyvana flees into the Demacian wilds",
+        "text":  "Shyvana wanders into her mother Yvva\u0027s land. Yvva burns down her adoptive father\u0027s home, and Shyvana runs into the wilds of Demacia. She later helps the ranger Quinn fight Yvva.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Shyvana",
+                          "Quinn"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Rescue of the Demacian Prince (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Rescue_of_the_Demacian_Prince"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Demacia"
+    },
+    {
+        "label":  "Rescue of the Demacian Prince - 990 AN",
+        "title":  "Jarvan IV is shot down in the Argent Mountains",
+        "text":  "Prince Jarvan IV sets up an outpost in the Argent Mountains to prove himself. Noxian artillery shoots his riders down and he flees alone on foot.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Jarvan IV"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Rescue of the Demacian Prince (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Rescue_of_the_Demacian_Prince"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Demacia"
+    },
+    {
+        "label":  "Rescue of the Demacian Prince - 990 AN",
+        "title":  "Shyvana saves Jarvan IV and fights Yvva",
+        "text":  "Shyvana finds the exhausted prince and drives off the Noxians. At Castle Wrenwall she fights her mother Yvva in the sky and kills her. Jarvan promises her a place at his side.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Shyvana",
+                          "Jarvan IV"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Rescue of the Demacian Prince (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Rescue_of_the_Demacian_Prince"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Demacia"
     },
     {
         "label":  "Recent History · 990 AN",
@@ -1571,7 +2035,32 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Demacia"
+    },
+    {
+        "label":  "Return of the Ruined King - 991 AN",
+        "title":  "Senna and Lucian meet Thresh",
+        "text":  "Senna and Lucian search a forgotten vault for a cure to her curse. Thresh attacks them, and Senna\u0027s soul is sealed in his lantern.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Senna",
+                          "Lucian",
+                          "Thresh"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Return of the Ruined King (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Return_of_the_Ruined_King"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Shadow Isles"
     },
     {
         "label":  "Recent History · 993 to 994 AN",
@@ -1611,7 +2100,37 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Bilgewater"
+    },
+    {
+        "label":  "Fall of the Reaver King - 993 AN",
+        "title":  "Graves and Twisted Fate fight in Bilgewater",
+        "text":  "Sarah Fortune hires Twisted Fate to steal a dagger from Gangplank, and tips off Graves. They fight through Bilgewater\u0027s docks, are caught by Gangplank, and face execution.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Graves",
+                          "Twisted Fate",
+                          "Miss Fortune",
+                          "Gangplank"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Fall of the Reaver King (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Fall_of_the_Reaver_King"
+                        }
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Graves",
+                          "from":  "Piltover",
+                          "to":  "Bilgewater"
+                      }
+                  ],
+        "where":  "Bilgewater"
     },
     {
         "label":  "Recent History · 995 AN",
@@ -1638,7 +2157,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Noxus"
     },
     {
         "label":  "Recent History · 995 AN",
@@ -1666,7 +2186,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Ixtal"
     },
     {
         "label":  "Recent History · 996 AN onward",
@@ -1717,7 +2238,104 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Demacia"
+    },
+    {
+        "label":  "Great Mage Rebellion - 996 AN",
+        "title":  "Lux meets Sylas",
+        "text":  "Lux finds a hidden Mageseeker prison and meets Sylas. He uses her power to escape, frees the mages, and charges the royal palace. King Jarvan III dies, and Jarvan IV vows to hunt every mage.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Lux",
+                          "Sylas",
+                          "Garen",
+                          "Jarvan IV"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Great Mage Rebellion (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Great_Mage_Rebellion"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Demacia"
+    },
+    {
+        "label":  "Great Mage Rebellion - 996 AN",
+        "title":  "Fiddlesticks stalks the Demacian countryside",
+        "text":  "Fiddlesticks stalks the land near Fossbarrow and kills Demacian soldiers who were sent to catch rebel mages.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Fiddlesticks"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Great Mage Rebellion (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Great_Mage_Rebellion"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Demacia"
+    },
+    {
+        "label":  "Great Mage Rebellion - 996 to 997 AN",
+        "title":  "Garen\u0027s mission to Nockmirch",
+        "text":  "Garen leads the Dauntless Vanguard, with Quinn, to the ally state of Nockmirch. They find a Noxian warhost, fight their way out of Alderburg, and keep the alliance.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Garen",
+                          "Quinn"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Great Mage Rebellion (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Great_Mage_Rebellion"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Demacia"
+    },
+    {
+        "label":  "Great Mage Rebellion - 996 AN",
+        "title":  "Katarina infiltrates the Great City",
+        "text":  "Katarina gets into the Great City of Demacia.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Katarina"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Great Mage Rebellion (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Great_Mage_Rebellion"
+                        }
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Katarina",
+                          "from":  "Noxus",
+                          "to":  "Demacia"
+                      }
+                  ],
+        "where":  "Demacia"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1741,7 +2359,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Ionia"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1770,7 +2389,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Piltover"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1792,7 +2412,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Noxus"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1818,7 +2439,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Noxus"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1842,7 +2464,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Bilgewater"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1870,7 +2493,8 @@
                           "from":  "The Void (Icathia)",
                           "to":  "Shurima"
                       }
-                  ]
+                  ],
+        "where":  "Shurima"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1894,7 +2518,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Targon"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1928,7 +2553,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Ionia"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1954,7 +2580,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Piltover"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1978,7 +2605,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Noxus"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -2005,7 +2633,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Ionia"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -2030,7 +2659,8 @@
                           "from":  "Ionia",
                           "to":  "Noxus"
                       }
-                  ]
+                  ],
+        "where":  "Ionia"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -2061,7 +2691,8 @@
                           "from":  "Ionia",
                           "to":  "Bilgewater"
                       }
-                  ]
+                  ],
+        "where":  "Ionia"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -2085,7 +2716,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Ionia"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -2117,7 +2749,8 @@
                           "from":  "Ionia",
                           "to":  "Piltover"
                       }
-                  ]
+                  ],
+        "where":  "Ionia"
     },
     {
         "label":  "Recent History · 996 AN",
@@ -2163,7 +2796,8 @@
                           "from":  "Piltover",
                           "to":  "Ionia"
                       }
-                  ]
+                  ],
+        "where":  "Piltover"
     },
     {
         "label":  "Recent History · 996 to 997 AN",
@@ -2240,7 +2874,61 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Shadow Isles"
+    },
+    {
+        "label":  "Return of the Ruined King - 996 AN",
+        "title":  "Lucian chases the Harrowing",
+        "text":  "Lucian follows the Black Mist across Runeterra, including the Serpent Delta. He fights Thresh again on the island of Venaru, then learns that his rage is why he keeps failing to save Senna.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Lucian",
+                          "Thresh"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Return of the Ruined King (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Return_of_the_Ruined_King"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  "Bilgewater"
+    },
+    {
+        "label":  "Return of the Ruined King - 997 AN",
+        "title":  "The Sentinels defeat Viego",
+        "text":  "The Sentinels of Light, including Akshan, take the fight to Viego in the Shadow Isles. Senna gives herself to Viego, who completes Isolde\u0027s soul. The Sentinels beat him, and Thresh takes the souls from the Ruination.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Viego",
+                          "Senna",
+                          "Lucian",
+                          "Akshan",
+                          "Thresh"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Return of the Ruined King (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Return_of_the_Ruined_King"
+                        }
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Akshan",
+                          "from":  "Shurima",
+                          "to":  "Shadow Isles"
+                      }
+                  ],
+        "where":  "Shadow Isles"
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2273,7 +2961,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Freljord"
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2297,7 +2986,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Targon"
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2321,7 +3011,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Zaun"
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2358,7 +3049,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Bilgewater"
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2395,7 +3087,8 @@
                           "from":  "Piltover",
                           "to":  "Shurima"
                       }
-                  ]
+                  ],
+        "where":  "Shurima"
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2421,7 +3114,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Piltover"
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2445,7 +3139,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Noxus"
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2472,7 +3167,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Shurima"
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2506,7 +3202,8 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  "Shurima"
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2544,7 +3241,2363 @@
                           "from":  "Shurima",
                           "to":  "The Void (Icathia)"
                       }
-                  ]
+                  ],
+        "where":  "The Void (Icathia)"
+    },
+    {
+        "label":  "Great Mage Rebellion - 997 AN",
+        "title":  "Sylas and the Winter\u0027s Claw face Demacia",
+        "text":  "Sylas and the Winter\u0027s Claw fight Demacia.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Sylas",
+                          "Sejuani",
+                          "Olaf"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Great Mage Rebellion (wiki)",
+                            "url":  "https://wiki.leagueoflegends.com/en-us/Universe:Great_Mage_Rebellion"
+                        }
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Sejuani",
+                          "from":  "Freljord",
+                          "to":  "Demacia"
+                      },
+                      {
+                          "champion":  "Olaf",
+                          "from":  "Freljord",
+                          "to":  "Demacia"
+                      }
+                  ],
+        "where":  "Demacia"
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Tomb of the Troll Boy",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: \u0027\u0027Would you like to hear a bedtime story?\u0027\u0027",
+        "focus":  [
+                      450,
+                      170
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Braum"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Tomb of the Troll Boy",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/braum-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Burial At Sea",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: The sea was mirror-smooth and dark. A pirate’s moon hung low on the horizon as it had for the last six nights. Not so much as a whisper of wind stirred the air, only that damned dirge carried from who knew where. Vion...",
+        "focus":  [
+                      1405,
+                      680
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Karthus"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Burial At Sea",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/karthus-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "A Good Death",
+        "text":  "A short story by Matt Dunn. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Magga was about to die for the fourteenth time. She had bitten into a rotten apple–yet again. Its putrid flesh had, as always, infected her with carrionshade. The actress went through the motions of stumbling to her d...",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Kindred"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "A Good Death",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/kindred-good-death-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Forest for the Trees",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: The battle spilled over like a feast before them. Such delicious life—so many to end, so many to hunt! Wolf paced in the snow while Lamb danced lithely from sword edge to spear tip, the red-blooded butchery never stai...",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Kindred"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Forest for the Trees",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/kindred-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Burden",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: “Truth Bearer, this is why we must retreat to Buhru. We cannot save the paylangi,” the Hierophant said. The heavy-set woman grinned, obviously pleased by the prospect of leaving Bilgewater.",
+        "focus":  [
+                      1195,
+                      515
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Illaoi"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Burden",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/illaoi-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "True Neutral",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: “It was no tempest. It was a spirit,” said the fisherman, still rattled by the shipwreck he’d barely survived two nights ago. The man told of his fishing vessel being sunk by a creature, large as a house and quick as...",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Shen"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "True Neutral",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/shen-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Night’s Work",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Night had always been Diana’s favorite time, even as a child. It had been that way since she was old enough to scramble over the walls of the Solari temple and watch the moon traverse the vault of stars. She looked up...",
+        "focus":  [
+                      640,
+                      720
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Diana"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Night’s Work",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/diana-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Uninvited Guest",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: I look out across the once-verdant field, now scarred and ruined by the toil of battle.",
+        "focus":  [
+                      640,
+                      720
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Taric"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Uninvited Guest",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/taric-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Greed and Tears",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: “The gods were angry, and shook the land. Cracks rent the earth,” said old Khaldun, his crag-featured face lit by firelight. “It was into one of these fissures that a young man ventured. He found an opening; the entra...",
+        "focus":  [
+                      800,
+                      680
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Amumu"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Greed and Tears",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/amumu-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Caravan North",
+        "text":  "A short story by Rayla Heide. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Ojan’s knife whittled the edge of the ironwood into a soft curve. As an eight-year-old, he wasn’t the most practiced craftsman; his wood block was just starting to resemble something round and spiky.",
+        "focus":  [
+                      800,
+                      680
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Rammus"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Caravan North",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/rammus-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "A Quiet Night",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: The fire was crackling away nicely, spreading a warm glow throughout the forest clearing. Tristana lay on her back with her head pillowed on her pack, watching a comet streak across the starlit sky. The winking lights...",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Tristana"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "A Quiet Night",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/tristana-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Strand by Silken Strand",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: The weeks spent on the ocean had made Markus feel dizzy and weak, so he was glad to be back on dry land. The path leading from the basalt shore had a slick, oily quality, making it treacherous underfoot. The crooked t...",
+        "focus":  [
+                      1405,
+                      680
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Elise"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Strand by Silken Strand",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/elise-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "A Matter of Honor",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: The man Fiora was going to kill was named Umberto. He had the look of a man very sure of himself. She watched him talking to four men, so alike they must surely be his brothers. The five of them were cocksure and pree...",
+        "focus":  [
+                      430,
+                      360
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Fiora"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "A Matter of Honor",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/fiora-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "All That Glitters...",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Ancient roots, sinuous trees and thickly-leafed vines clinging to the rocks all but obscured the path through the lush jungle. Three men sweated as they hacked their way onward, driven by hearts filled with greed and...",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Lee Sin"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "All That Glitters...",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/leesin-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Shedding of Skin",
+        "text":  "A short story by Rayla Heide. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Cassiopeia reclined against the crenelated rooftop, and gazed over the winding alleys and crowded streets of Urzeris. A Noxian possession for years, the coastal city still refused to completely embrace its new identit...",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Cassiopeia"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Shedding of Skin",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/cassiopeia-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Voices",
+        "text":  "A short story By Jared Rosen. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Ten great kings took ten great thrones,",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Fiddlesticks"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Voices",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/fiddlesticks-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Do Not Engage",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: H.I.V.E. Incident Report",
+        "focus":  [
+                      1030,
+                      435
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Twitch"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Do Not Engage",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/twitch-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Protection",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: The golden hour between fifth and sixth bell. That’s my favorite time of day. It’s when most people in the Factorywood finish their work shifts. They’re bone tired, but they’re done for the day. Work is behind them. A...",
+        "focus":  [
+                      1030,
+                      435
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Zac"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Protection",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/zac-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Lullaby",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: It had been a weeklong sort of day.",
+        "focus":  [
+                      1030,
+                      435
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Ekko"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Lullaby",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/ekko-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Fieram",
+        "text":  "A short story by Rayla Heide. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Orianna walked through the fairground, empty and still in the evening gloom. Sir Feisterly’s Fantastical Fair opened its gates to delighted crowds of Zaunites but twice a year, and Orianna did not want to miss her cha...",
+        "focus":  [
+                      1040,
+                      395
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Orianna"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Fieram",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/orianna-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Do No Harm",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: It has been while, Mundo thought, stroking the massive purple tongue that hung from his mouth like an executed criminal swinging from gallows, since Mundo made a housecall.",
+        "focus":  [
+                      1030,
+                      435
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Dr. Mundo"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Do No Harm",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/drmundo-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Wedding Crasher",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Jinx hated petticoats.",
+        "focus":  [
+                      1030,
+                      435
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Jinx"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Wedding Crasher",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/jinx-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "If They Run",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: I find her near the Black Lanes, where merchants and thieves do business. Anything is for sale. Everything is stolen. I could kill them all.",
+        "focus":  [
+                      1030,
+                      435
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Warwick"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "If They Run",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/warwick-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Ensemble",
+        "text":  "A short story by Rayla Heide. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: The plump belly of the Rising Howl looms before me, churning with its endless gears and elaborate ironwork. Some say the Howl is named for the wrought iron wolf that cries atop the apex of the hexdraulic descender; ot...",
+        "focus":  [
+                      1030,
+                      435
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Blitzcrank"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Ensemble",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/blitzcrank-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Winged Beast",
+        "text":  "A short story by Rayla Heide. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: The duty of a Demacian. The savagery of a dragon. Her enemies don’t stand a chance.",
+        "focus":  [
+                      430,
+                      360
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Shyvana"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Winged Beast",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/shyvana-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Rules of Survival",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: The Demacian wilds are no place for thieving Noxians, but that’s who Quinn just found.",
+        "focus":  [
+                      430,
+                      360
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Quinn"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Rules of Survival",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/quinn-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Garden of Forgetting",
+        "text":  "A short story by Rayla Heide. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: More than memories are lost in this garden - what will become of Ahri if she surrenders hers?",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Ahri"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Garden of Forgetting",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/ahri-garden-forgetting/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Eduard Santangelo\u0027s Vastaya Field Journal",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Chimeras with human blood? Spiritual magic from an ancient race? In my humble inquiries I have stumbled upon far greater questions...this shall make for quite the chronicle. A best-seller, in fact. “Eduard Santangelo,...",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Ahri",
+                          "Nami",
+                          "Rakan",
+                          "Rengar",
+                          "Wukong",
+                          "Xayah"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Eduard Santangelo\u0027s Vastaya Field Journal",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/vastaya-field-journal/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "A Fair Trade",
+        "text":  "A short story by Rayla Heide. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Ahri walks in disguise, but this fortune-teller has her own secret. What are they both hiding?",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Ahri"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "A Fair Trade",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/ahri-color/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Fast and Dumb",
+        "text":  "A short story by Anthony Burch. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: When a life hangs in the balance, there are two options: slow and smart, or fast and dumb.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Wukong"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Fast and Dumb",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/monkeyking-color/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Prey",
+        "text":  "A short story by Anthony Burch. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: A predator feasting on fear. A hunter without any. Only one will make it out of this alive.",
+        "focus":  [
+                      1050,
+                      590
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Rengar"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Prey",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/rengar-prey/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Ophidian",
+        "text":  "A short story by Anthony Reynolds. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: No, no, that seat’s not taken. Pull up a chair, and sink a few, friend... Though that might be a poor turn o’ phrase, given my history. Heh.",
+        "focus":  [
+                      1195,
+                      515
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Nautilus"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Ophidian",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/nautilus-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Gambler’s Woe",
+        "text":  "A short story by Anthony Reynolds. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: My, that’s quite the haul ye have, there! Won at the tables, was it? Well, here’s to your very good health. Cheers.",
+        "focus":  [
+                      1195,
+                      515
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Tahm Kench"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Gambler’s Woe",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/tahmkench-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "THEN, TEETH",
+        "text":  "A short story by Matt Dunn. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Mazier is sprawled on the rotten planks, waves lapping at stone underneath. Her slowing heartbeat pumps blood into the seawater. She stares, unblinking, at the shanty-dwellings above, and the stars beyond.",
+        "focus":  [
+                      1195,
+                      515
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Pyke"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "THEN, TEETH",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/pyke-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Leaving Weh\u0027le",
+        "text":  "A short story by Michael McCarthy. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: “Ah— Hey! Bo’lii!” I cry out. “Cut me a little deep, don’t you think?”",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Akali"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Leaving Weh\u0027le",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/akali-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Stone Cold",
+        "text":  "A short story by David Slagle. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: I wake up suddenly, like a story that starts in the middle of the action.",
+        "focus":  [
+                      450,
+                      170
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Nunu \u0026 Willump"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Stone Cold",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/nunu-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Lure",
+        "text":  "A short story by Dan Abnett. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Keelo always cried “Surprise!” when he attacked.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Kayn",
+                          "Sona"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Lure",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/the-lure/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The True and Ghastly Tale of the Beast of Boleham Tower",
+        "text":  "A short story by Amanda Jeffrey. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Thunderclouds rolled off the Argent Mountains, promising pyrotechnics, but delivering none.",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Veigar"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The True and Ghastly Tale of the Beast of Boleham Tower",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/veigar-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Human Blood",
+        "text":  "A short story by Meaghan Bowe. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: A loud crack. The stench of grease, smoke, and powder.",
+        "focus":  [
+                      1050,
+                      590
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Nidalee"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Human Blood",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/nidalee-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Monster of Kalduga Outpost",
+        "text":  "A short story by Matt Dunn. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Neeko was familiar with the shapes of humans, and while they had their quirks—socks for instance… why?—they never struck her as particularly strange. Not until the outpost at Kalduga.",
+        "focus":  [
+                      1050,
+                      590
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Neeko"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Monster of Kalduga Outpost",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/neeko-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Halfway Between the Stars and Earth",
+        "text":  "A short story by Katie Chironis. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: It was a perfectly good night for a cup of tea. Chilly, certainly, but clear—as crisp a night as frigid Mount Targon ever got, really. Soraka was expecting a visitor. The snow in the stone kettle had already begun to...",
+        "focus":  [
+                      640,
+                      720
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Soraka"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Halfway Between the Stars and Earth",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/soraka-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Snow Day",
+        "text":  "A short story By Michael Luo. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Snow falls all morning, blanketing the earth in fresh coats of white. One by one, feathery flakes trickle from the sky, gently at first, and then rapidly in unison. Soon, the howling blizzard muffles all sounds save f...",
+        "focus":  [
+                      450,
+                      170
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Gnar"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Snow Day",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/snow-day/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Message on a Blade\u0027s Edge",
+        "text":  "A short story by Michael Yichao. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Echoing footfalls. Cold stone floors.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Katarina"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Message on a Blade\u0027s Edge",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/katarina-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Homecoming",
+        "text":  "A short story by Michael Luo. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Wilted leaves fall from shivering branches, as a gust of wind blows across the mountain slopes. Yi levitates a few inches above the ground, his eyes closed and hands folded, listening to the morning songs of Bahrl jay...",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Master Yi"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Homecoming",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/masteryi-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "What Once Sailed Free",
+        "text":  "A short story by Michael Luo. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: The prisoner stands tall, his ankles chained to a wooden post, his wrists bound together with coarse rope. Blood trickles down his cheeks onto his black Noxian tunic, leaving small red puddles by his bare toes. Above...",
+        "focus":  [
+                      430,
+                      360
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Xin Zhao"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "What Once Sailed Free",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/whatoncesailedfree/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Winterspike Road",
+        "text":  "A short story By Laura Michet. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: By evening, the snow had soaked all the way through Maja’s boots. With each step, she could feel icy water slosh from her heel to her toes, like a flaying knife drawn along her foot.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Darius"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Winterspike Road",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/darius-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "With the Flowers",
+        "text":  "A short story by Matt Dunn. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: The humidity of Tonnika market and the crowd’s fragrant odor usually rushed buyers into hasty decisions, but Hatilly stood transfixed. Her eyes had fallen upon the strange, tangled bud encased with red withered leaves...",
+        "focus":  [
+                      1050,
+                      590
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Zyra"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "With the Flowers",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/zyra-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Biggest Catch",
+        "text":  "A short story By Rayla Heide. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: My yordle Norra snores into the pages of my friend, Book. My tail twitches as dozens of moon-moths sail in through the open window like floating lanterns, and I leap joyfully into the air, not caring if I catch one. I...",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Yuumi"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Biggest Catch",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/yuumi-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "A Smoldering Coal",
+        "text":  "A short story By Roy Graham. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: This far north, the nights are dark. The shadows grow long in the hall of Ashe and her bloodsworn groom. The braziers burn down to smoldering coals. They may seem extinguished, dead—but even a fool knows not to grasp...",
+        "focus":  [
+                      450,
+                      170
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Tryndamere"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "A Smoldering Coal",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/tryndamere-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Roots of a Poisoned Tree",
+        "text":  "A short story By Graham McNeill. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Dust hung in veils as Shoorai followed the mechanical-limbed form of Tunnel-Chief Hewlett deeper into the mine shaft. She breathed via a used esophilter, and tried not to imagine how many Zaunite miners had sucked air...",
+        "focus":  [
+                      1050,
+                      590
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Malphite"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Roots of a Poisoned Tree",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/malphite-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "For Those Who Have Fallen",
+        "text":  "A short story. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: When I land in the ruins of Nerimazeth, it does not feel as if I have leapt, celestial magic burning my path across the sky, but as if I have fallen.",
+        "focus":  [
+                      640,
+                      720
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Pantheon"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "For Those Who Have Fallen",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/pantheon-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Adaptation",
+        "text":  "A short story by Ian St. Martin. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: To be exiled is to be erased.",
+        "focus":  [
+                      1015,
+                      815
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Kha\u0027Zix"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Adaptation",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/khazix-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "You Are the Weapon",
+        "text":  "A short story by David Slagle. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: He started his training with a single breath. In, and out.",
+        "focus":  [
+                      640,
+                      720
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Aphelios"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "You Are the Weapon",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/aphelios-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Big Head, Bad News",
+        "text":  "A short story by John O\u0027Bryan. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: “Who’s watchin’ the till?” I ask.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Sett"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Big Head, Bad News",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/sett-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Name of the Blade",
+        "text":  "A short story by Ian St. Martin. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: There is copper in the air.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Katarina",
+                          "Talon"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Name of the Blade",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/name-of-the-blade/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Shuriman Trash",
+        "text":  "A short story By Amanda Jeffrey. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: So I was walking through this little plaza off the library district in Nashramae—super dusty, flagstones older than empires, and usually pretty quiet. Having just out-negotiated those dumb human merchants in the Grand...",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Rumble"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Shuriman Trash",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/rumble-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "A Feast Fit for A King",
+        "text":  "A short story by Graham McNeill. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: A hulking figure trudged through the waist-deep snow of the canyon, lumbering uphill with a purposeful gait that dared the blizzard to stop him. He left a deep trench in his wake, heavy clawed feet ripping up the loos...",
+        "focus":  [
+                      450,
+                      170
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Trundle"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "A Feast Fit for A King",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/feast-fit-for-a-king/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Garden of Dreaming",
+        "text":  "A short story by David Slagle. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: The child slowly makes her way into the forest. And sometimes beneath the forest as the canopy of leaves weaves a green blanket against the clouds. Oh! And sometimes over the forest when there are roots! Don’t trip, l...",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Lillia"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Garden of Dreaming",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/lillia-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Dead in the Water",
+        "text":  "A short story By Graham McNeill. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Red tide out, red tide in.",
+        "focus":  [
+                      1195,
+                      515
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Miss Fortune",
+                          "Nautilus"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Dead in the Water",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/dead-in-the-water/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "A Walk with the Voices",
+        "text":  "A short story By Michael Luo. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Far above, Udyr heard the cries of an eagle riding the gale. Its voice was strong, confident, but not close enough to get in the way of his own thoughts. It was a relief to feel this human.",
+        "focus":  [
+                      450,
+                      170
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Udyr"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "A Walk with the Voices",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/udyr-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Standing Room Only",
+        "text":  "A short story By Daniel Couts. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Zaun and Piltover sing to one another. The refrains are full of old wounds, and injustice, and pain. I think it\u0027s just me that can hear it, but we all feel it, a hum at the back of everyday life, pushing both Zaunites...",
+        "focus":  [
+                      1040,
+                      395
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Seraphine"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Standing Room Only",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Host",
+        "text":  "A short story by Amanda Jeffrey. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: I’m going to die.",
+        "focus":  [
+                      1030,
+                      435
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Singed"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Host",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/the-host/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "A Well-Earned Tip",
+        "text":  "A short story by Laura Michet. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Up in the mountains that separate Demacia from the Freljord, there aren’t a lot of jobs that pay coin. Some pay in furs, or in loaves of frost-hard bread... But Aegil’s baby sister was born sickly. The family needed c...",
+        "focus":  [
+                      450,
+                      170
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Gragas"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "A Well-Earned Tip",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/gragas-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "With Teeth",
+        "text":  "A short story by Graham McNeill. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Firewood was precious in the desert, but the blackened ruins of Vekaura offered a plentiful supply of charred timbers to hurl on bonfires. The city had been a blasted ruin when the Sandthrashers rode through the ruins...",
+        "focus":  [
+                      800,
+                      680
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Renekton"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "With Teeth",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/teeth/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Finishing Soates",
+        "text":  "A short story By Matt Dunn. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Tarnold knew the performance was doomed when all his playwright’s tricks were exhausted. His players were lost to performance jitters. Perhaps the text was to blame, or the superstitions surrounding the performance of...",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Kindred"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Finishing Soates",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/finishing-soates/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Mundos Medikul Jernel",
+        "text":  "A short story by Mundo. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Portions of this text have been transcribed for legibility and edited for grammar by John O\u0027Bryan.",
+        "focus":  [
+                      1030,
+                      435
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Dr. Mundo"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Mundos Medikul Jernel",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/medikul-jernel/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "In Search of Things Lost",
+        "text":  "A short story By John O’Bryan. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Shadya had only been dead a few weeks, and already Akshan could feel all traces of her slipping away. That was the hardest facet of his grief—the hoarding of mementos, the scrambling to scrape together whatever remain...",
+        "focus":  [
+                      800,
+                      680
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Akshan"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "In Search of Things Lost",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/akshan-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Meaning in Misery",
+        "text":  "A short story By John O’Bryan. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: It was midday on the island, and Vex was just emerging from her previous night’s sleep. The Black Mist that blanketed the Shadow Isles was especially thick today, creating an atmosphere of despondency that suited her...",
+        "focus":  [
+                      1405,
+                      680
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Vex"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Meaning in Misery",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/vex-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Testimony of the Balladeer",
+        "text":  "A short story By Marcus Terrell Smith. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: You, there! Yes, you! You look like a fine Demacian with working ears—one who might stay a stretch and heed the warnings of an old man who has seen the impossible. I’m on a quest, you see, at the bidding of the Wander...",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Bard"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Testimony of the Balladeer",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/bard-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Fragile Legacies",
+        "text":  "A short story By Dana Luery Shaw. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: I was young and unafraid, heart aflame with the sort of righteousness that cast out all shadows of doubt, on the day I first met Barrett Buvelle.",
+        "focus":  [
+                      430,
+                      360
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Sona"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Fragile Legacies",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/fragile-legacies/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "The Face in Her Stars",
+        "text":  "A short story By Rowan Williams. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Under the heat of the midday sun, my opponent and I circled one another.",
+        "focus":  [
+                      640,
+                      720
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Taric"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Face in Her Stars",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/the-face-in-her-stars/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Right On Time",
+        "text":  "A short story By Dana Luery Shaw. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Renata Glasc’s heels click angrily against the marble floors on her way to the front door. It’s a long walk.",
+        "focus":  [
+                      1030,
+                      435
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Renata Glasc"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Right On Time",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/renataglasc-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "An Intimate Evening at Oyster Bill’s",
+        "text":  "A short story By Jared Rosen. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: You will know joy...",
+        "focus":  [
+                      1195,
+                      515
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Nilah"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "An Intimate Evening at Oyster Bill’s",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/nilah-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Everything We Should Have Said",
+        "text":  "A short story By Michael Luo. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: K’Sante wipes his forehead, his bloodied fingers catching sweat and dirt...",
+        "focus":  [
+                      800,
+                      680
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "K\u0027Sante"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Everything We Should Have Said",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/ksante-color-story/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Milio\u0027s Super-Special Adventure Reports",
+        "text":  "A short story By Elyse Lemoine. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Greetings, family! It is I, Milio, with my first official Adventure Report!",
+        "focus":  [
+                      1050,
+                      590
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Milio"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Milio\u0027s Super-Special Adventure Reports",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/milios-reports/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Paintings Framed in Half-Light",
+        "text":  "A short story By Isa Mari De Leon. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: Visions pour in.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Hwei"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Paintings Framed in Half-Light",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/paintings-framed-in-half-light/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Short story - date not given",
+        "title":  "Everywhere, and Everyone",
+        "text":  "A short story by L J Goulding. Its place in Runeterra\u0027s history is not dated, so it sits here by release order. It starts: \"Remarkably, the general has not cried out in pain even once.\"",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "LeBlanc"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Everywhere, and Everyone",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/leblanc-everywhere-and-everyone/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Alistar, the Minotaur",
+        "text":  "Always a mighty warrior with a fearsome reputation, Alistar seeks revenge for the death of his clan at the hands of the Noxian empire. Though he was enslaved and forced into the life of a gladiator, his unbreakable will was what kept him from truly becoming a beast. Now, free of the chains of his former masters, he fights in the name of the downtrodden and the disadvantaged, his rage as much a weapon as his horns, hooves and fists. Quote: “Nothing can hold me back!”",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Alistar"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Alistar",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/alistar/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Anivia, the Cryophoenix",
+        "text":  "Anivia is a benevolent winged spirit who endures endless cycles of life, death, and rebirth to protect the Freljord. A demi-god born of unforgiving ice and bitter winds, she wields those elemental powers to thwart any who dare disturb her homeland. Anivia guides and protects the tribes of the harsh north, who revere her as a symbol of hope, and a portent of great change. She fights with every ounce of her being, knowing that through her sacrifice, her memory will endure, and she will be reborn into a new tomorrow. Quote: “\u0027\u0027I am the fury of the blizzard, the bite of the wind, and the cold of the ice. I am the Freljord.\u0027\u0027”",
+        "focus":  [
+                      450,
+                      170
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Anivia"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Anivia",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/anivia/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Aurora, the Witch between Worlds",
+        "text":  "From the moment she was born, Aurora navigated life with a unique ability to move between the spirit and material realms. Determined to learn more about the spirit realm\u0027s inhabitants, she left her home to further her research and happened upon a wayward demigod who’d become twisted and lost to time. Witnessing his desperation, Aurora resolved to find a way to help her feral friend regain his forgotten identity—a journey that would take her to the farthest reaches of the Freljord. Quote: “I see the spirit realm and material realm simultaneously. This blended world is my own, and it\u0027s beautiful.”",
+        "focus":  [
+                      450,
+                      170
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Aurora"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Aurora",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/aurora/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Brand, the Burning Vengeance",
+        "text":  "Once a tribesman of the icy Freljord named Kegan Rodhe, the creature known as Brand is a lesson in the temptation of greater power. Seeking one of the legendary World Runes, Kegan betrayed his companions and seized it for himself—and, in an instant, the man was no more. His soul burned away, his body a vessel of living flame, Brand now roams Valoran in search of other Runes, swearing revenge for wrongs he could not have suffered in a dozen mortal lifetimes. Quote: “\u0027\u0027This place will burn, not by cinder flying or breath of wind, but by the vengeance of my hand.\u0027\u0027”",
+        "focus":  [
+                      450,
+                      170
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Brand"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Brand",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/brand/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Briar, the Restrained Hunger",
+        "text":  "A failed experiment by the Black Rose, Briar’s uncontrollable bloodlust required a special pillory to focus her frenzied mind. After years of confinement, this living weapon broke free from her restraints and unleashed herself into the world. Now she’s controlled by no one—following only her hunger for knowledge and blood—and relishes the opportunities to let loose, even if reining back the frenzy isn’t easy. Quote: “I don’t lose control, I free myself from control.”",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Briar"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Briar",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/briar/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Cho\u0027Gath, the Terror of the Void",
+        "text":  "From the moment Cho’Gath first emerged into the harsh light of Runeterra’s sun, the beast was driven by the most pure and insatiable hunger. A perfect expression of the Void’s desire to consume all life, Cho’Gath’s complex biology quickly converts matter into new bodily growth—increasing its muscle mass and density, or hardening its outer carapace like organic diamond. When growing larger does not suit the Void-spawn’s needs, it vomits out the excess material as razor-sharp spines, leaving prey skewered and ready to feast upon later. Quote: “Your souls will feed the Void!”",
+        "focus":  [
+                      1015,
+                      815
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Cho\u0027Gath"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Cho\u0027Gath",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/chogath/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Corki, the Daring Bombardier",
+        "text":  "The yordle pilot Corki loves two things above all others: flying, and his glamorous mustache... though not necessarily in that order. After leaving Bandle City, he settled in Piltover and fell in love with the wondrous machines he found there. He dedicated himself to the development of flying contraptions, leading an aerial defense force of seasoned veterans known as the Screaming Yipsnakes. Calm under fire, Corki patrols the skies around his adopted home, and has never encountered a problem that a good missile barrage couldn’t solve. Quote: “Death from above!”",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Corki"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Corki",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/corki/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Kog\u0027Maw, the Mouth of the Abyss",
+        "text":  "Belched forth from a rotting Void incursion deep in the wastelands of Icathia, Kog’Maw is an inquisitive yet putrid creature with a caustic, gaping mouth. This particular Void-spawn needs to gnaw and drool on anything within reach to truly understand it. Though not inherently evil, Kog’Maw’s beguiling naiveté is dangerous, as it often precedes a feeding frenzy—not for sustenance, but to satisfy its unending curiosity. Quote: “If that\u0027s just hungry, I don\u0027t want to see angry.”",
+        "focus":  [
+                      1015,
+                      815
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Kog\u0027Maw"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Kog\u0027Maw",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/kogmaw/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Locke, the Ashen Exorcist",
+        "text":  "A nail-slinging exorcist versed in forbidden rites, Corvin Locke is the progeny of Demacian occultists. Born into lies and hypocrisy, he learned young that demons aren’t the cause of humanity’s darkness, but the consequence. Now, Locke tears through every soul, exposing its darkness, intent on making the world a more honest place… one exorcism at a time. Quote: “Demons get a bad rap, but the real monsters? People.”",
+        "focus":  [
+                      430,
+                      360
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Locke"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Locke",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/locke/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Malzahar, the Prophet of the Void",
+        "text":  "A zealous seer dedicated to the unification of all life, Malzahar truly believes the newly emergent Void to be the path to Runeterra’s salvation. In the desert wastes of Shurima, he followed the voices that whispered in his mind, all the way to ancient Icathia. Amidst the ruins of that land, he gazed into the dark heart of the Void itself, and was gifted new power and purpose. Malzahar now sees himself as a shepherd, empowered to bring others into the fold… or to release the voidling creatures that dwell beneath. Quote: “We are timeless. We demand sacrifice.”",
+        "focus":  [
+                      1015,
+                      815
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Malzahar"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Malzahar",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/malzahar/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Rell, the Iron Maiden",
+        "text":  "The product of brutal experimentation at the hands of the Black Rose, Rell is a defiant, living weapon determined to topple Noxus. Her childhood was one of misery and horror, enduring unspeakable procedures to perfect and weaponize her magical control over metal... until she made a violent escape, killing many of her captors in the process. Now branded as a criminal, Rell attacks Noxian soldiers on sight as she searches for survivors of her old “academy”, defending the meek while delivering merciless death to her former instructors. Quote: “Forge your heart into something strong. Unbreakable.”",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Rell"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Rell",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/rell/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Shaco, the Demon Jester",
+        "text":  "Crafted long ago as a plaything for a lonely prince, the enchanted marionette Shaco now delights in murder and mayhem. Corrupted by dark magic and the loss of his beloved charge, the once-kind puppet finds pleasure only in the misery of the poor souls he torments. He uses toys and simple tricks to deadly effect, finding the results of his bloody “games” hilarious—and for those who hear a dark chuckle in the dead of night, the Demon Jester may have marked them as his next plaything. Quote: “Whatever you do, don\u0027t tell him you missed the punch line.”",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Shaco"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Shaco",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/shaco/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Smolder, the Fiery Fledgling",
+        "text":  "Hidden amongst the craggy cliffs of the Noxian frontier, under the watchful eyes of his mother, a young dragon is learning what it means to be heir to the Camavoran imperial dragon lineage. Playful and eager to grow up, Smolder looks for any excuse to practice his burgeoning abilities. Though he’s still a fledgling, his skills are nothing to sneeze at, easily setting fire to anything that burns. Quote: “Imperial dragons are the best dragons. My mom says so.”",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Smolder"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Smolder",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/smolder/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Teemo, the Swift Scout",
+        "text":  "Teemo is the fearless leader of the Bandle Scouts—a group of intrepid yordles dedicated to exploring Runeterra and learning about the great big world. He ventures far and wide, completing challenges to earn merit badges, writing new rules to add to the ever-growing Bandle Scout Handbook, and leaving exploding mushrooms around as a surprise gift for new friends. As a scout leader, nothing bad ever happens when Teemo’s around! Quote: “Bandle Scout Teemo, reporting for duty!”",
+        "focus":  null,
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Teemo"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Teemo",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/teemo/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Vel\u0027Koz, the Eye of the Void",
+        "text":  "It is unclear if Vel’Koz was the first Voidborn to emerge on Runeterra, but there has certainly never been another to match his level of cruel, calculating sentience. While his kin devour or defile everything around them, he seeks instead to scrutinize and study the physical realm—and the strange, warlike beings that dwell there—for any weakness the Void might exploit. But Vel’Koz is far from a passive observer, striking back at threats with deadly plasma, or by disrupting the very fabric of the world itself. Quote: “Only by deconstruction is truth revealed.”",
+        "focus":  [
+                      1015,
+                      815
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Vel\u0027Koz"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Vel\u0027Koz",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/velkoz/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Yone, the Unforgotten",
+        "text":  "In life, he was Yone—half-brother of Yasuo, and renowned student of his village’s sword school. But upon his death at the hands of his brother, he found himself hunted by a malevolent entity of the spirit realm, and was forced to slay it with its own sword. Now, cursed to wear its demonic mask upon his face, Yone tirelessly hunts all such creatures in order to understand what he has become. Quote: “They look at me and see only the mask. I look at them and see only their fears.”",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Yone"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Yone",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/yone/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
+    },
+    {
+        "label":  "Champion lore - date not given",
+        "title":  "Ziggs, the Hexplosives Expert",
+        "text":  "With a love of big bombs and short fuses, the yordle Ziggs is an explosive force of nature. As an inventor’s assistant in Piltover, he was bored by his predictable life and befriended a mad, blue-haired bomber named Jinx. After a wild night on the town, Ziggs took her advice and moved to Zaun, where he now explores his fascinations more freely, terrorizing the chem-barons and regular citizens alike in his never ending quest to blow stuff up. Quote: “\u0027\u0027Ziggs? Unpredictable, dangerous, yes yes. But quite brilliant!\u0027\u0027”",
+        "focus":  [
+                      1030,
+                      435
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Ziggs"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Full biography of Ziggs",
+                            "url":  "https://universe.leagueoflegends.com/en_US/champion/ziggs/"
+                        }
+                    ],
+        "moves":  [
+
+                  ],
+        "where":  null
     },
     {
         "label":  "Now · 997 AN",
@@ -2563,6 +5616,7 @@
                     ],
         "moves":  [
 
-                  ]
+                  ],
+        "where":  null
     }
 ]

@@ -41,6 +41,7 @@ let markers = [];
 let arrowLayer = L.layerGroup().addTo(map);
 let moveLayer = L.layerGroup().addTo(map);
 let championStories = {}; // champion name -> [{ title, url }]
+let championLore = {}; // champion name -> { title, quote, short, url }
 let selectedName = null;
 
 function toLatLng(x, y) {
@@ -53,13 +54,46 @@ function norm(name) {
   return name.replace(/[\u2018\u2019]/g, "'");
 }
 
-// Champions of a place who took part in the current event.
-// An event's "champions" is a list of names, or "*" for everyone.
+let championHome = {}; // champion name -> home place name
+let currentLocs = { byPlace: {}, inferred: {} };
+
+// Work out where each champion in an event is shown.
+// - "champions" is a list of names, or "*" for everyone (shown at home).
+// - A champion in a listed "moves" entry is shown at its destination.
+// - Otherwise, if the event has a "where" place, champions are shown there
+//   (so a Noxian who fights in Ionia is shown in Ionia).
+// - Anyone shown away from home gets an "inferred" move line.
+function locationsFor(event) {
+  const byPlace = {};
+  const inferred = {};
+  const everyone = event.champions === "*";
+  const taking = everyone ? null : new Set(event.champions.map(norm));
+  const explicit = {};
+  (event.moves || []).forEach((m) => {
+    explicit[norm(m.champion)] = m.to;
+  });
+  places.forEach((p) => {
+    p.champions.forEach((c) => {
+      const n = norm(c);
+      if (!everyone && !taking.has(n)) return;
+      let loc = p.name;
+      if (!everyone) {
+        if (explicit[n]) loc = explicit[n];
+        else if (event.where) loc = event.where;
+      }
+      (byPlace[loc] = byPlace[loc] || []).push(c);
+      if (loc !== p.name && !explicit[n]) {
+        const key = p.name + ">" + loc;
+        (inferred[key] = inferred[key] || []).push(c);
+      }
+    });
+  });
+  return { byPlace, inferred };
+}
+
+// Champions shown at a place for the current event.
 function visibleChampions(place) {
-  const taking = events[currentIndex].champions;
-  if (taking === "*") return place.champions;
-  const names = new Set(taking.map(norm));
-  return place.champions.filter((c) => names.has(norm(c)));
+  return currentLocs.byPlace[place.name] || [];
 }
 
 function showPlace(place) {
@@ -93,9 +127,13 @@ function showPlace(place) {
   here.forEach((c) => {
     const tag = document.createElement("button");
     tag.type = "button";
-    tag.className = "tag";
+    const homeName = championHome[norm(c)];
+    const visitor = homeName && homeName !== place.name && events[currentIndex].champions !== "*";
+    tag.className = "tag" + (visitor ? " visitor" : "");
     tag.textContent = c;
-    tag.title = "Show this champion's short stories";
+    tag.title = visitor
+      ? "From " + homeName + ". Click to show their lore and short stories"
+      : "Show this champion's lore and short stories";
     tag.addEventListener("click", () => showChampionStories(c, storyBox));
     info.append(tag);
   });
@@ -108,6 +146,30 @@ function showChampionStories(name, box) {
   const head = document.createElement("h3");
   head.textContent = name;
   box.append(head);
+
+  // The champion's lore: title, quote, a short biography and a link to the full one.
+  const lore = championLore[norm(name)];
+  if (lore) {
+    const sub = document.createElement("p");
+    sub.className = "era-note";
+    sub.textContent = lore.title;
+    box.append(sub);
+    if (lore.quote) {
+      const quote = document.createElement("blockquote");
+      quote.textContent = "\u201C" + lore.quote + "\u201D";
+      box.append(quote);
+    }
+    const bio = document.createElement("p");
+    bio.textContent = lore.short;
+    box.append(bio);
+    const full = document.createElement("a");
+    full.href = lore.url;
+    full.textContent = "Read the full biography";
+    full.target = "_blank";
+    full.rel = "noopener noreferrer";
+    box.append(full);
+  }
+
   const list = championStories[norm(name)] || [];
   if (!list.length) {
     const none = document.createElement("p");
@@ -190,10 +252,33 @@ function drawMoves(event) {
   moveLayer.clearLayers();
   eventMoves.innerHTML = "";
   const moves = event.moves || [];
-  if (!moves.length) return;
+  const guesses = Object.entries(currentLocs.inferred);
+  if (!moves.length && !guesses.length) return;
   const label = document.createElement("strong");
   label.textContent = "Champions on the move:";
   eventMoves.append(label);
+
+  // Champions who probably travel to where the event happened (dashed line).
+  guesses.forEach(([key, names]) => {
+    const [from, to] = key.split(">");
+    const a = findPlace(from);
+    const b = findPlace(to);
+    if (!a || !b) return;
+    const line = L.polyline([toLatLng(a.x, a.y), toLatLng(b.x, b.y)], {
+      color: "#38d6ff",
+      weight: 2,
+      opacity: 0.8,
+      dashArray: "4 8",
+    }).addTo(moveLayer);
+    const text = names.length <= 3 ? names.join(", ") : names.length + " champions";
+    line.bindTooltip(text, { permanent: true, direction: "center", className: "move-label guess" });
+    const item = document.createElement("span");
+    item.className = "move guess";
+    item.textContent = names.join(", ") + ": " + from + " \u2192 " + to + " (likely)";
+    eventMoves.append(item);
+  });
+
+  // Moves the lore states (solid line).
   moves.forEach((m) => {
     const a = findPlace(m.from);
     const b = findPlace(m.to);
@@ -247,12 +332,17 @@ function showEvent(index) {
       eventStories.append(a);
     });
   }
+  currentLocs = locationsFor(event);
   drawArrows(event);
   drawMoves(event);
   drawMarkers();
 
+  // Centre on the event's own focus, else on the place where it happened.
+  const wherePlace = event.where && findPlace(event.where);
   if (event.focus) {
     map.panTo(toLatLng(event.focus[0], event.focus[1]));
+  } else if (wherePlace) {
+    map.panTo(toLatLng(wherePlace.x, wherePlace.y));
   } else {
     map.fitBounds(bounds);
   }
@@ -302,11 +392,13 @@ Promise.all([
   fetch("data/places.json").then((res) => res.json()),
   fetch("data/events.json").then((res) => res.json()),
   fetch("data/champion_stories.json").then((res) => res.json()),
+  fetch("data/champion_lore.json").then((res) => res.json()),
 ])
-  .then(([placeData, eventData, storyData]) => {
+  .then(([placeData, eventData, storyData, loreData]) => {
     places = placeData;
     events = eventData;
     championStories = storyData;
+    championLore = loreData;
     // Places with "spots" jump to a random spot on every page load.
     places.forEach((p) => {
       if (p.spots) {
@@ -315,6 +407,7 @@ Promise.all([
         p.y = y;
       }
     });
+    places.forEach((p) => p.champions.forEach((c) => (championHome[norm(c)] = p.name)));
     slider.max = events.length - 1;
     slider.value = events.length - 1; // start on "today"
     showEvent(events.length - 1);
