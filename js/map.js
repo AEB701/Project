@@ -47,6 +47,14 @@ function drawMarkers(places) {
 fetch("data/places.json")
   .then((res) => res.json())
   .then((places) => {
+    // Places with "spots" jump to a random spot on every page load.
+    places.forEach((p) => {
+      if (p.spots) {
+        const [x, y] = p.spots[Math.floor(Math.random() * p.spots.length)];
+        p.x = x;
+        p.y = y;
+      }
+    });
     drawMarkers(places);
     search.addEventListener("input", () => {
       const q = search.value.toLowerCase();

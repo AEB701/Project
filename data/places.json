@@ -1,52 +1,15 @@
 [
-    {
-        "name":  "Demacia",
-        "x":  430,
-        "y":  360,
-        "story":  "A proud kingdom in the west. It fears magic and values order and honor.",
-        "champions":  [
-                          "Garen",
-                          "Lux"
-                      ]
-    },
-    {
-        "name":  "Noxus",
-        "x":  800,
-        "y":  310,
-        "story":  "A strong empire that rewards power, no matter where you were born.",
-        "champions":  [
-                          "Darius",
-                          "Swain"
-                      ]
-    },
-    {
-        "name":  "Freljord",
-        "x":  450,
-        "y":  170,
-        "story":  "A cold northern land of tribes that fight to survive.",
-        "champions":  [
-                          "Ashe",
-                          "Sejuani"
-                      ]
-    },
-    {
-        "name":  "Piltover",
-        "x":  1040,
-        "y":  400,
-        "story":  "A rich city of invention. Its people build new tools with magic and science.",
-        "champions":  [
-                          "Caitlyn",
-                          "Jayce"
-                      ]
-    },
-    {
-        "name":  "Shurima",
-        "x":  800,
-        "y":  680,
-        "story":  "A fallen desert empire. Old ruins hide its lost power.",
-        "champions":  [
-                          "Azir",
-                          "Sivir"
-                      ]
-    }
+  { "name": "Demacia", "x": 430, "y": 360, "story": "A proud kingdom in the west. It fears magic and values order and honor.", "champions": ["Garen", "Lux", "Jarvan IV"] },
+  { "name": "Noxus", "x": 800, "y": 310, "story": "A strong empire that rewards power, no matter where you were born.", "champions": ["Darius", "Swain", "Katarina"] },
+  { "name": "Freljord", "x": 450, "y": 170, "story": "A cold northern land of tribes that fight to survive.", "champions": ["Ashe", "Sejuani", "Braum"] },
+  { "name": "Piltover", "x": 1040, "y": 395, "story": "A rich city of invention. Its people build new tools with magic and science.", "champions": ["Caitlyn", "Jayce", "Vi"] },
+  { "name": "Zaun", "x": 1030, "y": 435, "story": "The dark city under Piltover. It is full of strange chemicals and inventors.", "champions": ["Jinx", "Viktor", "Warwick"] },
+  { "name": "Ionia", "x": 1150, "y": 160, "story": "A chain of islands in the east. Its people live close to nature and spirits.", "champions": ["Ahri", "Irelia", "Lee Sin"] },
+  { "name": "Shurima", "x": 800, "y": 680, "story": "A fallen desert empire. Old ruins hide its lost power.", "champions": ["Azir", "Sivir", "Nasus"] },
+  { "name": "Bilgewater", "x": 1195, "y": 515, "story": "A port of pirates and sea monsters. Anything can be bought or stolen here.", "champions": ["Miss Fortune", "Gangplank", "Illaoi"] },
+  { "name": "Shadow Isles", "x": 1405, "y": 680, "story": "Islands hidden in a deadly mist. Ghosts and the dead walk there.", "champions": ["Thresh", "Viego", "Hecarim"] },
+  { "name": "Targon", "x": 640, "y": 720, "story": "A huge mountain that touches the sky. Its people look to the stars.", "champions": ["Leona", "Diana", "Pantheon"] },
+  { "name": "Ixtal", "x": 1050, "y": 590, "story": "A hidden jungle land. Its people command the elements.", "champions": ["Neeko", "Qiyana", "Zyra"] },
+  { "name": "Bandle City", "x": 270, "y": 515, "spots": [[270,515],[215,620],[605,545],[850,502],[1125,395],[85,140]], "story": "Home of the yordles. It hides from the world and is hard to find.", "champions": ["Teemo", "Tristana", "Lulu"] },
+  { "name": "The Void (Icathia)", "x": 1015, "y": 815, "story": "A dark place outside the world. Its monsters want to eat everything.", "champions": ["Cho'Gath", "Kha'Zix", "Vel'Koz"] }
 ]
