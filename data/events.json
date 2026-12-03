@@ -1,0 +1,119 @@
+[
+  {
+    "label": "The first age",
+    "title": "Aurelion Sol forges the stars",
+    "text": "The dragon Aurelion Sol shapes the sky. Mount Targon is the place where the stars touch the world.",
+    "focus": [640, 720],
+    "changes": {
+      "Targon": { "state": "thriving", "note": "Aurelion Sol builds the stars above this mountain." },
+      "Bandle City": { "state": "normal", "note": "Hidden in the spirit realm. It has no fixed place." }
+    }
+  },
+  {
+    "label": "The first age",
+    "title": "The old lands wake",
+    "text": "Ionia, Ixtal and the Freljord grow. Their people live close to magic and nature.",
+    "focus": [800, 400],
+    "changes": {
+      "Ionia": { "state": "normal", "note": "Spirits and people live side by side." },
+      "Ixtal": { "state": "normal", "note": "A hidden jungle people learn to command the elements." },
+      "Freljord": { "state": "normal", "note": "Tribes begin to live in the frozen north." }
+    }
+  },
+  {
+    "label": "Age of empire",
+    "title": "Shurima rises",
+    "text": "Shurima grows into a great empire. Its emperor lifts chosen warriors into godlike Ascended.",
+    "focus": [800, 680],
+    "changes": {
+      "Shurima": { "state": "thriving", "note": "The empire is at its height. The Ascended rule." }
+    }
+  },
+  {
+    "label": "Age of empire",
+    "title": "Icathia opens the Void",
+    "text": "Icathian mages reach for a power that is not of this world. They open the Void, and it eats their land.",
+    "focus": [1015, 815],
+    "changes": {
+      "The Void (Icathia)": { "state": "war", "note": "Icathia falls to the Void. Its monsters spread." }
+    },
+    "arrows": [["The Void (Icathia)", "Shurima"]]
+  },
+  {
+    "label": "Age of empire",
+    "title": "The fall of Shurima",
+    "text": "The mage Xerath turns on Emperor Azir during the Ascension. The Sun Disc breaks and the empire dies.",
+    "focus": [800, 680],
+    "changes": {
+      "Shurima": { "state": "ruined", "note": "The empire is gone. Only sand and ruins stay." },
+      "The Void (Icathia)": { "state": "ruined", "note": "The Void stays quiet here, for now." }
+    }
+  },
+  {
+    "label": "The dark age",
+    "title": "The Ruination",
+    "text": "A king's grief calls a deadly mist onto the Blessed Isles. They become the Shadow Isles.",
+    "focus": [1405, 680],
+    "changes": {
+      "Shadow Isles": { "state": "ruined", "note": "The Black Mist covers the isles. The dead do not rest." }
+    }
+  },
+  {
+    "label": "The war age",
+    "title": "The Rune Wars",
+    "text": "Mages fight with world-breaking magic. When it ends, Demacia and Noxus are born from the ruins.",
+    "focus": [620, 330],
+    "changes": {
+      "Demacia": { "state": "new", "note": "Founded after the Rune Wars. It fears magic." },
+      "Noxus": { "state": "new", "note": "Founded after the Rune Wars. It rewards strength." },
+      "Freljord": { "state": "war", "note": "The wars scar the north." },
+      "Wanderers": { "state": "normal", "note": "Travelers and hunters roam the broken world." }
+    }
+  },
+  {
+    "label": "The trade age",
+    "title": "Cities of the coast",
+    "text": "Piltover and Zaun grow beside the Sun Gates. Bilgewater becomes a port for pirates.",
+    "focus": [1100, 430],
+    "changes": {
+      "Freljord": { "state": "normal", "note": "Three tribes fight for the north." },
+      "Piltover": { "state": "thriving", "note": "Rich from trade and invention." },
+      "Zaun": { "state": "normal", "note": "The dark city beneath Piltover." },
+      "Bilgewater": { "state": "normal", "note": "A lawless port of pirates." },
+      "Noxus": { "state": "thriving", "note": "The empire grows by conquest." },
+      "Demacia": { "state": "thriving", "note": "A strong, proud kingdom." }
+    }
+  },
+  {
+    "label": "Modern age",
+    "title": "The Noxus and Ionia war",
+    "text": "Noxus sends ships and armies to Ionia. The islands fight back and are scarred.",
+    "focus": [980, 240],
+    "changes": {
+      "Noxus": { "state": "war", "note": "Noxus invades Ionia." },
+      "Ionia": { "state": "war", "note": "Ionia fights the invasion. Many are lost." }
+    },
+    "arrows": [["Noxus", "Ionia"]]
+  },
+  {
+    "label": "Modern age",
+    "title": "Shurima returns",
+    "text": "Azir rises again and his buried city comes out of the sand.",
+    "focus": [800, 680],
+    "changes": {
+      "Shurima": { "state": "thriving", "note": "Azir is back. His city stands again." },
+      "Noxus": { "state": "normal", "note": "A council of three now rules." },
+      "Ionia": { "state": "normal", "note": "The islands heal and fight to stay free." }
+    }
+  },
+  {
+    "label": "Now",
+    "title": "Today",
+    "text": "Piltover and Zaun are in conflict. The Freljord is split. The Shadow Isles still leak mist.",
+    "focus": null,
+    "changes": {
+      "Piltover": { "state": "war", "note": "Tension with Zaun breaks into conflict." },
+      "Zaun": { "state": "war", "note": "The undercity fights for its own voice." }
+    }
+  }
+]

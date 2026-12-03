@@ -19,6 +19,23 @@
       <p>Click a pin to read its story.</p>
     </aside>
   </main>
+  <section id="timeline">
+    <div class="timeline-top">
+      <button id="play" type="button">Play</button>
+      <span id="era"></span>
+      <strong id="event-title"></strong>
+    </div>
+    <input id="slider" type="range" min="0" max="0" step="1" value="0" aria-label="Timeline">
+    <div class="timeline-ends"><span>Aurelion Sol forges the stars</span><span>Today</span></div>
+    <p id="event-text"></p>
+    <div class="legend">
+      <span><i style="background:#4fc36b"></i>Thriving</span>
+      <span><i style="background:#c8aa6e"></i>Normal</span>
+      <span><i style="background:#4fb3ff"></i>New</span>
+      <span><i style="background:#e0463c"></i>War</span>
+      <span><i style="background:#8a8f99"></i>Ruined</span>
+    </div>
+  </section>
   <footer>Fan project. Not made by Riot Games. League of Legends and Runeterra belong to Riot Games.</footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="js/map.js"></script>

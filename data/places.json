@@ -1,15 +1,346 @@
 [
-  { "name": "Demacia", "x": 430, "y": 360, "story": "A proud kingdom in the west. It fears magic and values order and honor.", "champions": ["Garen", "Lux", "Jarvan IV"] },
-  { "name": "Noxus", "x": 800, "y": 310, "story": "A strong empire that rewards power, no matter where you were born.", "champions": ["Darius", "Swain", "Katarina"] },
-  { "name": "Freljord", "x": 450, "y": 170, "story": "A cold northern land of tribes that fight to survive.", "champions": ["Ashe", "Sejuani", "Braum"] },
-  { "name": "Piltover", "x": 1040, "y": 395, "story": "A rich city of invention. Its people build new tools with magic and science.", "champions": ["Caitlyn", "Jayce", "Vi"] },
-  { "name": "Zaun", "x": 1030, "y": 435, "story": "The dark city under Piltover. It is full of strange chemicals and inventors.", "champions": ["Jinx", "Viktor", "Warwick"] },
-  { "name": "Ionia", "x": 1150, "y": 160, "story": "A chain of islands in the east. Its people live close to nature and spirits.", "champions": ["Ahri", "Irelia", "Lee Sin"] },
-  { "name": "Shurima", "x": 800, "y": 680, "story": "A fallen desert empire. Old ruins hide its lost power.", "champions": ["Azir", "Sivir", "Nasus"] },
-  { "name": "Bilgewater", "x": 1195, "y": 515, "story": "A port of pirates and sea monsters. Anything can be bought or stolen here.", "champions": ["Miss Fortune", "Gangplank", "Illaoi"] },
-  { "name": "Shadow Isles", "x": 1405, "y": 680, "story": "Islands hidden in a deadly mist. Ghosts and the dead walk there.", "champions": ["Thresh", "Viego", "Hecarim"] },
-  { "name": "Targon", "x": 640, "y": 720, "story": "A huge mountain that touches the sky. Its people look to the stars.", "champions": ["Leona", "Diana", "Pantheon"] },
-  { "name": "Ixtal", "x": 1050, "y": 590, "story": "A hidden jungle land. Its people command the elements.", "champions": ["Neeko", "Qiyana", "Zyra"] },
-  { "name": "Bandle City", "x": 270, "y": 515, "spots": [[270,515],[215,620],[605,545],[850,502],[1125,395],[85,140]], "story": "Home of the yordles. It hides from the world and is hard to find.", "champions": ["Teemo", "Tristana", "Lulu"] },
-  { "name": "The Void (Icathia)", "x": 1015, "y": 815, "story": "A dark place outside the world. Its monsters want to eat everything.", "champions": ["Cho'Gath", "Kha'Zix", "Vel'Koz"] }
+    {
+        "name":  "Demacia",
+        "x":  430,
+        "y":  360,
+        "story":  "A proud kingdom in the west. It fears magic and values order and honor.",
+        "champions":  [
+                          "Fiora",
+                          "Galio",
+                          "Garen",
+                          "Jarvan IV",
+                          "Kayle",
+                          "Locke",
+                          "Lux",
+                          "Morgana",
+                          "Poppy",
+                          "Quinn",
+                          "Shyvana",
+                          "Sona",
+                          "Sylas",
+                          "Vayne",
+                          "Xin Zhao"
+                      ]
+    },
+    {
+        "name":  "Noxus",
+        "x":  800,
+        "y":  310,
+        "story":  "A strong empire that rewards power, no matter where you were born.",
+        "champions":  [
+                          "Alistar",
+                          "Ambessa",
+                          "Annie",
+                          "Briar",
+                          "Cassiopeia",
+                          "Darius",
+                          "Draven",
+                          "Katarina",
+                          "Kled",
+                          "LeBlanc",
+                          "Mel",
+                          "Mordekaiser",
+                          "Rell",
+                          "Riven",
+                          "Samira",
+                          "Sion",
+                          "Smolder",
+                          "Swain",
+                          "Talon",
+                          "Vladimir"
+                      ]
+    },
+    {
+        "name":  "Freljord",
+        "x":  450,
+        "y":  170,
+        "story":  "A cold northern land of tribes that fight to survive.",
+        "champions":  [
+                          "Anivia",
+                          "Ashe",
+                          "Aurora",
+                          "Brand",
+                          "Braum",
+                          "Gnar",
+                          "Gragas",
+                          "Lissandra",
+                          "Nunu \u0026 Willump",
+                          "Olaf",
+                          "Ornn",
+                          "Sejuani",
+                          "Trundle",
+                          "Tryndamere",
+                          "Udyr",
+                          "Volibear"
+                      ]
+    },
+    {
+        "name":  "Piltover",
+        "x":  1040,
+        "y":  395,
+        "story":  "A rich city of invention. Its people build new tools with magic and science.",
+        "champions":  [
+                          "Caitlyn",
+                          "Camille",
+                          "Ezreal",
+                          "Heimerdinger",
+                          "Jayce",
+                          "Orianna",
+                          "Seraphine",
+                          "Vi"
+                      ]
+    },
+    {
+        "name":  "Zaun",
+        "x":  1030,
+        "y":  435,
+        "story":  "The dark city under Piltover. It is full of strange chemicals and inventors.",
+        "champions":  [
+                          "Blitzcrank",
+                          "Dr. Mundo",
+                          "Ekko",
+                          "Janna",
+                          "Jinx",
+                          "Renata Glasc",
+                          "Singed",
+                          "Twitch",
+                          "Urgot",
+                          "Viktor",
+                          "Warwick",
+                          "Zac",
+                          "Zeri",
+                          "Ziggs"
+                      ]
+    },
+    {
+        "name":  "Ionia",
+        "x":  1150,
+        "y":  160,
+        "story":  "A chain of islands in the east. Its people live close to nature and spirits.",
+        "champions":  [
+                          "Ahri",
+                          "Akali",
+                          "Hwei",
+                          "Irelia",
+                          "Ivern",
+                          "Jhin",
+                          "Karma",
+                          "Kayn",
+                          "Kennen",
+                          "Lee Sin",
+                          "Lillia",
+                          "Master Yi",
+                          "Rakan",
+                          "Sett",
+                          "Shen",
+                          "Syndra",
+                          "Varus",
+                          "Wukong",
+                          "Xayah",
+                          "Yasuo",
+                          "Yone",
+                          "Yunara",
+                          "Zed"
+                      ]
+    },
+    {
+        "name":  "Shurima",
+        "x":  800,
+        "y":  680,
+        "story":  "A fallen desert empire. Old ruins hide its lost power.",
+        "champions":  [
+                          "Aatrox",
+                          "Akshan",
+                          "Amumu",
+                          "Azir",
+                          "K’Sante",
+                          "Naafiri",
+                          "Nasus",
+                          "Rammus",
+                          "Renekton",
+                          "Sivir",
+                          "Taliyah",
+                          "Xerath",
+                          "Zaahen",
+                          "Zilean"
+                      ]
+    },
+    {
+        "name":  "Bilgewater",
+        "x":  1195,
+        "y":  515,
+        "story":  "A port of pirates and sea monsters. Anything can be bought or stolen here.",
+        "champions":  [
+                          "Fizz",
+                          "Gangplank",
+                          "Graves",
+                          "Illaoi",
+                          "Miss Fortune",
+                          "Nami",
+                          "Nautilus",
+                          "Nilah",
+                          "Pyke",
+                          "Tahm Kench",
+                          "Twisted Fate"
+                      ]
+    },
+    {
+        "name":  "Shadow Isles",
+        "x":  1405,
+        "y":  680,
+        "story":  "Islands hidden in a deadly mist. Ghosts and the dead walk there.",
+        "champions":  [
+                          "Elise",
+                          "Gwen",
+                          "Hecarim",
+                          "Kalista",
+                          "Karthus",
+                          "Lucian",
+                          "Maokai",
+                          "Senna",
+                          "Thresh",
+                          "Vex",
+                          "Viego",
+                          "Yorick"
+                      ]
+    },
+    {
+        "name":  "Targon",
+        "x":  640,
+        "y":  720,
+        "story":  "A huge mountain that touches the sky. Its people look to the stars.",
+        "champions":  [
+                          "Aphelios",
+                          "Aurelion Sol",
+                          "Diana",
+                          "Leona",
+                          "Pantheon",
+                          "Soraka",
+                          "Taric",
+                          "Zoe"
+                      ]
+    },
+    {
+        "name":  "Ixtal",
+        "x":  1050,
+        "y":  590,
+        "story":  "A hidden jungle land. Its people command the elements.",
+        "champions":  [
+                          "Malphite",
+                          "Milio",
+                          "Neeko",
+                          "Nidalee",
+                          "Qiyana",
+                          "Rengar",
+                          "Skarner",
+                          "Zyra"
+                      ]
+    },
+    {
+        "name":  "Bandle City",
+        "x":  270,
+        "y":  515,
+        "story":  "Home of the yordles. It hides from the world and is hard to find.",
+        "champions":  [
+                          "Corki",
+                          "Lulu",
+                          "Norra",
+                          "Rumble",
+                          "Teemo",
+                          "Tristana",
+                          "Veigar",
+                          "Yuumi"
+                      ],
+        "spots":  [
+                      [
+                          [
+                              270,
+                              515
+                          ]
+                      ],
+                      [
+                          215,
+                          620
+                      ],
+                      [
+                          605,
+                          545
+                      ],
+                      [
+                          850,
+                          502
+                      ],
+                      [
+                          1125,
+                          395
+                      ],
+                      [
+                          85,
+                          140
+                      ]
+                  ]
+    },
+    {
+        "name":  "The Void (Icathia)",
+        "x":  1015,
+        "y":  815,
+        "story":  "A dark place outside the world. Its monsters want to eat everything.",
+        "champions":  [
+                          "Bel’Veth",
+                          "Cho\u0027Gath",
+                          "Jax",
+                          "Kai\u0027Sa",
+                          "Kassadin",
+                          "Kha\u0027Zix",
+                          "Kog\u0027Maw",
+                          "Malzahar",
+                          "Rek\u0027Sai",
+                          "Vel\u0027Koz"
+                      ]
+    },
+    {
+        "name":  "Wanderers",
+        "x":  700,
+        "y":  450,
+        "story":  "Champions with no fixed home. They travel, hunt or hide, so this pin moves every time you load the page.",
+        "champions":  [
+                          "Bard",
+                          "Evelynn",
+                          "Fiddlesticks",
+                          "Kindred",
+                          "Nocturne",
+                          "Ryze",
+                          "Shaco"
+                      ],
+        "spots":  [
+                      [
+                          600,
+                          420
+                      ],
+                      [
+                          900,
+                          250
+                      ],
+                      [
+                          700,
+                          600
+                      ],
+                      [
+                          1100,
+                          300
+                      ],
+                      [
+                          300,
+                          300
+                      ],
+                      [
+                          520,
+                          520
+                      ],
+                      [
+                          1000,
+                          700
+                      ]
+                  ]
+    }
 ]

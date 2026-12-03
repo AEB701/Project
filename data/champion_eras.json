@@ -1,0 +1,49 @@
+{
+  "_help": "A champion shows up when the slider reaches their event number (0 is the first event). Champions not listed use 'default'. A champion never shows before their place exists.",
+  "default": 6,
+  "overrides": {
+    "Aurelion Sol": 0,
+
+    "Volibear": 1,
+    "Ornn": 1,
+    "Anivia": 1,
+    "Zyra": 1,
+
+    "Azir": 2,
+    "Nasus": 2,
+    "Renekton": 2,
+    "Xerath": 2,
+    "Sivir": 2,
+    "Amumu": 2,
+    "Rammus": 2,
+    "Aatrox": 2,
+    "Zaahen": 2,
+
+    "Cho'Gath": 3,
+    "Vel'Koz": 3,
+    "Kog'Maw": 3,
+    "Rek'Sai": 3,
+    "Kha'Zix": 3,
+    "Malzahar": 3,
+    "Jax": 3,
+
+    "Viego": 4,
+    "Hecarim": 4,
+    "Maokai": 4,
+    "Kalista": 4,
+    "Yorick": 4,
+    "Thresh": 4,
+
+    "Akshan": 9,
+    "Naafiri": 9,
+    "Smolder": 9,
+    "K'Sante": 9,
+
+    "Jinx": 10,
+    "Vi": 10,
+    "Jayce": 10,
+    "Viktor": 10,
+    "Ekko": 10,
+    "Caitlyn": 10
+  }
+}
