@@ -1036,7 +1036,13 @@
                                    "title":  "Taric\u0027s biography",
                                    "url":  null,
                                    "text":  "Garen urged him to shape up and do his duty."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Fellow Demacian soldiers",
+                                       "text":  "Before his exile, Taric serves in Demacia’s military and fights beside a young Garen.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Ekko",
@@ -1199,7 +1205,13 @@
                                    "title":  "Leona\u0027s biography",
                                    "url":  null,
                                    "text":  "One night, Diana confided a secret to Leona."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Affection divided by faith",
+                                       "text":  "Their discussions fostered a close connection, but Diana’s discoveries about the Lunari brought them into conflict over Solari teachings.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Akali",
@@ -1315,7 +1327,13 @@
                                    "title":  "LeBlanc\u0027s biography",
                                    "url":  null,
                                    "text":  "Under his rule, the Noxian reverence of strength became something far more sinister, and together they ensured Swain\u0027s legend would end in disgrace on the battlefields of Ionia."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Political adversaries",
+                                       "text":  "LeBlanc’s schemes helped engineer Swain’s disgrace in Ionia. His unexpected return to power disrupted the Black Rose’s plans.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Camille",
@@ -1370,7 +1388,13 @@
                                    "title":  "Redeemed",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/redeemed/",
                                    "text":  "Lucian finally turned to Senna. “There hasn\u0027t been a Harrowing in months,” he said."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Spouses and Sentinels",
+                                       "text":  "Their partnership became love. Senna’s captivity in Thresh’s lantern and eventual return changed how the two confront the Black Mist.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Irelia",
@@ -1390,7 +1414,13 @@
                                    "title":  "Irelia\u0027s biography",
                                    "url":  null,
                                    "text":  "A particularly cunning general named Jericho Swain captured the Placidium and took its defenders hostage, hoping to lure the inevitable reinforcements into a trap."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Opponents at the Placidium",
+                                       "text":  "Irelia’s account places Swain at the capture of the Placidium and describes her resistance to the occupying army.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Heimerdinger",
@@ -1451,7 +1481,13 @@
                                    "title":  "Warwick\u0027s biography",
                                    "url":  null,
                                    "text":  "Just as he was the day he was dragged to Singed\u0027s door."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Subject and experimenter",
+                                       "text":  "Warwick recalls the pain of Singed’s experiments and the chemical procedures that transformed him.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Rakan",
@@ -1543,7 +1579,13 @@
                                    "title":  "Tristana\u0027s biography",
                                    "url":  null,
                                    "text":  "Some have even had weapons mimicking Boomer constructed for them by the scrappy inventor Rumble, who is always seeking to win Tristana\u0027s approval."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Weapons for the Bandle Gunners",
+                                       "text":  "Rumble builds weapons modeled after Boomer for Tristana’s fellow gunners, hoping to win her approval.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Fiddlesticks",
@@ -1633,7 +1675,13 @@
                                    "title":  "The Blade of Millennia",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/kayn-color-story/",
                                    "text":  "There was no other who could match his talents, none to whom Zed would entrust the fate of Ionia, and so there could be no doubt: Kayn was destined for greatness."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Master and acolyte",
+                                       "text":  "Zed found Kayn on a battlefield, recognized the child’s tenacity and welcomed him into the Order of Shadow.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Aatrox",
@@ -1748,7 +1796,13 @@
                                    "title":  "LeBlanc\u0027s biography",
                                    "url":  null,
                                    "text":  "Even today, his name is whispered in fear: Mordekaiser."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "An inner-circle betrayal",
+                                       "text":  "LeBlanc’s account connects the pale sorceress to Mordekaiser’s inner circle and the betrayal of his rule.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Naafiri",
@@ -1798,7 +1852,13 @@
                                    "title":  "The Bow, and the Kunai",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/bow-and-kunai/",
                                    "text":  "Under Shen\u0027s leadership, Kennen and I—and the rest of the Kinkou—will find a way."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Holding the Kinkou together",
+                                       "text":  "Kennen guides the Kinkou while Shen struggles to lead after the order is divided by Zed’s coup.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Aatrox",
@@ -1810,7 +1870,13 @@
 
                                  ],
                       "sameRegion":  null,
-                      "lore":  null
+                      "lore":  null,
+                      "relation":  {
+                                       "type":  "Associated in Riot’s archive",
+                                       "text":  "",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Janna",
@@ -1949,7 +2015,13 @@
                                    "title":  "Shyvana\u0027s biography",
                                    "url":  null,
                                    "text":  "Not one to stand idly by, Shyvana leapt into battle alongside this scout, who she would later learn was named Quinn."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Fighting side by side",
+                                       "text":  "Shyvana fights alongside the Demacian scout Quinn and comes to respect her courage.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Lucian",
@@ -1986,7 +2058,13 @@
                                    "title":  "Aurora\u0027s biography",
                                    "url":  null,
                                    "text":  "Aurora decided to first search for the Great Ram, Ornn."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Trust earned in the forge",
+                                       "text":  "Aurora seeks Ornn’s help with her spirit companion; their shared preference for solitude helps them build trust.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "LeBlanc",
@@ -2003,7 +2081,13 @@
                                    "title":  "Vladimir\u0027s biography",
                                    "url":  null,
                                    "text":  "Thus began the pact between Vladimir and LeBlanc, rife with disputes, and games of politics and war."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "The Black Rose pact",
+                                       "text":  "Vladimir and LeBlanc establish a pact that grows into the secretive cabal, despite their disputes.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Darius",
@@ -2102,7 +2186,13 @@
                                    "title":  "Burning Tides",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/bilgewater-story/",
                                    "text":  "He had to parade Twisted Fate and Graves in front of Bilgewater."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Outlaw partners",
+                                       "text":  "Their complementary skills made them successful partners. Imprisonment and perceived betrayal later fractured that bond before their paths crossed again.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Jayce",
@@ -2355,7 +2445,13 @@
                                    "title":  "Viktor\u0027s biography",
                                    "url":  null,
                                    "text":  "Progress needed boundaries, and this early lesson served Viktor well when he caught the eye of the celebrated Professor Cecil B Heimerdinger, years later."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Professor and assistant",
+                                       "text":  "Viktor’s account describes Heimerdinger bringing him to Piltover Academy for education and work as his assistant.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Kayn",
@@ -2396,7 +2492,13 @@
                                    "title":  "Veigar\u0027s biography",
                                    "url":  null,
                                    "text":  "Miserable beyond imagining, Veigar became a reluctant witness as Mordekaiser\u0027s vile deeds empowered him to near-immortality."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Captive under a warlord",
+                                       "text":  "Mordekaiser’s conquest subjects Veigar to captivity and suffering that reshape the yordle.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "LeBlanc",
@@ -2428,7 +2530,13 @@
                                    "title":  "Ambessa\u0027s biography",
                                    "url":  null,
                                    "text":  "She even sent her daughter Mel away to the distant city of Piltover."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Mother and daughter",
+                                       "text":  "Ambessa’s biography identifies Mel as her daughter.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Lissandra",
@@ -2460,7 +2568,13 @@
                                    "title":  "Water",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/sivir-color-story/",
                                    "text":  "Sivir thought again of Cassiopeia\u0027s blade."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "An expedition betrayed",
+                                       "text":  "Cassiopeia employs Sivir to explore Shuriman ruins; Sivir’s biography describes the betrayal that follows.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Brand",
@@ -2583,7 +2697,13 @@
                                    "title":  "Tryndamere\u0027s biography",
                                    "url":  null,
                                    "text":  "Even so, serving as Ashe\u0027s champion, Tryndamere now looks to an uncertain future."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Political marriage and growing affection",
+                                       "text":  "Ashe chose Tryndamere as her sole bloodsworn. A political arrangement developed into mutual affection.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Anivia",
@@ -2667,7 +2787,13 @@
                                    "title":  "Down Among The Dead Men",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/missfortune-color-story/",
                                    "text":  "It\u0027s the fact that you\u0027re one of Gangplank\u0027s sworn men,” said Miss Fortune. “That\u0027s why I want you dead.” “Dead?"
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Revenge in Bilgewater",
+                                       "text":  "Miss Fortune destroys Gangplank’s ship, breaking the image of invincibility he held over Bilgewater.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Blitzcrank",
@@ -2684,7 +2810,13 @@
                                    "title":  "Blitzcrank\u0027s biography",
                                    "url":  null,
                                    "text":  "Dispatched by Viktor to clear a neighborhood of toxic chemicals, Blitzcrank traced the caustic runoff to its source."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Inventor and restored golem",
+                                       "text":  "This archived biography credits Viktor with discovering the discarded golem and experimenting on its chassis.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Teemo",
@@ -2774,7 +2906,13 @@
                                    "title":  "Zoe\u0027s biography",
                                    "url":  null,
                                    "text":  "Intrigued, Zoe traveled to the stars, where she found the great cosmic dragon, Aurelion Sol."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "An unwelcome celestial visitor",
+                                       "text":  "Zoe repeatedly visits Aurelion Sol, despite the cosmic dragon’s hostility toward her and the other Aspects.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Darius",
@@ -2794,7 +2932,13 @@
                                    "title":  "Draven\u0027s biography",
                                    "url":  null,
                                    "text":  "Some say Draven chose to leave Darius\u0027 command."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Brothers",
+                                       "text":  "Darius and Draven grew up as orphans in Basilich. Darius fought to protect and provide for his younger brother.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Hecarim",
@@ -2831,7 +2975,13 @@
                                    "title":  "Wukong\u0027s biography",
                                    "url":  null,
                                    "text":  "But the great warriors Wukong and Master Yi are ready."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Teacher and student",
+                                       "text":  "Yi taught Kong the Wuju tradition and gave him an enchanted staff and the name Wukong. They travel together through Ionia.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Graves",
@@ -3018,7 +3168,13 @@
                                    "title":  "Bloodline",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/",
                                    "text":  "The last time they had fought, Nasus and Renekton had been at the height of their powers."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Brothers in conflict",
+                                       "text":  "Renekton blames Nasus for his captivity and now seeks to kill him.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Fiora",
@@ -3292,7 +3448,13 @@
                                    "title":  "The Bow, and the Kunai",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/bow-and-kunai/",
                                    "text":  "I miss him…” Akali had always admired Shen."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Order leader and departing acolyte",
+                                       "text":  "Akali survived the division of the Kinkou alongside Shen. She later rejected the order’s restraint and left to defend Ionia by her own methods.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Aatrox",
@@ -3330,7 +3492,13 @@
                                    "title":  "Bloodline",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/",
                                    "text":  "It resurrected Azir and Shurima, so that has to mean something.” “No, it doesn\u0027t,” snapped Sivir. “I never asked Azir to bring me back."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "An imperial bloodline",
+                                       "text":  "Azir saves Sivir after her betrayal; her biography connects her royal bloodline to his return.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Ambessa",
@@ -3440,7 +3608,13 @@
                                    "title":  "Jarvan IV\u0027s biography",
                                    "url":  null,
                                    "text":  "Doubtless he would have died there, alone, were it not for Shyvana."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "A rescue and reciprocal loyalty",
+                                       "text":  "Shyvana rescued the wounded prince. Jarvan later defended her place among his soldiers and stood with her against the dragon pursuing her.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Thresh",
@@ -3496,7 +3670,13 @@
                                    "title":  "Jhin\u0027s biography",
                                    "url":  null,
                                    "text":  "After they caught Jhin, young Zed made to kill the cowering man, but Kusho held him back."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Capturing the killer",
+                                       "text":  "Zed helps capture Jhin and disagrees with Kusho’s decision to imprison him rather than execute him.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Jhin",
@@ -3519,7 +3699,13 @@
                                    "title":  "Jhin\u0027s biography",
                                    "url":  null,
                                    "text":  "Shen disagreed, but submitted to the emotionless logic of his father\u0027s judgment."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "The hunt for the Golden Demon",
+                                       "text":  "Shen joins Kusho and Zed in the investigation that exposes Jhin behind the Golden Demon’s killings.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Aurora",
@@ -3536,7 +3722,13 @@
                                    "title":  "Aurora\u0027s biography",
                                    "url":  null,
                                    "text":  "However, they too were at a loss, suggesting she find Udyr, the tundra\u0027s most powerful spirit walker."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Guidance on the spirit path",
+                                       "text":  "Udyr recognizes the power of Aurora’s spirit companion and advises her to seek answers from the demigods.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Lillia",
@@ -3583,7 +3775,13 @@
                                    "title":  "Bloodline",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/",
                                    "text":  "Xerath saw only the beast Renekton had become; forgetting the noble warrior that lay beneath."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Imprisoned together",
+                                       "text":  "Renekton drags Xerath into the Tomb of the Emperors, where their long confinement transforms his hatred.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Bel\u0027Veth",
@@ -3623,7 +3821,13 @@
                                    "title":  "Gwen\u0027s biography",
                                    "url":  null,
                                    "text":  "She could sense these wraiths and Viego were linked, both responsible for the spread of immense pain."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Opposition to the spreading Mist",
+                                       "text":  "Gwen’s recovered memories connect Viego to her maker and the suffering carried by the Black Mist. She resolves to oppose its spread.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Gangplank",
@@ -3804,7 +4008,13 @@
                                    "title":  "Bloodline",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/",
                                    "text":  "Sivir\u0027s face hardened and she let out a long breath before saying, “Nasus, eh?"
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Protection in Vekaura",
+                                       "text":  "Nasus helps Sivir survive when Xerath seeks to end Azir’s bloodline.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Ekko",
@@ -3991,7 +4201,13 @@
                                    "title":  "Canticle of the Winged Sisters",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/canticleofthewingedsisters/",
                                    "text":  "But Morgana saw what Kayle had not."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Twin sisters",
+                                       "text":  "Kayle and Morgana once protected Demacia together before their paths diverged.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Elise",
@@ -4493,7 +4709,13 @@
                                    "title":  "Jarvan IV\u0027s biography",
                                    "url":  null,
                                    "text":  "During his military training, Prince Jarvan found himself facing a brash youth of the Crownguard family named Garen."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Friends through military training",
+                                       "text":  "The young prince and Garen trained together, each admiring the other’s strengths. Their friendship continued into their military service.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Fizz",
@@ -4584,7 +4806,13 @@
                                    "title":  "Bloodline",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/",
                                    "text":  "Xerath had forgotten all of that, but Nasus never would."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "The battle after Shurima’s fall",
+                                       "text":  "Nasus and Renekton fight Xerath after returning to the ruined capital, but cannot destroy him.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Anivia",
@@ -4662,7 +4890,13 @@
                                    "title":  "What Once Sailed Free",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/whatoncesailedfree/",
                                    "text":  "Xin Zhao clears his throat. “And I\u0027d rather die fighting for honor than live out my days regretting that I never made that choice.” Jarvan III leans forward."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "A prince and his instructor",
+                                       "text":  "Xin Zhao teaches the young prince history, politics and spiritual philosophies.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Quinn",
@@ -4853,7 +5087,13 @@
                                    "title":  "The Voice from the Hearth",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/ornn-color-story/",
                                    "text":  "We did not see any sign of Ornn, nor Volibear."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Brothers divided by conflict",
+                                       "text":  "Ornn once forged armor for Volibear. Their later battle devastated Hearth-Home and the Hearthblood who had gathered there.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Gwen",
@@ -4938,7 +5178,13 @@
                                    "title":  "Nunu \u0026 Willump\u0027s biography",
                                    "url":  null,
                                    "text":  "He even met their leader, Lissandra, who asked countless questions about his mother\u0027s stories, always seeking information about one particular song."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Questions about a mother’s songs",
+                                       "text":  "Lissandra questions Nunu about his mother’s stories, especially one particular song.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Lulu",
@@ -5001,7 +5247,13 @@
                                    "title":  "Homebound",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/homebound/",
                                    "text":  "Lucian\u0027s pistols snapped to Thresh."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Vengeance",
+                                       "text":  "Thresh killed Lucian’s wife, sending Lucian on a pursuit of revenge.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Kalista",
@@ -5053,7 +5305,13 @@
                                    "title":  "Paintings Framed in Half-Light",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/paintings-framed-in-half-light/",
                                    "text":  "Nature is emotional—capricious and harmonious. “Nothing,” I said, shrugging. “You feel more for Koyehn than that, surely?” “This place showed me all I desired to see,” Jhin said, “except one, final piece.” He turned toward me, and I, him. “Which is?” “Your... painting, Hwei."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "An artistic encounter and its aftermath",
+                                       "text":  "Hwei welcomed Jhin to Koyehn and exchanged ideas with him. Jhin’s devastating departure transformed Hwei’s understanding of his own art.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Kassadin",
@@ -5085,7 +5343,13 @@
                                    "title":  "The Bow, and the Kunai",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/bow-and-kunai/",
                                    "text":  "Kennen flipped away so Akali could try to catch him, even though it was impossible."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Teacher and pupil",
+                                       "text":  "Kennen taught the young Akali shuriken techniques and the value of speed and agility within the Kinkou.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Malphite",
@@ -5141,7 +5405,13 @@
                                    "title":  "Lillia\u0027s biography",
                                    "url":  null,
                                    "text":  "Nurtured by the Green Father, Ivern—as many of the descendants of Omikayalan were—the Dreaming Tree spiraled up, spreading the magic of humanity\u0027s desires each time the dream-laden buds bloomed."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "The Dreaming Tree’s guardian",
+                                       "text":  "Lillia’s account identifies Ivern as the one who nurtured the Dreaming Tree from which she emerged.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Soraka",
@@ -5213,7 +5483,13 @@
                                    "title":  "Sylas\u0027s biography",
                                    "url":  null,
                                    "text":  "As the headsman pushed past her to raise his sword, Sylas managed to touch Lux."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "A secret bond exploited",
+                                       "text":  "Lux brought Sylas books and news while he offered knowledge about magic. He manipulated that trust in preparing his escape.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Kha\u0027Zix",
@@ -5230,7 +5506,13 @@
                                    "title":  "Kha\u0027Zix\u0027s biography",
                                    "url":  null,
                                    "text":  "Someday, Kha\u0027Zix will feast on Rengar."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Hunter and rival quarry",
+                                       "text":  "Rengar sought Kha’Zix as a trophy but lost an eye in their encounter. Hunting the elusive Void creature became his great challenge.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Irelia",
@@ -5468,7 +5750,13 @@
                                    "title":  "Lee Sin\u0027s biography",
                                    "url":  null,
                                    "text":  "Lee Sin and Udyr found it besieged."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Training companions",
+                                       "text":  "After their duel ended without a victor, Lee Sin invited Udyr to Ionia. Their shared training helped Udyr seek control of his spiritual burdens.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Illaoi",
@@ -5587,7 +5875,13 @@
                                    "title":  "The Man with the Steel Cane",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/jhin-color-story/",
                                    "text":  "Shen looked over at Zed, expecting to see him grin."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Former companions, divided orders",
+                                       "text":  "Shen and Zed trained together under Kusho and became like brothers. The Order of Shadow’s rise broke their earlier bond.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Sejuani",
@@ -5607,7 +5901,13 @@
                                    "title":  "Silence for the Damned",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/silence-for-the-damned/",
                                    "text":  "The force of its howl pushed Udyr back toward Sejuani as the beast\u0027s spell broke."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Counsellor and warmother",
+                                       "text":  "Udyr offered counsel to Sejuani and the Winter’s Claw. Her ambition earned his respect, while her ruthlessness troubled him.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Aatrox",
@@ -5654,7 +5954,13 @@
                                    "title":  "Confessions of a Broken Blade: Part I",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-1-story/",
                                    "text":  "Yasuo!” Shava added. “And now Yone has not returned from the pursuit of his unforgivable brother."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Half-brothers",
+                                       "text":  "Yone died at Yasuo’s hands; his return begins a different struggle with the spirit realm.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Azir",
@@ -5899,7 +6205,13 @@
                                    "title":  "Neeko\u0027s biography",
                                    "url":  null,
                                    "text":  "She asked her friend to join her on this new journey, but Nidalee could not be persuaded."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Friends in the wilderness",
+                                       "text":  "Nidalee accepted Neeko into her group. The two formed a friendship while roaming the jungle, before Neeko set out to find others like herself.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Akshan",
@@ -5962,7 +6274,13 @@
                                    "title":  "A Piece of Shadow Cake",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/piece-of-shadow-cake/",
                                    "text":  "Then Rakan closed the door, and sat back down beside Xayah."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Partners and lovers",
+                                       "text":  "Xayah and Rakan fight together for the future of their people.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Aatrox",
@@ -5979,7 +6297,13 @@
                                    "title":  "Pantheon\u0027s biography",
                                    "url":  null,
                                    "text":  "Aatrox sneered, and left Atreus to die."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "The mortal who survived a god’s death",
+                                       "text":  "Aatrox kills the Aspect of War within Atreus; the surviving mortal later confronts the darkin himself.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Blitzcrank",
@@ -6051,7 +6375,13 @@
                                    "title":  "A Quick Fix",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/jayce-color-story/",
                                    "text":  "Jayce had been expecting to see automatons, but Viktor likely couldn\u0027t have gotten so many through Piltover unnoticed."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Partners in the discovery of hextech",
+                                       "text":  "This published account describes Viktor and Jayce becoming friends and developing hextech together; other archived accounts differ.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Hecarim",
@@ -6075,7 +6405,13 @@
                                    "title":  "The Echoes Left Behind",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/the-echoes-left-behind/",
                                    "text":  "Once, he had brought Kalista face to face with Hecarim, a feat that had taken dozens of lesser deaths to achieve."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Comrades and betrayal",
+                                       "text":  "Hecarim persuaded Kalista to lead the king to the Blessed Isles. When she refused to attack their protectors, he turned his weapon against her.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Fizz",
@@ -6213,7 +6549,13 @@
                                    "title":  "Olaf\u0027s biography",
                                    "url":  null,
                                    "text":  "Sejuani appeared amused by Olaf\u0027s challenge to her warband, but his audacity would earn him no mercy."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "A challenge to the Winter’s Claw",
+                                       "text":  "Olaf challenges Sejuani’s warband while seeking the battle that might finally kill him.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Viego",
@@ -6303,7 +6645,13 @@
                                    "title":  "Vex\u0027s biography",
                                    "url":  null,
                                    "text":  "Upon meeting Vex, Viego realized the yordle had a unique ability to spread despair, making people more vulnerable to his Harrowing."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "An alliance that ended",
+                                       "text":  "Vex helped Viego spread the Black Mist. Discovering that his ambition centered on recovering his wife destroyed her enthusiasm for his cause.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Cassiopeia",
@@ -6320,7 +6668,13 @@
                                    "title":  "Cassiopeia\u0027s biography",
                                    "url":  null,
                                    "text":  "When the general was recalled to Noxus to prepare for the long-awaited invasion of Ionia, he took Katarina with him, but Cassiopeia remained in Urzeris."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Sisters",
+                                       "text":  "The Du Couteau sisters followed different parents: Katarina trained under their father, while Cassiopeia followed their mother Soreana.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Darius",
@@ -6351,7 +6705,13 @@
                                    "title":  "Proclamation of the Trifarix",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/proclamation-of-the-trifarix/",
                                    "text":  "Let it be known that General Darius met with General Swain."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "The empire after the coup",
+                                       "text":  "Darius returns to a Noxus reshaped by Swain’s coup and must confront his loyalty to the empire.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Draven",
@@ -6368,7 +6728,13 @@
                                    "title":  "Draven\u0027s biography",
                                    "url":  null,
                                    "text":  "He was washed-up and broke when the former general Jericho Swain found him."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Recruited for a coup",
+                                       "text":  "Swain seeks out Draven and enlists his help in the plan to reshape Noxus.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Heimerdinger",
@@ -6385,7 +6751,13 @@
                                    "title":  "Ziggs\u0027s biography",
                                    "url":  null,
                                    "text":  "Aspiring to be a revered inventor like Heimerdinger, he rattled through ambitious projects with manic zeal, emboldened by both his explosive failures and his unprecedented discoveries."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "An inventor’s role model",
+                                       "text":  "Ziggs aspires to become a respected inventor like Heimerdinger in this archived account.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Fiora",
@@ -6446,7 +6818,13 @@
 
                                  ],
                       "sameRegion":  null,
-                      "lore":  null
+                      "lore":  null,
+                      "relation":  {
+                                       "type":  "The stolen Leviathan",
+                                       "text":  "Gangplank steals the Leviathan, Swain’s personal warship, earning the Noxian leader’s wrath.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Cho\u0027Gath",
@@ -6648,7 +7026,13 @@
                                    "title":  "The Bird and the Branch",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/bird-and-branch-story/",
                                    "text":  "Taliyah felt the earth rise, carrying her out into the dark night, the wild wind that was Yasuo following close behind."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Teacher and student",
+                                       "text":  "Yasuo trained the young stone mage after she fled the Noxian military. They parted when Taliyah returned toward Shurima.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Akshan",
@@ -6690,7 +7074,13 @@
                                    "title":  "For Demacia",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/for-demacia/",
                                    "text":  "What happened?” asked Lux as she reached Garen\u0027s side."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Older brother and younger sister",
+                                       "text":  "Garen and Lux belong to the Crownguard family. Their biographies place duty to Demacia beside Lux’s concealed magic.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Jarvan IV",
@@ -6730,7 +7120,13 @@
                                    "title":  "Bloodline",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/",
                                    "text":  "Why betray Azir?” “Azir was a fool and his gift was offered too late,” said Xerath."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Former friends and betrayed ambitions",
+                                       "text":  "Azir befriended the enslaved boy he named Xerath. Their unequal positions and Xerath’s intervention in the Ascension ritual led to Shurima’s catastrophe.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Renata Glasc",
@@ -6773,7 +7169,13 @@
                                    "title":  "Interrogation 101",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/vi-color-story/",
                                    "text":  "Caitlyn wants this fella to able to speak when he goes before the procurator.” “Where is she anyway?” asked Vi. “She isn\u0027t even here to say hello?” “Chasing down a lead at the docks,” said Harknor. “Said she figured you could handle this one on your own."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Peacekeeping partners",
+                                       "text":  "Caitlyn’s careful planning contrasts with Vi’s more impulsive approach to their work.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Ekko",
@@ -6871,7 +7273,13 @@
                                    "title":  "Brand\u0027s biography",
                                    "url":  null,
                                    "text":  "Unfortunately, instructing Kegan would always come second to Ryze\u0027s original mission."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "A former apprentice",
+                                       "text":  "Ryze takes Kegan Rodhe as an apprentice before the transformation that makes him Brand.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Sivir",
@@ -6894,7 +7302,13 @@
                                    "title":  "Bloodline",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/",
                                    "text":  "He left Sivir and Taliyah before he could change his mind, knowing their best chance of survival was to draw Xerath\u0027s warriors to him."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "A stoneweaver’s help",
+                                       "text":  "Taliyah helps Sivir survive the danger posed by Xerath in Vekaura.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Caitlyn",
@@ -6938,7 +7352,13 @@
                                    "title":  "Ashe\u0027s biography",
                                    "url":  null,
                                    "text":  "Somehow, Grena had offended Sejuani\u0027s grandmother, and the fellowship between their tribes ended suddenly."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Childhood friends, divided leaders",
+                                       "text":  "Their childhood friendship ended amid conflict between their tribes. Their later visions for the Freljord place them on opposing paths.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "Senna",
@@ -6969,7 +7389,13 @@
                                    "title":  "Shadow and Fortune",
                                    "url":  "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/",
                                    "text":  "He would shut the grief away until Thresh was destroyed and Senna\u0027s death avenged."
-                               }
+                               },
+                      "relation":  {
+                                       "type":  "Captive and captor",
+                                       "text":  "Thresh imprisoned Senna’s soul in his lantern. She later emerged with new command of the Mist.",
+                                       "source":  "The Rune (from Riot biographies)",
+                                       "url":  "https://therune.lol/lore/relationships/"
+                                   }
                   },
                   {
                       "source":  "LeBlanc",

@@ -155,7 +155,15 @@ function renderInfo(id) {
       }
       reason.hidden = !reason.hidden;
     });
-    row.append(b, why, reason);
+    const lk = linkBetween(id, n);
+    if (lk && lk.relation && lk.relation.type) {
+      const kind = document.createElement("span");
+      kind.className = "rel-type";
+      kind.textContent = lk.relation.type;
+      row.append(b, kind, why, reason);
+    } else {
+      row.append(b, why, reason);
+    }
     box.append(row);
   });
   infoPanel.append(box);
@@ -177,6 +185,15 @@ function reasonList(l) {
     ul.append(li);
   };
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  // The kind of relationship and a short explanation, from The Rune's page of
+  // relationships (which summarises Riot's biographies), when it has one.
+  if (l.relation && l.relation.type) {
+    const text = l.relation.text ? " " + esc(l.relation.text) : "";
+    add(
+      "<strong>" + esc(l.relation.type) + ".</strong>" + text +
+        ' <span class="src">(<a href="' + l.relation.url + '" target="_blank" rel="noopener noreferrer">The Rune</a>, from Riot biographies)</span>'
+    );
+  }
   // A sentence from Riot's lore that names the other champion, when we found one.
   if (l.lore && l.lore.text) {
     const src = l.lore.url
