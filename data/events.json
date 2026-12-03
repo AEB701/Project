@@ -1,119 +1,2255 @@
 [
-  {
-    "label": "The first age",
-    "title": "Aurelion Sol forges the stars",
-    "text": "The dragon Aurelion Sol shapes the sky. Mount Targon is the place where the stars touch the world.",
-    "focus": [640, 720],
-    "changes": {
-      "Targon": { "state": "thriving", "note": "Aurelion Sol builds the stars above this mountain." },
-      "Bandle City": { "state": "normal", "note": "Hidden in the spirit realm. It has no fixed place." }
-    }
-  },
-  {
-    "label": "The first age",
-    "title": "The old lands wake",
-    "text": "Ionia, Ixtal and the Freljord grow. Their people live close to magic and nature.",
-    "focus": [800, 400],
-    "changes": {
-      "Ionia": { "state": "normal", "note": "Spirits and people live side by side." },
-      "Ixtal": { "state": "normal", "note": "A hidden jungle people learn to command the elements." },
-      "Freljord": { "state": "normal", "note": "Tribes begin to live in the frozen north." }
-    }
-  },
-  {
-    "label": "Age of empire",
-    "title": "Shurima rises",
-    "text": "Shurima grows into a great empire. Its emperor lifts chosen warriors into godlike Ascended.",
-    "focus": [800, 680],
-    "changes": {
-      "Shurima": { "state": "thriving", "note": "The empire is at its height. The Ascended rule." }
-    }
-  },
-  {
-    "label": "Age of empire",
-    "title": "Icathia opens the Void",
-    "text": "Icathian mages reach for a power that is not of this world. They open the Void, and it eats their land.",
-    "focus": [1015, 815],
-    "changes": {
-      "The Void (Icathia)": { "state": "war", "note": "Icathia falls to the Void. Its monsters spread." }
+    {
+        "label":  "Primordial Age",
+        "title":  "Aurelion Sol forges the stars",
+        "text":  "The dragon Aurelion Sol shapes the sky. Mount Targon is where the stars touch the world.",
+        "focus":  [
+                      640,
+                      720
+                  ],
+        "changes":  {
+                        "Targon":  {
+                                       "state":  "thriving",
+                                       "note":  "Aurelion Sol builds the stars above this mountain."
+                                   },
+                        "Bandle City":  {
+                                            "state":  "normal",
+                                            "note":  "Hidden in the spirit realm. It has no fixed place."
+                                        }
+                    },
+        "champions":  [
+                          "Aurelion Sol"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Twin Dawns",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/aurelionsol-color-story/"
+                        }
+                    ]
     },
-    "arrows": [["The Void (Icathia)", "Shurima"]]
-  },
-  {
-    "label": "Age of empire",
-    "title": "The fall of Shurima",
-    "text": "The mage Xerath turns on Emperor Azir during the Ascension. The Sun Disc breaks and the empire dies.",
-    "focus": [800, 680],
-    "changes": {
-      "Shurima": { "state": "ruined", "note": "The empire is gone. Only sand and ruins stay." },
-      "The Void (Icathia)": { "state": "ruined", "note": "The Void stays quiet here, for now." }
-    }
-  },
-  {
-    "label": "The dark age",
-    "title": "The Ruination",
-    "text": "A king's grief calls a deadly mist onto the Blessed Isles. They become the Shadow Isles.",
-    "focus": [1405, 680],
-    "changes": {
-      "Shadow Isles": { "state": "ruined", "note": "The Black Mist covers the isles. The dead do not rest." }
-    }
-  },
-  {
-    "label": "The war age",
-    "title": "The Rune Wars",
-    "text": "Mages fight with world-breaking magic. When it ends, Demacia and Noxus are born from the ruins.",
-    "focus": [620, 330],
-    "changes": {
-      "Demacia": { "state": "new", "note": "Founded after the Rune Wars. It fears magic." },
-      "Noxus": { "state": "new", "note": "Founded after the Rune Wars. It rewards strength." },
-      "Freljord": { "state": "war", "note": "The wars scar the north." },
-      "Wanderers": { "state": "normal", "note": "Travelers and hunters roam the broken world." }
-    }
-  },
-  {
-    "label": "The trade age",
-    "title": "Cities of the coast",
-    "text": "Piltover and Zaun grow beside the Sun Gates. Bilgewater becomes a port for pirates.",
-    "focus": [1100, 430],
-    "changes": {
-      "Freljord": { "state": "normal", "note": "Three tribes fight for the north." },
-      "Piltover": { "state": "thriving", "note": "Rich from trade and invention." },
-      "Zaun": { "state": "normal", "note": "The dark city beneath Piltover." },
-      "Bilgewater": { "state": "normal", "note": "A lawless port of pirates." },
-      "Noxus": { "state": "thriving", "note": "The empire grows by conquest." },
-      "Demacia": { "state": "thriving", "note": "A strong, proud kingdom." }
-    }
-  },
-  {
-    "label": "Modern age",
-    "title": "The Noxus and Ionia war",
-    "text": "Noxus sends ships and armies to Ionia. The islands fight back and are scarred.",
-    "focus": [980, 240],
-    "changes": {
-      "Noxus": { "state": "war", "note": "Noxus invades Ionia." },
-      "Ionia": { "state": "war", "note": "Ionia fights the invasion. Many are lost." }
+    {
+        "label":  "Titan War · about 9000 BN",
+        "title":  "The Titan War",
+        "text":  "A race of Titans fights the Vastayashei\u0027rei, the first of the Vastaya, in the First Lands. No champion is known to have been there.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+                        "Ionia":  {
+                                      "state":  "war",
+                                      "note":  "The First Lands see an ancient war of Titans."
+                                  }
+                    },
+        "champions":  [
+
+                      ],
+        "stories":  [
+
+                    ]
     },
-    "arrows": [["Noxus", "Ionia"]]
-  },
-  {
-    "label": "Modern age",
-    "title": "Shurima returns",
-    "text": "Azir rises again and his buried city comes out of the sand.",
-    "focus": [800, 680],
-    "changes": {
-      "Shurima": { "state": "thriving", "note": "Azir is back. His city stands again." },
-      "Noxus": { "state": "normal", "note": "A council of three now rules." },
-      "Ionia": { "state": "normal", "note": "The islands heal and fight to stay free." }
+    {
+        "label":  "War of the Three Sisters · about 8000 BN",
+        "title":  "The War of the Three Sisters",
+        "text":  "Three sisters rule the Freljord and fight each other. Lissandra traps the Watchers in True Ice under the Howling Abyss. The old gods Ornn and Volibear are caught in the fight.",
+        "focus":  [
+                      450,
+                      170
+                  ],
+        "changes":  {
+                        "Freljord":  {
+                                         "state":  "war",
+                                         "note":  "The Three Sisters fight and shatter the land."
+                                     },
+                        "Ionia":  {
+                                      "state":  "normal",
+                                      "note":  "Spirits and people live side by side."
+                                  }
+                    },
+        "champions":  [
+                          "Lissandra",
+                          "Volibear",
+                          "Ornn",
+                          "Ivern",
+                          "Gnar",
+                          "Nunu \u0026 Willump"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Lost Tales of Ornn",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/tales-of-ornn/"
+                        },
+                        {
+                            "title":  "The Legend of the Frozen Watchers",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/legend-of-the-frozen-watchers/"
+                        },
+                        {
+                            "title":  "The Dream Thief",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/dream-thief/"
+                        },
+                        {
+                            "title":  "The Eye in the Abyss",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/the-eye-in-the-abyss/"
+                        },
+                        {
+                            "title":  "The Hunter Hunted",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/gnar-color-story/"
+                        },
+                        {
+                            "title":  "Stormbringer",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/volibear-color-story/"
+                        },
+                        {
+                            "title":  "The Voice from the Hearth",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/ornn-color-story/"
+                        },
+                        {
+                            "title":  "Frozen Hearts",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/frozen-hearts/"
+                        },
+                        {
+                            "title":  "Gift of Venom",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/ivern-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Westward Migration · 6000 to 5000 BN",
+        "title":  "The Westward Migration",
+        "text":  "People and cultures move west across Runeterra.",
+        "focus":  [
+                      800,
+                      400
+                  ],
+        "changes":  {
+                        "Freljord":  {
+                                         "state":  "normal",
+                                         "note":  "Tribes live in the frozen north."
+                                     }
+                    },
+        "champions":  [
+
+                      ],
+        "stories":  [
+
+                    ]
+    },
+    {
+        "label":  "Golden Age of Shurima · 5000 to 2500 BN",
+        "title":  "The Golden Age of Shurima",
+        "text":  "Shurima grows into the greatest empire in the world. Its emperor lifts chosen warriors into godlike Ascended.",
+        "focus":  [
+                      800,
+                      680
+                  ],
+        "changes":  {
+                        "Shurima":  {
+                                        "state":  "thriving",
+                                        "note":  "The empire is at its height. The Ascended rule."
+                                    },
+                        "Ixtal":  {
+                                      "state":  "normal",
+                                      "note":  "A hidden jungle people command the elements."
+                                  }
+                    },
+        "champions":  [
+                          "Nasus",
+                          "Renekton"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Bloodline",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+                        },
+                        {
+                            "title":  "Ouroboros",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/nasus-color-story/"
+                        },
+                        {
+                            "title":  "Darkness Renews",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/renekton-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Rebellion of Icathia · 2500 to 2000 BN",
+        "title":  "The Rebellion of Icathia",
+        "text":  "Icathia rises against Shuriman rule. Its mages open the Void. It destroys their capital and spreads across the world.",
+        "focus":  [
+                      1015,
+                      815
+                  ],
+        "changes":  {
+                        "The Void (Icathia)":  {
+                                                   "state":  "war",
+                                                   "note":  "Icathia falls to the Void. Its monsters spread."
+                                               }
+                    },
+        "arrows":  [
+                       [
+                           "The Void (Icathia)",
+                           "Shurima"
+                       ]
+                   ],
+        "champions":  [
+                          "Zilean",
+                          "Jax",
+                          "Varus",
+                          "Nasus",
+                          "Renekton"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Where Icathia Once Stood",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/where-icathia-once-stood/"
+                        },
+                        {
+                            "title":  "None Shall Pass",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/jax-color-story/"
+                        },
+                        {
+                            "title":  "A Different Hunger",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/velkoz-color-story/"
+                        },
+                        {
+                            "title":  "Dark Kin",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/varus-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Fall of Shurima · 2000 BN",
+        "title":  "The fall of Shurima",
+        "text":  "Xerath betrays Emperor Azir during his Ascension. The Sun Disc breaks and the empire dies.",
+        "focus":  [
+                      800,
+                      680
+                  ],
+        "changes":  {
+                        "Shurima":  {
+                                        "state":  "ruined",
+                                        "note":  "The empire is gone. Only sand and ruins stay."
+                                    },
+                        "The Void (Icathia)":  {
+                                                   "state":  "ruined",
+                                                   "note":  "The Void stays quiet here, for now."
+                                               }
+                    },
+        "champions":  [
+                          "Azir",
+                          "Xerath",
+                          "Renekton",
+                          "Nasus"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Arisen",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/azir-color-story/"
+                        },
+                        {
+                            "title":  "Unbound",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/xerath-color-story/"
+                        },
+                        {
+                            "title":  "Ouroboros",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/nasus-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Great Darkin War · 2000 to 550 BN",
+        "title":  "The Great Darkin War begins",
+        "text":  "The Ascended with no emperor turn on each other and rule mortals as the Darkin. Nasus leaves the world to guard the ruins.",
+        "focus":  [
+                      800,
+                      560
+                  ],
+        "changes":  {
+                        "Shurima":  {
+                                        "state":  "war",
+                                        "note":  "The Darkin rule from here and fight everywhere."
+                                    }
+                    },
+        "champions":  [
+                          "Aatrox",
+                          "Nasus"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Legend of the Darkin",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/the-legend-of-the-darkin/"
+                        },
+                        {
+                            "title":  "Twilight of the Gods",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/twilight-of-the-gods/"
+                        },
+                        {
+                            "title":  "The Cage",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/aatrox-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Great Darkin War · 600 to 550 BN",
+        "title":  "Vladimir learns blood magic",
+        "text":  "A Darkin takes Prince Vladimir of Camavor as a hostage. Vladimir becomes the first human to learn blood magic.",
+        "focus":  [
+                      800,
+                      450
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Vladimir"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Art is Life",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/art-is-life/"
+                        },
+                        {
+                            "title":  "Alone",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/vladimir-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Great Darkin War · 600 to 550 BN",
+        "title":  "The Darkin invade Ionia",
+        "text":  "Darkin armies take most of Ionia. The Kinkou fight back with Zaahen, and seal the Darkin one by one.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+                        "Ionia":  {
+                                      "state":  "war",
+                                      "note":  "The Darkin conquer most of the islands."
+                                  }
+                    },
+        "arrows":  [
+                       [
+                           "Shurima",
+                           "Ionia"
+                       ]
+                   ],
+        "champions":  [
+                          "Zaahen",
+                          "Varus",
+                          "Kennen",
+                          "Yunara"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Dark Kin",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/varus-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Great Darkin War · 550 BN",
+        "title":  "The Darkin are sealed away",
+        "text":  "The Aspects of Targon show mortals how to seal the Darkin in their weapons. Aatrox and Naafiri are tricked and sealed.",
+        "focus":  [
+                      640,
+                      720
+                  ],
+        "changes":  {
+                        "Ionia":  {
+                                      "state":  "normal",
+                                      "note":  "The islands heal. The war becomes a fable."
+                                  },
+                        "Shurima":  {
+                                        "state":  "ruined",
+                                        "note":  "The empire is gone. Only sand and ruins stay."
+                                    }
+                    },
+        "champions":  [
+                          "Aatrox",
+                          "Naafiri",
+                          "Varus",
+                          "Zaahen",
+                          "Nasus"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Twilight of the Gods",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/twilight-of-the-gods/"
+                        },
+                        {
+                            "title":  "The Legend of the Darkin",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/the-legend-of-the-darkin/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Reign of the Iron Revenant · 400 to 100 BN",
+        "title":  "The Iron Revenant rules",
+        "text":  "The dead warlord Sahn-Uzal comes back as Mordekaiser and rules eastern Valoran from the Immortal Bastion for almost three hundred years.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+                        "Noxus":  {
+                                      "state":  "war",
+                                      "note":  "Mordekaiser rules the east from the Immortal Bastion."
+                                  }
+                    },
+        "champions":  [
+                          "Mordekaiser",
+                          "LeBlanc"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Final Reign",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/mordekaiser-color-story/"
+                        },
+                        {
+                            "title":  "Thorns of the Black Rose",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/leblanc-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Ruination of Helia · 25 BN",
+        "title":  "The Ruination",
+        "text":  "King Viego of Camavor seeks the Waters of Life for his dying queen. His quest destroys Helia and the Blessed Isles. They become the Shadow Isles.",
+        "focus":  [
+                      1405,
+                      680
+                  ],
+        "changes":  {
+                        "Shadow Isles":  {
+                                             "state":  "ruined",
+                                             "note":  "The Black Mist covers the isles. The dead do not rest."
+                                         }
+                    },
+        "champions":  [
+                          "Viego",
+                          "Kalista",
+                          "Hecarim",
+                          "Yorick",
+                          "Ryze"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "In Sight of Land",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/in-sight-of-land/"
+                        },
+                        {
+                            "title":  "The Princeling’s Lament",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/shadow-isles-story/"
+                        },
+                        {
+                            "title":  "Invocation",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/kalista-color-story/"
+                        },
+                        {
+                            "title":  "No One Lives",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/hecarim-color-story/"
+                        },
+                        {
+                            "title":  "Last Rites",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/yorick-color-story/"
+                        },
+                        {
+                            "title":  "She",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/viego-color-story/"
+                        },
+                        {
+                            "title":  "The Collection",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/thresh-color-story/"
+                        },
+                        {
+                            "title":  "An Old Friend",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/ryze-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Rune Wars · 25 to 13 BN",
+        "title":  "Kled arrives",
+        "text":  "Kled arrives on Runeterra while the world is on the edge of war.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Kled"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Where the Drakalops Roam",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/kled-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Rune Wars · 13 BN",
+        "title":  "Khom is destroyed",
+        "text":  "Two World Runes destroy the village of Khom while Ryze watches. The Rune Wars begin.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+                        "Noxus":  {
+                                      "state":  "ruined",
+                                      "note":  "The tribes hide in the Immortal Bastion from the wars."
+                                  }
+                    },
+        "champions":  [
+                          "Ryze"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "An Old Friend",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/ryze-color-story/"
+                        },
+                        {
+                            "title":  "From The Ashes",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/from-the-ashes/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Rune Wars · 13 to 3 BN",
+        "title":  "Ixtal closes its borders",
+        "text":  "Skarner and the Yun Tal hide Ixtal behind a wall of jungle. The wars do not reach it.",
+        "focus":  [
+                      1050,
+                      590
+                  ],
+        "changes":  {
+                        "Ixtal":  {
+                                      "state":  "normal",
+                                      "note":  "Hidden behind the jungle. Closed to the world."
+                                  }
+                    },
+        "champions":  [
+                          "Skarner"
+                      ],
+        "stories":  [
+
+                    ]
+    },
+    {
+        "label":  "Rune Wars · 13 to 3 BN",
+        "title":  "Kayle and Morgana are born",
+        "text":  "A couple climbs Mount Targon to find safety. The Aspect of Justice blesses them, and twin daughters are born.",
+        "focus":  [
+                      640,
+                      720
+                  ],
+        "changes":  {
+                        "Targon":  {
+                                       "state":  "thriving",
+                                       "note":  "Kayle and Morgana are born on the mountain."
+                                   }
+                    },
+        "champions":  [
+                          "Kayle",
+                          "Morgana"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Canticle of the Winged Sisters",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/canticleofthewingedsisters/"
+                        },
+                        {
+                            "title":  "In the Fires of Justice",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/kayle-color-story/"
+                        },
+                        {
+                            "title":  "Prayer to a Crumbling Shrine",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/morgana-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Rune Wars · 13 to 3 BN",
+        "title":  "Zeffira is founded",
+        "text":  "Refugees led by Orlon, with the yordle Poppy, found Zeffira in a forest of petricite trees that block magic. This is the start of Demacia.",
+        "focus":  [
+                      430,
+                      360
+                  ],
+        "changes":  {
+                        "Demacia":  {
+                                        "state":  "new",
+                                        "note":  "Zeffira is founded as a safe place from magic."
+                                    }
+                    },
+        "champions":  [
+                          "Poppy",
+                          "Kayle",
+                          "Morgana"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Slayer",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/poppy-color-story/"
+                        },
+                        {
+                            "title":  "Canticle of the Winged Sisters",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/canticleofthewingedsisters/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Rune Wars · 13 to 3 BN",
+        "title":  "Nocturne is born",
+        "text":  "Warrior-mages leave their bodies and rule the spirit realm. Their shadow magic creates Nocturne, who hunts them.",
+        "focus":  [
+                      800,
+                      450
+                  ],
+        "changes":  {
+                        "Wanderers":  {
+                                          "state":  "normal",
+                                          "note":  "Travelers and hunters roam the broken world."
+                                      }
+                    },
+        "champions":  [
+                          "Nocturne"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Shadow Door",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/nocturne-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Resurgence of Civilizations · 0 AN",
+        "title":  "Noxus endures",
+        "text":  "The Noxii tribes leave the Immortal Bastion as one people and start the Noxian calendar. The Black Rose mages helped them survive.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+                        "Noxus":  {
+                                      "state":  "new",
+                                      "note":  "The tribes become one people. Year 0."
+                                  }
+                    },
+        "champions":  [
+                          "LeBlanc"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Thorns of the Black Rose",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/leblanc-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Resurgence of Civilizations · 0 to 292 AN",
+        "title":  "Evelynn takes her new form",
+        "text":  "The Kinkou seal away forbidden shadow techniques. Evelynn takes the form she has today.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Evelynn"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Tallest Daisy",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/evelynn-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Resurgence of Civilizations · 0 to 97 AN",
+        "title":  "The Winged Protectors",
+        "text":  "Kayle and Morgana protect Demacia. They beat the Darkin Aatrox at Zeffira together.",
+        "focus":  [
+                      430,
+                      360
+                  ],
+        "changes":  {
+                        "Demacia":  {
+                                        "state":  "thriving",
+                                        "note":  "Two winged sisters guard the city."
+                                    }
+                    },
+        "champions":  [
+                          "Kayle",
+                          "Morgana",
+                          "Aatrox"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Canticle of the Winged Sisters",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/canticleofthewingedsisters/"
+                        },
+                        {
+                            "title":  "The Cage",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/aatrox-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Resurgence of Civilizations · about 97 AN",
+        "title":  "Zeffira falls",
+        "text":  "The sisters turn on each other. Their fight ruins Zeffira, and both leave Demacia. Survivors found the Great City.",
+        "focus":  [
+                      430,
+                      360
+                  ],
+        "changes":  {
+                        "Demacia":  {
+                                        "state":  "ruined",
+                                        "note":  "Zeffira lies in ruins. The survivors move on."
+                                    }
+                    },
+        "champions":  [
+                          "Kayle",
+                          "Morgana"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Canticle of the Winged Sisters",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/canticleofthewingedsisters/"
+                        },
+                        {
+                            "title":  "In the Fires of Justice",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/kayle-color-story/"
+                        },
+                        {
+                            "title":  "Prayer to a Crumbling Shrine",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/morgana-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Resurgence of Civilizations · about 97 AN",
+        "title":  "Poppy takes up Orlon\u0027s hammer",
+        "text":  "Orlon dies and gives his hammer to Poppy. She swears to find the Hero of Demacia.",
+        "focus":  [
+                      430,
+                      360
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Poppy"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Slayer",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/poppy-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Resurgence of Civilizations · 292 AN",
+        "title":  "Demacia crowns its first king",
+        "text":  "King Argostan is crowned. Demacia becomes a kingdom and a safe place from magic.",
+        "focus":  [
+                      430,
+                      360
+                  ],
+        "changes":  {
+                        "Demacia":  {
+                                        "state":  "new",
+                                        "note":  "The first king is crowned."
+                                    }
+                    },
+        "champions":  [
+
+                      ],
+        "stories":  [
+
+                    ]
+    },
+    {
+        "label":  "Resurgence of Civilizations · 292 to 349 AN",
+        "title":  "Galio is built",
+        "text":  "The sculptor Durand builds Galio, a living petricite statue, to guard Demacian soldiers against invading mages.",
+        "focus":  [
+                      430,
+                      360
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Galio"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "A Hero Wakes",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/galio-color-story/"
+                        },
+                        {
+                            "title":  "Flesh and Stone",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/flesh-and-stone/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Resurgence of Civilizations · 349 AN",
+        "title":  "Noxus becomes an empire",
+        "text":  "Noxus swears to unite all of Runeterra. It picks its first Grand General.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+                        "Noxus":  {
+                                      "state":  "thriving",
+                                      "note":  "The empire grows by conquest."
+                                  }
+                    },
+        "champions":  [
+
+                      ],
+        "stories":  [
+
+                    ]
+    },
+    {
+        "label":  "Resurgence of Civilizations · 498 AN",
+        "title":  "Nazumah rises",
+        "text":  "Monster hunters claim an oasis in the south of Shurima and build the city of Nazumah.",
+        "focus":  [
+                      800,
+                      700
+                  ],
+        "changes":  {
+                        "Shurima":  {
+                                        "state":  "normal",
+                                        "note":  "Nazumah rises in the desert. The old empire is still ruins."
+                                    }
+                    },
+        "champions":  [
+
+                      ],
+        "stories":  [
+
+                    ]
+    },
+    {
+        "label":  "Resurgence of Civilizations · 772 AN",
+        "title":  "The tragedy on the River Pilt",
+        "text":  "Chemtech bombs open a sea route and destroy the land bridge. They sink parts of Zaun. The goddess Janna saves many from the gas.",
+        "focus":  [
+                      1030,
+                      435
+                  ],
+        "changes":  {
+                        "Zaun":  {
+                                     "state":  "ruined",
+                                     "note":  "Parts of the city sink under the ground."
+                                 }
+                    },
+        "champions":  [
+                          "Janna"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Deep Breath",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/janna-color-story/"
+                        },
+                        {
+                            "title":  "City of Iron and Glass",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/zaun-cityironglass/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Resurgence of Civilizations · 787 AN",
+        "title":  "Bilgewater is settled",
+        "text":  "Outsiders find refuge in the Serpent Isles, and a port city grows. Fizz first rises from the sea around this time.",
+        "focus":  [
+                      1195,
+                      515
+                  ],
+        "changes":  {
+                        "Bilgewater":  {
+                                           "state":  "new",
+                                           "note":  "A port city starts to grow."
+                                       }
+                    },
+        "champions":  [
+                          "Fizz"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Lucky Kraken",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/fizz-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Resurgence of Civilizations · 789 AN",
+        "title":  "The Sun Gates open and Piltover is founded",
+        "text":  "Zaun is rebuilt and the Sun Gates control the sea route. Rich merchant clans found Piltover above the river.",
+        "focus":  [
+                      1040,
+                      410
+                  ],
+        "changes":  {
+                        "Piltover":  {
+                                         "state":  "new",
+                                         "note":  "Merchant clans found a city above the river."
+                                     },
+                        "Zaun":  {
+                                     "state":  "normal",
+                                     "note":  "Rebuilt in the canyon below Piltover."
+                                 }
+                    },
+        "champions":  [
+
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Progress Day",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/piltover-progress-day/"
+                        }
+                    ]
+    },
+    {
+        "label":  "First Demacian-Noxian War · 892 to 895 AN",
+        "title":  "The first Demacian and Noxian war",
+        "text":  "Noxus reaches the west and meets Demacia. Sion kills King Jarvan I at Hvardis and dies. Demacia drives Noxus back.",
+        "focus":  [
+                      620,
+                      330
+                  ],
+        "changes":  {
+                        "Demacia":  {
+                                        "state":  "war",
+                                        "note":  "Demacia stops the Noxian armies."
+                                    },
+                        "Noxus":  {
+                                      "state":  "war",
+                                      "note":  "Noxus loses its first great war."
+                                  }
+                    },
+        "arrows":  [
+                       [
+                           "Noxus",
+                           "Demacia"
+                       ]
+                   ],
+        "champions":  [
+                          "Sion"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "In the Mind of Madness",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/sion-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "First Demacian-Noxian War · 895 to 942 AN",
+        "title":  "Noxus declines",
+        "text":  "For about fifty years Demacia frees the lands of central Valoran from Noxian rule. Camille becomes the Principal Intelligencer of Clan Ferros in Piltover.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+                        "Demacia":  {
+                                        "state":  "thriving",
+                                        "note":  "A strong, proud kingdom."
+                                    },
+                        "Noxus":  {
+                                      "state":  "normal",
+                                      "note":  "Noxus is pushed back to its capital."
+                                  }
+                    },
+        "champions":  [
+                          "Camille"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Tea with the Gray Lady",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/camille-color-story/"
+                        },
+                        {
+                            "title":  "The Weakest Heart",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/camille-weakest-heart/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · about 945 to 978 AN",
+        "title":  "The reign of Darkwill",
+        "text":  "Boram Darkwill restores the strength of Noxus with new wars.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+                        "Noxus":  {
+                                      "state":  "thriving",
+                                      "note":  "Darkwill rebuilds the empire."
+                                  }
+                    },
+        "champions":  [
+
+                      ],
+        "stories":  [
+
+                    ]
+    },
+    {
+        "label":  "Recent History · 978 AN",
+        "title":  "The Medardan Succession War",
+        "text":  "The leader of House Medarda dies. The house splits between Ta\u0027Fik and Ambessa.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Ambessa",
+                          "Mel"
+                      ],
+        "stories":  [
+
+                    ]
+    },
+    {
+        "label":  "Recent History · 981 AN",
+        "title":  "Samira finishes her Noxian training",
+        "text":  "After two years, Samira ends her training as a Noxian soldier.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Samira"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Daredevil Impulse",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/samira-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 982 to 989 AN",
+        "title":  "The Era of Hextech",
+        "text":  "Hextech sparks a rush of invention in Piltover and Zaun. It also worsens the tension between the two cities.",
+        "focus":  [
+                      1040,
+                      410
+                  ],
+        "changes":  {
+                        "Piltover":  {
+                                         "state":  "thriving",
+                                         "note":  "Hextech makes the city richer."
+                                     },
+                        "Zaun":  {
+                                     "state":  "normal",
+                                     "note":  "Zaun works in the shadow of its richer neighbor."
+                                 }
+                    },
+        "champions":  [
+                          "Jayce",
+                          "Viktor",
+                          "Heimerdinger"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "A Quick Fix",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/jayce-color-story/"
+                        },
+                        {
+                            "title":  "From the Journal of Professor Cecil B. Heimerdinger",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/heimerdinger-color-story/"
+                        },
+                        {
+                            "title":  "Engineering the Nightmare",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/singed-thenightmare-story/"
+                        },
+                        {
+                            "title":  "Interrogation 101",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/vi-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 984 to 989 AN",
+        "title":  "The Avarosan and Winter\u0027s Claw rift",
+        "text":  "The Avarosan and Winter\u0027s Claw tribes split. Each fights to decide the future of the Freljord.",
+        "focus":  [
+                      450,
+                      170
+                  ],
+        "changes":  {
+                        "Freljord":  {
+                                         "state":  "war",
+                                         "note":  "The tribes split in two."
+                                     }
+                    },
+        "champions":  [
+                          "Ashe",
+                          "Sejuani",
+                          "Lissandra",
+                          "Olaf"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Harder Path",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/ashe-color-story/"
+                        },
+                        {
+                            "title":  "Silence for the Damned",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/silence-for-the-damned/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 984 to 989 AN",
+        "title":  "Noxus invades Ionia",
+        "text":  "Boram Darkwill sends Noxian warhosts to Ionia. Ionian fighters resist with the help of the Kinkou.",
+        "focus":  [
+                      980,
+                      240
+                  ],
+        "changes":  {
+                        "Noxus":  {
+                                      "state":  "war",
+                                      "note":  "Noxus invades Ionia."
+                                  },
+                        "Ionia":  {
+                                      "state":  "war",
+                                      "note":  "Ionia fights the invasion. Many are lost."
+                                  }
+                    },
+        "arrows":  [
+                       [
+                           "Noxus",
+                           "Ionia"
+                       ]
+                   ],
+        "champions":  [
+                          "Irelia",
+                          "Karma",
+                          "Riven",
+                          "Zed",
+                          "Shen",
+                          "Kennen",
+                          "Darius",
+                          "Swain"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Stains on a Name",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/irelia-color-story/"
+                        },
+                        {
+                            "title":  "Remember Me",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/karma-color-story/"
+                        },
+                        {
+                            "title":  "Seams and Scars",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/riven-color-story/"
+                        },
+                        {
+                            "title":  "The Bow, and the Kunai",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/bow-and-kunai/"
+                        },
+                        {
+                            "title":  "Severed",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/yone-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 989 to 991 AN",
+        "title":  "The Trifarix is founded",
+        "text":  "Jericho Swain takes Noxus in a coup and kills the puppet emperor. A council of three now rules, and Darius takes a seat.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+                        "Noxus":  {
+                                      "state":  "normal",
+                                      "note":  "A council of three now rules."
+                                  }
+                    },
+        "champions":  [
+                          "Swain",
+                          "Darius"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Proclamation of the Trifarix",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/proclamation-of-the-trifarix/"
+                        },
+                        {
+                            "title":  "The Principles of Strength",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/trifarian-legion/"
+                        },
+                        {
+                            "title":  "The Black Powder Plot",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/swain-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 989 to 991 AN",
+        "title":  "The Sun Disc is reborn",
+        "text":  "Azir returns as an Ascended and lifts Shurima\u0027s buried capital out of the sand.",
+        "focus":  [
+                      800,
+                      680
+                  ],
+        "changes":  {
+                        "Shurima":  {
+                                        "state":  "thriving",
+                                        "note":  "Azir is back. His city stands again."
+                                    },
+                        "Ionia":  {
+                                      "state":  "normal",
+                                      "note":  "The islands heal and fight to stay free."
+                                  }
+                    },
+        "champions":  [
+                          "Azir",
+                          "Nasus",
+                          "Renekton",
+                          "Sivir",
+                          "Taliyah"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Arisen",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/azir-color-story/"
+                        },
+                        {
+                            "title":  "Water",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/sivir-color-story/"
+                        },
+                        {
+                            "title":  "Echoes in the Stone",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/taliyah-color-story/"
+                        },
+                        {
+                            "title":  "Ouroboros",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/nasus-color-story/"
+                        },
+                        {
+                            "title":  "Bloodline",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+                        },
+                        {
+                            "title":  "The Bird and the Branch",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/bird-and-branch-story/"
+                        },
+                        {
+                            "title":  "Trial of the Masks",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/trial-of-the-masks/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 990 AN",
+        "title":  "Varus feels another Darkin",
+        "text":  "Varus arrives in Shurima and senses another Darkin in a tomb.",
+        "focus":  [
+                      800,
+                      680
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Varus"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Dark Kin",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/varus-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 990 AN",
+        "title":  "Riven and Yasuo meet in Ionia",
+        "text":  "Riven stays in Ionia after the invasion. Yasuo learns she did not murder his master on purpose.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Riven",
+                          "Yasuo"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Confessions of a Broken Blade: Part I",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-1-story/"
+                        },
+                        {
+                            "title":  "Confessions of a Broken Blade: Part 2",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-2-story/"
+                        },
+                        {
+                            "title":  "Confessions of a Broken Blade: Part 3",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-3-story/"
+                        },
+                        {
+                            "title":  "The Road to Ruin",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/the-road-to-ruin-story/"
+                        },
+                        {
+                            "title":  "A Sword Without a Sheath",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/a-sword-without-a-sheath-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 990 AN",
+        "title":  "The rescue of the Demacian Prince",
+        "text":  "Noxus and Demacia fight again. Prince Jarvan IV vanishes after an ambush in the Argent Mountains. Garen survives and returns his fallen comrades\u0027 daggers to their families.",
+        "focus":  [
+                      620,
+                      330
+                  ],
+        "changes":  {
+                        "Demacia":  {
+                                        "state":  "war",
+                                        "note":  "The kingdom searches for its prince."
+                                    },
+                        "Noxus":  {
+                                      "state":  "war",
+                                      "note":  "Noxus ambushes Demacia again."
+                                  }
+                    },
+        "arrows":  [
+                       [
+                           "Noxus",
+                           "Demacia"
+                       ]
+                   ],
+        "champions":  [
+                          "Jarvan IV",
+                          "Garen"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Ivory, Ebony, Jasper",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/jarvaniv-color-story/"
+                        },
+                        {
+                            "title":  "The Soldier and the Hag",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/garen-color-story/"
+                        },
+                        {
+                            "title":  "For Demacia",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 990 AN",
+        "title":  "Vayne, Locke and Evelynn at Brookhollow",
+        "text":  "Locke traps Evelynn but lets her go in return for news of Vayne. Vayne is possessed by a demon, and Locke frees her.",
+        "focus":  [
+                      430,
+                      360
+                  ],
+        "changes":  {
+                        "Noxus":  {
+                                      "state":  "normal",
+                                      "note":  "A council of three now rules."
+                                  },
+                        "Demacia":  {
+                                        "state":  "thriving",
+                                        "note":  "A strong, proud kingdom."
+                                    }
+                    },
+        "champions":  [
+                          "Vayne",
+                          "Evelynn"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Tallest Daisy",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/evelynn-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 993 to 994 AN",
+        "title":  "The fall of the Reaver King",
+        "text":  "Captain Fortune sinks the flagship of the Reaver King, Gangplank, in a quest for revenge.",
+        "focus":  [
+                      1195,
+                      515
+                  ],
+        "changes":  {
+                        "Bilgewater":  {
+                                           "state":  "war",
+                                           "note":  "The Reaver King\u0027s fleet is sunk."
+                                       }
+                    },
+        "champions":  [
+                          "Miss Fortune",
+                          "Gangplank"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Burning Tides",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/bilgewater-story/"
+                        },
+                        {
+                            "title":  "Down Among The Dead Men",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/missfortune-color-story/"
+                        },
+                        {
+                            "title":  "Blood in the Water",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/gangplank-color-story/"
+                        },
+                        {
+                            "title":  "Shadow and Fortune",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 995 AN",
+        "title":  "Annie\u0027s powers wake",
+        "text":  "Annie loses her family in a fire she started. Her teddy bear Tibbers comes alive.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+                        "Bilgewater":  {
+                                           "state":  "normal",
+                                           "note":  "The port lives on without its Reaver King."
+                                       }
+                    },
+        "champions":  [
+                          "Annie"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Trouble",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/annie-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 995 AN",
+        "title":  "Qiyana meets Aliay in Ixtal",
+        "text":  "Aliay Qunlan becomes a Yun Tal and meets Qiyana. They both want to change Ixtal.",
+        "focus":  [
+                      1050,
+                      590
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Qiyana"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Fit to Rule",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/qiyana-color-story/"
+                        },
+                        {
+                            "title":  "The Axiomata",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/axiomata/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN onward",
+        "title":  "The Great Mage Rebellion",
+        "text":  "The mage Sylas escapes and sparks a rebellion against Demacia\u0027s anti-magic laws.",
+        "focus":  [
+                      430,
+                      360
+                  ],
+        "changes":  {
+                        "Demacia":  {
+                                        "state":  "war",
+                                        "note":  "Mages rise against the crown."
+                                    }
+                    },
+        "champions":  [
+                          "Sylas",
+                          "Lux",
+                          "Garen",
+                          "Jarvan IV",
+                          "Vayne"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Recruit",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/sylas-color-story/"
+                        },
+                        {
+                            "title":  "Turmoil",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/turmoil/"
+                        },
+                        {
+                            "title":  "The Shackles of Belief",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/shackles-of-belief/"
+                        },
+                        {
+                            "title":  "Last Light",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/lux-color-story/"
+                        },
+                        {
+                            "title":  "Flesh and Stone",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/flesh-and-stone/"
+                        },
+                        {
+                            "title":  "For Demacia",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "Yasuo and Jing",
+        "text":  "Yasuo defends the blind elder Jing from bandits at her teahouse.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Yasuo"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Brotherhood",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/yasuo-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "Noxian spies in Piltover",
+        "text":  "Caitlyn finds a Noxian spy and sends her away. A second spy steals a trade map from Clan Medarda.",
+        "focus":  [
+                      1040,
+                      395
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Caitlyn",
+                          "Vi"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Progress Day",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/piltover-progress-day/"
+                        },
+                        {
+                            "title":  "The Thrill of the Chase",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/caitlyn-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "The Battle of Basilich",
+        "text":  "The stewardess of Basilich turns on Noxus. Darius and Draven storm the walls and retake the city.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Darius",
+                          "Draven"
+                      ],
+        "stories":  [
+
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "Draven meets the yordles",
+        "text":  "On the way home from Basilich, Draven fights Lulu and Tristana, who guard a Bandlewood.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Draven",
+                          "Lulu",
+                          "Tristana"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Whispering Doodad",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/the-whispering-doodad/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "Nami becomes the Tidecaller",
+        "text":  "Nami goes to the surface to find the Aspect of the Moon.",
+        "focus":  [
+                      1195,
+                      515
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Nami"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "First Steps",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/nami-first-steps/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "Kai\u0027Sa returns to the surface",
+        "text":  "Kai\u0027Sa leaves the Great Sai. She shows a desert settlement the Void threat and draws the Voidborn to herself.",
+        "focus":  [
+                      800,
+                      680
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Kai\u0027Sa"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Girl Who Came Back",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/kaisa-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "Zoe comes back",
+        "text":  "Zoe returns after thousands of years. Her meteor makes a crater that reveals a World Rune.",
+        "focus":  [
+                      640,
+                      720
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Zoe"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Meet Zoe",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/zoe-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "Xayah and Rakan free Vlotah",
+        "text":  "Xayah and Rakan destroy quinlons that trap wild magic. Xayah fights Zed during the mission.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Xayah",
+                          "Rakan",
+                          "Zed"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Nothing Rhymes with Tubebow",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/rakan-color-story/"
+                        },
+                        {
+                            "title":  "Puboe Prison Break",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/xayah-color-story/"
+                        },
+                        {
+                            "title":  "A Piece of Shadow Cake",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/piece-of-shadow-cake/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "Urgot is caught in Piltover",
+        "text":  "Urgot attacks the merchant clans. Vi and Caitlyn catch him and lock him up.",
+        "focus":  [
+                      1040,
+                      395
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Urgot",
+                          "Vi",
+                          "Caitlyn"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Son of Ur",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/urgot-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "Samira gets her guns",
+        "text":  "Samira gets new guns and starts to look for Rell.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Samira"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Daredevil Impulse",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/samira-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "Syndra is freed",
+        "text":  "Syndra breaks out of her prison and lifts the ruined castle of Fae\u0027lor into the sky. Noxus prepares a second invasion of Ionia.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+                        "Ionia":  {
+                                      "state":  "war",
+                                      "note":  "Syndra\u0027s power shakes the islands. Noxus plans a second invasion."
+                                  }
+                    },
+        "champions":  [
+                          "Syndra"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Dreaming Pool",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/the-dreaming-pool/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "The hunt for Riven",
+        "text":  "Her old battle sisters track Riven down in Ionia. She fights to keep her runeblade, and is taken back to Noxus.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Riven"
+                      ],
+        "stories":  [
+
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "Ahri hires Yasuo",
+        "text":  "The Spirit Blossom Festival returns. Ahri hires Yasuo as a bodyguard for a trip to Bilgewater.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Ahri",
+                          "Yasuo"
+                      ],
+        "stories":  [
+
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "Kayn takes Rhaast",
+        "text":  "Kayn takes up the Darkin scythe Rhaast.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Kayn"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Blade of Millennia",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/kayn-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "The Destruction of Nanthee",
+        "text":  "Kusho frees the killer Jhin. Jhin clashes with Shen and Zed, and blows up the village of Nanthee as he escapes.",
+        "focus":  [
+                      1150,
+                      160
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Jhin",
+                          "Shen",
+                          "Zed",
+                          "Kayn",
+                          "Akali"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Man with the Steel Cane",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/jhin-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 AN",
+        "title":  "The death of Kusho",
+        "text":  "Akali, Shen and Zed catch Jhin in Piltover. Zed learns who freed him and kills Kusho.",
+        "focus":  [
+                      1040,
+                      395
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Zed",
+                          "Kayn",
+                          "Jhin",
+                          "Akali",
+                          "Camille"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Man with the Steel Cane",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/jhin-color-story/"
+                        },
+                        {
+                            "title":  "The Blade of Millennia",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/kayn-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 996 to 997 AN",
+        "title":  "The return of the Ruined King",
+        "text":  "Viego comes back and spreads the Black Mist to find his dead wife. The Sentinels of Light gather to stop him.",
+        "focus":  [
+                      1405,
+                      680
+                  ],
+        "changes":  {
+                        "Shadow Isles":  {
+                                             "state":  "war",
+                                             "note":  "Viego leads the Black Mist out across the world."
+                                         },
+                        "Zaun":  {
+                                     "state":  "war",
+                                     "note":  "The Black Mist reaches the undercity."
+                                 }
+                    },
+        "arrows":  [
+                       [
+                           "Shadow Isles",
+                           "Zaun"
+                       ]
+                   ],
+        "champions":  [
+                          "Viego",
+                          "Kalista",
+                          "Hecarim",
+                          "Yorick",
+                          "Thresh",
+                          "Maokai",
+                          "Gwen",
+                          "Lucian",
+                          "Senna"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Redeemed",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/redeemed/"
+                        },
+                        {
+                            "title":  "She",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/viego-color-story/"
+                        },
+                        {
+                            "title":  "The Voices of the Dead",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/senna-color-story/"
+                        },
+                        {
+                            "title":  "Hunter of Shadows",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/lucian-color-story/"
+                        },
+                        {
+                            "title":  "Homebound",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/homebound/"
+                        },
+                        {
+                            "title":  "The Stranger Who Sews",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/gwen-color-story/"
+                        },
+                        {
+                            "title":  "Nightbloom",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/maokai-color-story/"
+                        },
+                        {
+                            "title":  "The Echoes Left Behind",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/the-echoes-left-behind/"
+                        },
+                        {
+                            "title":  "The Despoiler of Havenfall",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/despoiler-of-havenfall/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 997 AN",
+        "title":  "Winter\u0027s Claw hunts Ornn\u0027s cauldron",
+        "text":  "After Viego is sealed, Olaf and Sejuani fight the Ursine tribe for a lost artifact. Volibear shows himself in the battle.",
+        "focus":  [
+                      450,
+                      170
+                  ],
+        "changes":  {
+                        "Shadow Isles":  {
+                                             "state":  "ruined",
+                                             "note":  "Viego is sealed away. The Mist still leaks."
+                                         },
+                        "Freljord":  {
+                                         "state":  "normal",
+                                         "note":  "Three tribes fight for the north."
+                                     }
+                    },
+        "champions":  [
+                          "Olaf",
+                          "Sejuani",
+                          "Volibear"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Stormbringer",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/volibear-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 997 AN",
+        "title":  "Leona faces Atreus",
+        "text":  "Atreus comes back to Mount Targon hurt and is found. He faces Leona and the Solari on a celestial temple.",
+        "focus":  [
+                      640,
+                      720
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Leona"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Light Bringer",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/leona-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 997 AN",
+        "title":  "Zeri helps Zaun",
+        "text":  "After the Black Mist hits Zaun, Zeri helps the people any way she can.",
+        "focus":  [
+                      1030,
+                      435
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Zeri"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Unexpected Spark",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/zeri-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 997 AN",
+        "title":  "Graves and Twisted Fate pull a heist",
+        "text":  "Graves and Twisted Fate rob a diving company. The ship explodes, and the two learn they care for each other.",
+        "focus":  [
+                      1195,
+                      515
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Graves",
+                          "Twisted Fate"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "The Boys and Bombolini",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/the-boys-and-bombolini/"
+                        },
+                        {
+                            "title":  "Destiny and Fate",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/destiny-and-fate/"
+                        },
+                        {
+                            "title":  "One Last Shot",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/graves-color-story/"
+                        },
+                        {
+                            "title":  "Double Down",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/twistedfate-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 997 AN",
+        "title":  "Ezreal raids a Shuriman tomb",
+        "text":  "Ezreal raids a tomb for the Tear of the Goddess. Voidlings attack. Kai\u0027Sa saves him and they fight together.",
+        "focus":  [
+                      800,
+                      680
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Ezreal",
+                          "Kai\u0027Sa"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "An Explorer\u0027s Journey",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/an-explorers-journey/"
+                        },
+                        {
+                            "title":  "The Curator\u0027s Gambit",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/the-curators-gambit/"
+                        },
+                        {
+                            "title":  "The Elixir of Uloa",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/ezreal-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 997 AN",
+        "title":  "Urgot is freed",
+        "text":  "Zaun criminals free Urgot. Caitlyn and Vi beat him again.",
+        "focus":  [
+                      1040,
+                      395
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Urgot",
+                          "Caitlyn",
+                          "Vi"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Son of Ur",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/urgot-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 997 AN",
+        "title":  "Annie burns down Ravenbloom",
+        "text":  "A Black Rose scout brings Annie to Noxus. She sets fire to the Ravenbloom academy as a prank.",
+        "focus":  [
+                      800,
+                      310
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Annie"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Trouble",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/annie-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 997 AN",
+        "title":  "Bel\u0027Veth swallows Belveth",
+        "text":  "The Empress of the Void swallows the Shuriman port city of Belveth and the sea around it.",
+        "focus":  [
+                      800,
+                      680
+                  ],
+        "changes":  {
+                        "The Void (Icathia)":  {
+                                                   "state":  "war",
+                                                   "note":  "The Void spreads again."
+                                               }
+                    },
+        "champions":  [
+                          "Bel\u0027Veth"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Pinwheel",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/belveth-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 997 AN",
+        "title":  "Taliyah and Kai\u0027Sa find Xolan",
+        "text":  "Taliyah, Kai\u0027Sa and refugee children reach the ruined city of Xolan. Rek\u0027Sai and the Xer\u0027Sai corner them.",
+        "focus":  [
+                      800,
+                      700
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Taliyah",
+                          "Kai\u0027Sa",
+                          "Rek\u0027Sai"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Sai Kahleek",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/reksai-color-story/"
+                        },
+                        {
+                            "title":  "Hollowspun",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/hollowspun/"
+                        },
+                        {
+                            "title":  "Echoes in the Stone",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/taliyah-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Recent History · 997 AN",
+        "title":  "Kai\u0027Sa meets the Void\u0027s empress",
+        "text":  "Bel\u0027Veth captures Kai\u0027Sa. She says Kai\u0027Sa\u0027s father, Kassadin, is alive but lost to the Void.",
+        "focus":  [
+                      1015,
+                      815
+                  ],
+        "changes":  {
+
+                    },
+        "champions":  [
+                          "Kai\u0027Sa",
+                          "Bel\u0027Veth",
+                          "Kassadin"
+                      ],
+        "stories":  [
+                        {
+                            "title":  "Hollowspun",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/hollowspun/"
+                        },
+                        {
+                            "title":  "Pinwheel",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/belveth-color-story/"
+                        },
+                        {
+                            "title":  "Whom Does the Desert Know?",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/kassadin-color-story/"
+                        }
+                    ]
+    },
+    {
+        "label":  "Now · 997 AN",
+        "title":  "Today",
+        "text":  "This is the present day. Every champion is shown.",
+        "focus":  null,
+        "changes":  {
+                        "Shadow Isles":  {
+                                             "state":  "ruined",
+                                             "note":  "The Black Mist still leaks."
+                                         }
+                    },
+        "champions":  "*",
+        "stories":  [
+
+                    ]
     }
-  },
-  {
-    "label": "Now",
-    "title": "Today",
-    "text": "Piltover and Zaun are in conflict. The Freljord is split. The Shadow Isles still leak mist.",
-    "focus": null,
-    "changes": {
-      "Piltover": { "state": "war", "note": "Tension with Zaun breaks into conflict." },
-      "Zaun": { "state": "war", "note": "The undercity fights for its own voice." }
-    }
-  }
 ]

@@ -30,11 +30,10 @@ const playBtn = document.getElementById("play");
 const eraLabel = document.getElementById("era");
 const eventTitle = document.getElementById("event-title");
 const eventText = document.getElementById("event-text");
+const eventStories = document.getElementById("event-stories");
 
 let places = [];
 let events = [];
-let eras = { default: 6, overrides: {} }; // from data/champion_eras.json
-let placeFirst = {}; // place name -> first event index where it exists
 let currentIndex = 0; // current slider position
 let currentStates = {}; // place name -> { state, note }
 let markers = [];
@@ -51,13 +50,13 @@ function norm(name) {
   return name.replace(/[\u2018\u2019]/g, "'");
 }
 
-// Champions of a place who exist at the current slider position.
+// Champions of a place who took part in the current event.
+// An event's "champions" is a list of names, or "*" for everyone.
 function visibleChampions(place) {
-  const first = placeFirst[place.name] ?? 0;
-  return place.champions.filter((c) => {
-    const when = eras.overrides[norm(c)] ?? eras.default;
-    return currentIndex >= Math.max(when, first);
-  });
+  const taking = events[currentIndex].champions;
+  if (taking === "*") return place.champions;
+  const names = new Set(taking.map(norm));
+  return place.champions.filter((c) => names.has(norm(c)));
 }
 
 function showPlace(place) {
@@ -82,8 +81,9 @@ function showPlace(place) {
   const here = visibleChampions(place);
   const count = document.createElement("p");
   count.className = "era-note";
-  count.textContent =
-    here.length + " of " + place.champions.length + " champions are here at this time.";
+  count.textContent = here.length
+    ? here.length + " champion(s) from here took part in this event:"
+    : "No champion from here took part in this event.";
   info.append(count);
   here.forEach((c) => {
     const tag = document.createElement("span");
@@ -98,23 +98,29 @@ function drawMarkers() {
   const q = search.value.toLowerCase();
   markers = [];
   places.forEach((place) => {
-    const status = currentStates[place.name];
-    if (!status) return; // not on the map yet in this era
     const here = visibleChampions(place);
+    // A place not founded yet still shows if one of its champions is in this event.
+    const status =
+      currentStates[place.name] ||
+      (here.length ? { state: "normal", note: "Not founded yet, but its champions are here." } : null);
+    if (!status) return;
     const match =
       place.name.toLowerCase().includes(q) ||
       here.some((c) => c.toLowerCase().includes(q));
     if (!match) return;
     const color = STATE_COLORS[status.state] || STATE_COLORS.normal;
     const marker = L.circleMarker(toLatLng(place.x, place.y), {
-      radius: 11,
+      radius: here.length ? 12 : 8,
       color: "#000",
       weight: 2,
       fillColor: color,
-      fillOpacity: 0.9,
+      // Places with nobody in this event are dimmed.
+      fillOpacity: here.length ? 0.95 : 0.35,
     }).addTo(map);
     marker.bindTooltip(
-      place.name + " (" + here.length + " champions)" + (status.note ? ": " + status.note : "")
+      place.name +
+        " (" + here.length + " in this event)" +
+        (status.note ? ": " + status.note : "")
     );
     marker.on("click", () => showPlace(place));
     markers.push(marker);
@@ -152,6 +158,22 @@ function showEvent(index) {
   eraLabel.textContent = event.label;
   eventTitle.textContent = event.title;
   eventText.textContent = event.text;
+
+  // Links to the short stories for this event (they open on Riot's Universe site).
+  eventStories.innerHTML = "";
+  if (event.stories && event.stories.length) {
+    const label = document.createElement("strong");
+    label.textContent = "Short stories:";
+    eventStories.append(label);
+    event.stories.forEach((s) => {
+      const a = document.createElement("a");
+      a.href = s.url;
+      a.textContent = s.title;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      eventStories.append(a);
+    });
+  }
   drawArrows(event);
   drawMarkers();
 
@@ -205,18 +227,10 @@ search.addEventListener("input", drawMarkers);
 Promise.all([
   fetch("data/places.json").then((res) => res.json()),
   fetch("data/events.json").then((res) => res.json()),
-  fetch("data/champion_eras.json").then((res) => res.json()),
 ])
-  .then(([placeData, eventData, eraData]) => {
+  .then(([placeData, eventData]) => {
     places = placeData;
     events = eventData;
-    eras = eraData;
-    // Find the first event where each place exists.
-    events.forEach((ev, i) => {
-      Object.keys(ev.changes || {}).forEach((name) => {
-        if (!(name in placeFirst)) placeFirst[name] = i;
-      });
-    });
     // Places with "spots" jump to a random spot on every page load.
     places.forEach((p) => {
       if (p.spots) {
