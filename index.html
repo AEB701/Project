@@ -10,9 +10,12 @@
 <body>
   <header>
     <h1>Runeterra Lore Map</h1>
-    <input id="search" type="search" placeholder="Search places or champions...">
+    <input id="search" type="search" placeholder="Search events, places or champions...">
   </header>
   <main>
+    <nav id="eventlist" aria-label="Events">
+      <div id="event-list"></div>
+    </nav>
     <div id="map"></div>
     <aside id="info">
       <h2>Pick a place</h2>
@@ -20,17 +23,20 @@
     </aside>
   </main>
   <section id="timeline">
+    <div id="era-bar" aria-label="Jump to an age"></div>
     <div class="timeline-top">
+      <button id="prev" type="button" title="Previous event (left arrow)">&larr; Previous</button>
+      <button id="next" type="button" title="Next event (right arrow)">Next &rarr;</button>
       <button id="play" type="button">Play</button>
+      <span id="counter"></span>
       <span id="era"></span>
       <strong id="event-title"></strong>
     </div>
-    <input id="slider" type="range" min="0" max="0" step="1" value="0" aria-label="Timeline">
-    <div class="timeline-ends"><span>Aurelion Sol forges the stars</span><span>Today</span></div>
     <p id="event-text"></p>
+    <div id="event-people" class="people"></div>
     <div id="event-stories" class="stories"></div>
     <div id="event-moves" class="stories moves"></div>
-    <p class="hint">Only champions who took part in the event are shown. Dim pins have nobody in this event.</p>
+    <p class="hint">Keys: left and right arrows move one event, Page Up and Page Down move ten, Home and End jump to the ends. Only champions who took part in the event are shown. Dim pins have nobody in this event.</p>
     <div class="legend">
       <span><i style="background:#4fc36b"></i>Thriving</span>
       <span><i style="background:#c8aa6e"></i>Normal</span>

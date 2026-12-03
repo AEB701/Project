@@ -25,7 +25,12 @@ map.fitBounds(bounds);
 
 const info = document.getElementById("info");
 const search = document.getElementById("search");
-const slider = document.getElementById("slider");
+const prevBtn = document.getElementById("prev");
+const nextBtn = document.getElementById("next");
+const counter = document.getElementById("counter");
+const eraBar = document.getElementById("era-bar");
+const eventList = document.getElementById("event-list");
+const eventPeople = document.getElementById("event-people");
 const playBtn = document.getElementById("play");
 const eraLabel = document.getElementById("era");
 const eventTitle = document.getElementById("event-title");
@@ -35,7 +40,7 @@ const eventMoves = document.getElementById("event-moves");
 
 let places = [];
 let events = [];
-let currentIndex = 0; // current slider position
+let currentIndex = 0; // current event
 let currentStates = {}; // place name -> { state, note }
 let markers = [];
 let arrowLayer = L.layerGroup().addTo(map);
@@ -193,8 +198,14 @@ function showChampionStories(name, box) {
 
 function drawMarkers() {
   markers.forEach((m) => m.remove());
-  const q = search.value.toLowerCase();
+  const q = search.value.trim().toLowerCase();
   markers = [];
+  // The one search box also finds events. Only filter the pins when the
+  // text matches a place or a champion here, so an event search keeps every pin.
+  const pinHit = (p) =>
+    p.name.toLowerCase().includes(q) ||
+    visibleChampions(p).some((c) => c.toLowerCase().includes(q));
+  const filterPins = q !== "" && places.some(pinHit);
   places.forEach((place) => {
     const here = visibleChampions(place);
     // A place not founded yet still shows if one of its champions is in this event.
@@ -202,10 +213,7 @@ function drawMarkers() {
       currentStates[place.name] ||
       (here.length ? { state: "normal", note: "Not founded yet, but its champions are here." } : null);
     if (!status) return;
-    const match =
-      place.name.toLowerCase().includes(q) ||
-      here.some((c) => c.toLowerCase().includes(q));
-    if (!match) return;
+    if (filterPins && !pinHit(place)) return;
     const color = STATE_COLORS[status.state] || STATE_COLORS.normal;
     // Each place shows its own symbol. The ring colour shows its state.
     // Places with nobody in this event are smaller and dimmed.
@@ -303,7 +311,57 @@ function drawMoves(event) {
   });
 }
 
-// Apply every event from the start up to the slider position.
+// Open a champion's lore and short stories in the side panel.
+function openChampion(name) {
+  info.innerHTML = "";
+  selectedName = null;
+  const box = document.createElement("div");
+  box.className = "champ-stories";
+  info.append(box);
+  showChampionStories(name, box);
+}
+
+// The bottom summary: who took part in this event, grouped by where they are shown.
+function renderPeople(event) {
+  eventPeople.innerHTML = "";
+  const label = document.createElement("strong");
+  label.textContent = "Who took part:";
+  eventPeople.append(label);
+
+  if (event.champions === "*") {
+    const all = document.createElement("span");
+    all.textContent = " Everyone. This is the present day, so every champion is on the map.";
+    eventPeople.append(all);
+    return;
+  }
+  const groups = Object.entries(currentLocs.byPlace);
+  if (!groups.length) {
+    const none = document.createElement("span");
+    none.textContent = " No champion is known to have taken part.";
+    eventPeople.append(none);
+    return;
+  }
+  groups.forEach(([placeName, names]) => {
+    const row = document.createElement("div");
+    row.className = "people-row";
+    const where = document.createElement("span");
+    where.className = "people-where";
+    where.textContent = placeName + ":";
+    row.append(where);
+    names.forEach((n) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "tag";
+      b.textContent = n;
+      b.title = "Show lore and short stories";
+      b.addEventListener("click", () => openChampion(n));
+      row.append(b);
+    });
+    eventPeople.append(row);
+  });
+}
+
+// Apply every event from the start up to this one.
 function showEvent(index) {
   currentIndex = index;
   currentStates = {};
@@ -333,6 +391,7 @@ function showEvent(index) {
     });
   }
   currentLocs = locationsFor(event);
+  renderPeople(event);
   drawArrows(event);
   drawMoves(event);
   drawMarkers();
@@ -356,6 +415,131 @@ function showEvent(index) {
   }
 }
 
+// ---------------------------------------------------------------
+// Navigation: previous/next, era buttons, a searchable event list,
+// keyboard arrows and play. (This replaces the old slider.)
+// ---------------------------------------------------------------
+
+// The era name is the part of the label before " . " or " - ".
+function eraOf(event) {
+  return event.label.split(/\s+[^\w\s]\s+/)[0].trim();
+}
+
+// Groups of eras used for the big buttons and the list sections.
+const AGES = [
+  {
+    name: "Ancient",
+    keys: ["Primordial Age", "Titan War", "War of the Three Sisters", "Westward Migration",
+      "Golden Age of Shurima", "Rebellion of Icathia", "Fall of Shurima"],
+  },
+  { name: "Darkin and Revenant", keys: ["Great Darkin War", "Reign of the Iron Revenant"] },
+  { name: "Ruination and Rune Wars", keys: ["Ruination of Helia", "Rune Wars"] },
+  { name: "Rise of nations", keys: ["Resurgence of Civilizations", "First Demacian-Noxian War"] },
+  {
+    name: "Recent history",
+    keys: ["Recent History", "Era of Hextech", "Noxian Invasion of Ionia", "Return of the Ruined King",
+      "Great Mage Rebellion", "Fall of the Reaver King", "Rescue of the Demacian Prince"],
+  },
+  { name: "Short stories", keys: ["Short story"] },
+  { name: "Champion lore", keys: ["Champion lore"] },
+  { name: "Today", keys: ["Now"] },
+];
+
+let eventAge = []; // event index -> index in AGES
+let itemButtons = []; // event index -> list button
+let ageButtons = []; // age index -> era button
+let ageSections = []; // age index -> <details>
+
+function buildNav() {
+  let last = 0;
+  eventAge = events.map((e) => {
+    const key = eraOf(e);
+    const a = AGES.findIndex((age) => age.keys.includes(key));
+    if (a >= 0) last = a;
+    return last;
+  });
+
+  eraBar.innerHTML = "";
+  eventList.innerHTML = "";
+  itemButtons = [];
+  ageButtons = [];
+  ageSections = [];
+
+  AGES.forEach((age, a) => {
+    const first = eventAge.indexOf(a);
+    if (first < 0) return;
+
+    const chip = document.createElement("button");
+    chip.type = "button";
+    chip.className = "era-chip";
+    chip.textContent = age.name;
+    chip.addEventListener("click", () => goTo(first, true));
+    eraBar.append(chip);
+    ageButtons[a] = chip;
+
+    const section = document.createElement("details");
+    section.className = "age";
+    const summary = document.createElement("summary");
+    const count = eventAge.filter((x) => x === a).length;
+    summary.textContent = age.name + " (" + count + ")";
+    section.append(summary);
+    ageSections[a] = section;
+    eventList.append(section);
+  });
+
+  events.forEach((e, i) => {
+    const item = document.createElement("button");
+    item.type = "button";
+    item.className = "event-item";
+    const title = document.createElement("span");
+    title.className = "event-item-title";
+    title.textContent = e.title;
+    const era = document.createElement("span");
+    era.className = "event-item-era";
+    era.textContent = e.label;
+    item.append(title, era);
+    item.addEventListener("click", () => goTo(i, true));
+    ageSections[eventAge[i]].append(item);
+    itemButtons[i] = item;
+  });
+}
+
+// Show an event and update every navigation control.
+function goTo(index, stop) {
+  if (stop) stopPlaying();
+  index = Math.max(0, Math.min(events.length - 1, index));
+  showEvent(index);
+
+  counter.textContent = "Event " + (index + 1) + " of " + events.length;
+  prevBtn.disabled = index === 0;
+  nextBtn.disabled = index === events.length - 1;
+
+  itemButtons.forEach((b, i) => b.classList.toggle("active", i === index));
+  ageButtons.forEach((b, a) => b && b.classList.toggle("active", a === eventAge[index]));
+  const section = ageSections[eventAge[index]];
+  if (section && !search.value) section.open = true;
+  itemButtons[index].scrollIntoView({ block: "nearest" });
+}
+
+// Filter the list by event title, era or champion name.
+function filterList() {
+  const q = search.value.trim().toLowerCase();
+  events.forEach((e, i) => {
+    const names = e.champions === "*" ? "" : e.champions.join(" ");
+    const hay = (e.title + " " + e.label + " " + names).toLowerCase();
+    itemButtons[i].hidden = q !== "" && !hay.includes(q);
+  });
+  ageSections.forEach((section, a) => {
+    if (!section) return;
+    const anyShown = itemButtons.some((b, i) => eventAge[i] === a && !b.hidden);
+    section.hidden = !anyShown;
+    if (q) section.open = anyShown;
+  });
+  if (!q) {
+    ageSections.forEach((s, a) => s && (s.open = a === eventAge[currentIndex]));
+  }
+}
+
 let timer = null;
 function stopPlaying() {
   clearInterval(timer);
@@ -367,26 +551,45 @@ playBtn.addEventListener("click", () => {
     stopPlaying();
     return;
   }
-  if (Number(slider.value) >= events.length - 1) {
-    slider.value = 0;
-    showEvent(0);
-  }
+  if (currentIndex >= events.length - 1) goTo(0, true);
   playBtn.textContent = "Pause";
   timer = setInterval(() => {
-    const next = Number(slider.value) + 1;
-    if (next >= events.length) {
+    if (currentIndex >= events.length - 1) {
       stopPlaying();
       return;
     }
-    slider.value = next;
-    showEvent(next);
+    goTo(currentIndex + 1, false);
   }, 3500);
 });
-slider.addEventListener("input", () => {
-  stopPlaying();
-  showEvent(Number(slider.value));
+prevBtn.addEventListener("click", () => goTo(currentIndex - 1, true));
+nextBtn.addEventListener("click", () => goTo(currentIndex + 1, true));
+// One search box: it filters the event list and the pins on the map.
+search.addEventListener("input", () => {
+  filterList();
+  drawMarkers();
 });
-search.addEventListener("input", drawMarkers);
+
+// Keyboard: left/right = previous/next, page up/down = 10 events, home/end = first/last.
+document.addEventListener("keydown", (ev) => {
+  const tag = ev.target && ev.target.tagName;
+  if (tag === "INPUT" || tag === "TEXTAREA") return;
+  const keys = {
+    ArrowLeft: -1,
+    ArrowRight: 1,
+    PageUp: -10,
+    PageDown: 10,
+  };
+  if (ev.key in keys) {
+    ev.preventDefault();
+    goTo(currentIndex + keys[ev.key], true);
+  } else if (ev.key === "Home") {
+    ev.preventDefault();
+    goTo(0, true);
+  } else if (ev.key === "End") {
+    ev.preventDefault();
+    goTo(events.length - 1, true);
+  }
+});
 
 Promise.all([
   fetch("data/places.json").then((res) => res.json()),
@@ -408,10 +611,10 @@ Promise.all([
       }
     });
     places.forEach((p) => p.champions.forEach((c) => (championHome[norm(c)] = p.name)));
-    slider.max = events.length - 1;
-    slider.value = events.length - 1; // start on "today"
-    showEvent(events.length - 1);
+    buildNav();
+    goTo(events.length - 1, true); // start on "today"
   })
-  .catch(() => {
+  .catch((err) => {
+    console.error(err);
     info.textContent = "Could not load data. Run a local server (see README).";
   });

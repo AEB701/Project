@@ -70,3 +70,26 @@ button.tag:hover { background: #3b4a8a; }
 button.tag.visitor { outline: 1px dashed #38d6ff; }
 .moves .move.guess { color: #9fb7c0; font-style: italic; }
 .move-label.guess { font-weight: normal; border-style: dashed; }
+
+/* Navigation: event list, age buttons, previous and next */
+#eventlist { width: 280px; display: flex; flex-direction: column; background: #131a33; border-right: 1px solid #2a3563; min-height: 0; }
+#list-search { margin: 0.5rem; padding: 0.4rem; border-radius: 4px; border: 1px solid #444; }
+#event-list { flex: 1; overflow-y: auto; padding: 0 0.5rem 0.5rem; }
+.age > summary { cursor: pointer; padding: 0.35rem 0.2rem; color: #c8aa6e; font-weight: bold; }
+.event-item { display: block; width: 100%; text-align: left; padding: 0.35rem 0.5rem; margin: 2px 0; border: 1px solid transparent; border-radius: 4px; background: #1a2347; color: #e8e6df; cursor: pointer; }
+.event-item:hover { background: #26336a; }
+.event-item.active { border-color: #c8aa6e; background: #2d3a73; }
+.event-item[hidden], .age[hidden] { display: none; }
+.event-item-title { display: block; font-size: 0.85rem; }
+.event-item-era { display: block; font-size: 0.7rem; color: #9aa3c7; }
+#era-bar { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-bottom: 0.4rem; }
+.era-chip { padding: 0.25rem 0.7rem; border-radius: 12px; border: 1px solid #2a3563; background: #131a33; color: #cfcab8; cursor: pointer; font-size: 0.8rem; }
+.era-chip:hover { border-color: #c8aa6e; }
+.era-chip.active { background: #c8aa6e; color: #0b1020; border-color: #c8aa6e; font-weight: bold; }
+.timeline-top button { padding: 0.3rem 0.9rem; border-radius: 4px; border: 1px solid #c8aa6e; background: #131a33; color: #c8aa6e; cursor: pointer; }
+.timeline-top button:disabled { opacity: 0.35; cursor: default; }
+#counter { color: #9aa3c7; font-size: 0.85rem; }
+.people { margin: 0.3rem 0; font-size: 0.85rem; }
+.people > strong { color: #c8aa6e; }
+.people-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem; margin: 0.15rem 0; }
+.people-where { color: #9aa3c7; margin-right: 0.3rem; min-width: 7rem; }
