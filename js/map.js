@@ -1,7 +1,7 @@
 // Map image size in pixels. Change these if you swap in a different image.
-const MAP_WIDTH = 1000;
-const MAP_HEIGHT = 800;
-const MAP_IMAGE = "images/runeterra.svg";
+const MAP_WIDTH = 1511;
+const MAP_HEIGHT = 901;
+const MAP_IMAGE = "images/runeterra.png";
 
 const bounds = [[0, 0], [MAP_HEIGHT, MAP_WIDTH]];
 
