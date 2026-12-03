@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Champion relationships - Runeterra Lore Map</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/relationships.css">
+</head>
+<body class="rel-page">
+  <header>
+    <h1>Champion relationships</h1>
+    <input id="rel-search" type="search" placeholder="Find a champion...">
+    <a class="nav-link" href="index.html">&larr; Back to the map</a>
+  </header>
+  <div id="rel-legend" aria-label="Regions"></div>
+  <main>
+    <div id="graph"><svg id="rel-svg" role="img" aria-label="Graph of champion relationships"></svg></div>
+    <aside id="rel-info">
+      <h2>Pick a champion</h2>
+      <p>Click a circle to see who they are linked to. Drag a circle to move it. Scroll to zoom. Drag the background to pan.</p>
+      <p class="hint">A line means Riot lists the two champions as related. Colour shows each champion's home region.</p>
+    </aside>
+  </main>
+  <footer>Fan project. Not made by Riot Games. Relationships come from Riot's Universe site.</footer>
+  <script src="https://unpkg.com/d3@7/dist/d3.min.js"></script>
+  <script src="js/relationships.js"></script>
+</body>
+</html>

@@ -93,3 +93,5 @@ button.tag.visitor { outline: 1px dashed #38d6ff; }
 .people > strong { color: #c8aa6e; }
 .people-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem; margin: 0.15rem 0; }
 .people-where { color: #9aa3c7; margin-right: 0.3rem; min-width: 7rem; }
+.nav-link { margin-left: auto; color: #7fb8ff; text-decoration: none; }
+.nav-link:hover { color: #c8aa6e; }
