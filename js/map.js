@@ -31,6 +31,7 @@ const eraLabel = document.getElementById("era");
 const eventTitle = document.getElementById("event-title");
 const eventText = document.getElementById("event-text");
 const eventStories = document.getElementById("event-stories");
+const eventMoves = document.getElementById("event-moves");
 
 let places = [];
 let events = [];
@@ -38,6 +39,8 @@ let currentIndex = 0; // current slider position
 let currentStates = {}; // place name -> { state, note }
 let markers = [];
 let arrowLayer = L.layerGroup().addTo(map);
+let moveLayer = L.layerGroup().addTo(map);
+let championStories = {}; // champion name -> [{ title, url }]
 let selectedName = null;
 
 function toLatLng(x, y) {
@@ -85,12 +88,45 @@ function showPlace(place) {
     ? here.length + " champion(s) from here took part in this event:"
     : "No champion from here took part in this event.";
   info.append(count);
+  const storyBox = document.createElement("div");
+  storyBox.className = "champ-stories";
   here.forEach((c) => {
-    const tag = document.createElement("span");
+    const tag = document.createElement("button");
+    tag.type = "button";
     tag.className = "tag";
     tag.textContent = c;
+    tag.title = "Show this champion's short stories";
+    tag.addEventListener("click", () => showChampionStories(c, storyBox));
     info.append(tag);
   });
+  info.append(storyBox);
+}
+
+// List every short story we found for one champion.
+function showChampionStories(name, box) {
+  box.innerHTML = "";
+  const head = document.createElement("h3");
+  head.textContent = name;
+  box.append(head);
+  const list = championStories[norm(name)] || [];
+  if (!list.length) {
+    const none = document.createElement("p");
+    none.textContent = "No short stories found for this champion.";
+    box.append(none);
+    return;
+  }
+  const ul = document.createElement("ul");
+  list.forEach((s) => {
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.href = s.url;
+    a.textContent = s.title;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    li.append(a);
+    ul.append(li);
+  });
+  box.append(ul);
 }
 
 function drawMarkers() {
@@ -149,6 +185,39 @@ function drawArrows(event) {
   });
 }
 
+// Show champions who travel in this event: a labelled blue line, plus a text list.
+function drawMoves(event) {
+  moveLayer.clearLayers();
+  eventMoves.innerHTML = "";
+  const moves = event.moves || [];
+  if (!moves.length) return;
+  const label = document.createElement("strong");
+  label.textContent = "Champions on the move:";
+  eventMoves.append(label);
+  moves.forEach((m) => {
+    const a = findPlace(m.from);
+    const b = findPlace(m.to);
+    if (!a || !b) return;
+    const line = L.polyline([toLatLng(a.x, a.y), toLatLng(b.x, b.y)], {
+      color: "#38d6ff",
+      weight: 4,
+      opacity: 0.95,
+    }).addTo(moveLayer);
+    line.bindTooltip(m.champion, { permanent: true, direction: "center", className: "move-label" });
+    L.circleMarker(toLatLng(b.x, b.y), {
+      radius: 7,
+      color: "#000",
+      weight: 1,
+      fillColor: "#38d6ff",
+      fillOpacity: 1,
+    }).addTo(moveLayer);
+    const item = document.createElement("span");
+    item.className = "move";
+    item.textContent = m.champion + ": " + m.from + " \u2192 " + m.to;
+    eventMoves.append(item);
+  });
+}
+
 // Apply every event from the start up to the slider position.
 function showEvent(index) {
   currentIndex = index;
@@ -179,6 +248,7 @@ function showEvent(index) {
     });
   }
   drawArrows(event);
+  drawMoves(event);
   drawMarkers();
 
   if (event.focus) {
@@ -231,10 +301,12 @@ search.addEventListener("input", drawMarkers);
 Promise.all([
   fetch("data/places.json").then((res) => res.json()),
   fetch("data/events.json").then((res) => res.json()),
+  fetch("data/champion_stories.json").then((res) => res.json()),
 ])
-  .then(([placeData, eventData]) => {
+  .then(([placeData, eventData, storyData]) => {
     places = placeData;
     events = eventData;
+    championStories = storyData;
     // Places with "spots" jump to a random spot on every page load.
     places.forEach((p) => {
       if (p.spots) {

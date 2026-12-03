@@ -55,3 +55,12 @@ footer { padding: 0.3rem 1rem; font-size: 0.75rem; background: #131a33; color: #
 }
 .place-icon img { width: 78%; height: 78%; object-fit: contain; }
 .place-icon.dim { opacity: 0.45; }
+.moves strong { color: #38d6ff; }
+.moves .move { margin-right: 0.8rem; white-space: nowrap; color: #d8f6ff; }
+.move-label { background: #0b1020; color: #38d6ff; border: 1px solid #38d6ff; font-weight: bold; }
+button.tag { border: none; color: inherit; cursor: pointer; font: inherit; font-size: 0.85rem; }
+button.tag:hover { background: #3b4a8a; }
+.champ-stories { margin-top: 0.8rem; }
+.champ-stories h3 { margin: 0 0 0.3rem; color: #c8aa6e; font-size: 1rem; }
+.champ-stories ul { margin: 0; padding-left: 1.1rem; }
+.champ-stories a { color: #7fb8ff; }

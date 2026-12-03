@@ -1,0 +1,1346 @@
+{
+    "Braum":  [
+                  {
+                      "title":  "Tomb of the Troll Boy",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/braum-color-story/"
+                  }
+              ],
+    "Gnar":  [
+                 {
+                     "title":  "The Hunter Hunted",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/gnar-color-story/"
+                 },
+                 {
+                     "title":  "Snow Day",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/snow-day/"
+                 }
+             ],
+    "Sion":  [
+                 {
+                     "title":  "In the Mind of Madness",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/sion-color-story/"
+                 }
+             ],
+    "Gangplank":  [
+                      {
+                          "title":  "Burning Tides",
+                          "url":  "https://universe.leagueoflegends.com/en_US/story/bilgewater-story/"
+                      },
+                      {
+                          "title":  "Shadow and Fortune",
+                          "url":  "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+                      },
+                      {
+                          "title":  "Blood in the Water",
+                          "url":  "https://universe.leagueoflegends.com/en_US/story/gangplank-color-story/"
+                      }
+                  ],
+    "Graves":  [
+                   {
+                       "title":  "Burning Tides",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/bilgewater-story/"
+                   },
+                   {
+                       "title":  "One Last Shot",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/graves-color-story/"
+                   },
+                   {
+                       "title":  "Destiny and Fate",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/destiny-and-fate/"
+                   },
+                   {
+                       "title":  "The Boys and Bombolini",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/the-boys-and-bombolini/"
+                   }
+               ],
+    "Twisted Fate":  [
+                         {
+                             "title":  "Burning Tides",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/bilgewater-story/"
+                         },
+                         {
+                             "title":  "Double Down",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/twistedfate-color-story/"
+                         },
+                         {
+                             "title":  "Destiny and Fate",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/destiny-and-fate/"
+                         },
+                         {
+                             "title":  "The Boys and Bombolini",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/the-boys-and-bombolini/"
+                         }
+                     ],
+    "Karthus":  [
+                    {
+                        "title":  "Burial At Sea",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/karthus-color-story/"
+                    }
+                ],
+    "Thresh":  [
+                   {
+                       "title":  "The Collection",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/thresh-color-story/"
+                   },
+                   {
+                       "title":  "Shadow and Fortune",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+                   },
+                   {
+                       "title":  "The Echoes Left Behind",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/the-echoes-left-behind/"
+                   },
+                   {
+                       "title":  "Redeemed",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/redeemed/"
+                   }
+               ],
+    "Kalista":  [
+                    {
+                        "title":  "Invocation",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/kalista-color-story/"
+                    },
+                    {
+                        "title":  "The Princeling’s Lament",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/shadow-isles-story/"
+                    },
+                    {
+                        "title":  "The Echoes Left Behind",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/the-echoes-left-behind/"
+                    },
+                    {
+                        "title":  "In Sight of Land",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/in-sight-of-land/"
+                    }
+                ],
+    "Hecarim":  [
+                    {
+                        "title":  "No One Lives",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/hecarim-color-story/"
+                    },
+                    {
+                        "title":  "Shadow and Fortune",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+                    },
+                    {
+                        "title":  "The Despoiler of Havenfall",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/despoiler-of-havenfall/"
+                    }
+                ],
+    "Kindred":  [
+                    {
+                        "title":  "Forest for the Trees",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/kindred-color-story/"
+                    },
+                    {
+                        "title":  "A Good Death",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/kindred-good-death-story/"
+                    },
+                    {
+                        "title":  "Finishing Soates",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/finishing-soates/"
+                    }
+                ],
+    "Illaoi":  [
+                   {
+                       "title":  "Shadow and Fortune",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+                   },
+                   {
+                       "title":  "The Burden",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/illaoi-color-story/"
+                   }
+               ],
+    "Lucian":  [
+                   {
+                       "title":  "Shadow and Fortune",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+                   },
+                   {
+                       "title":  "Hunter of Shadows",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/lucian-color-story/"
+                   },
+                   {
+                       "title":  "Homebound",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/homebound/"
+                   },
+                   {
+                       "title":  "Redeemed",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/redeemed/"
+                   }
+               ],
+    "Miss Fortune":  [
+                         {
+                             "title":  "Shadow and Fortune",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+                         },
+                         {
+                             "title":  "Down Among The Dead Men",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/missfortune-color-story/"
+                         },
+                         {
+                             "title":  "Dead in the Water",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/dead-in-the-water/"
+                         }
+                     ],
+    "Olaf":  [
+                 {
+                     "title":  "Shadow and Fortune",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+                 }
+             ],
+    "Poppy":  [
+                  {
+                      "title":  "The Slayer",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/poppy-color-story/"
+                  },
+                  {
+                      "title":  "The Whispering Doodad",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/the-whispering-doodad/"
+                  }
+              ],
+    "Shen":  [
+                 {
+                     "title":  "True Neutral",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/shen-color-story/"
+                 },
+                 {
+                     "title":  "The Man with the Steel Cane",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/jhin-color-story/"
+                 },
+                 {
+                     "title":  "The Bow, and the Kunai",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/bow-and-kunai/"
+                 }
+             ],
+    "Diana":  [
+                  {
+                      "title":  "Night’s Work",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/diana-color-story/"
+                  }
+              ],
+    "Taric":  [
+                  {
+                      "title":  "The Uninvited Guest",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/taric-color-story/"
+                  },
+                  {
+                      "title":  "The Face in Her Stars",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/the-face-in-her-stars/"
+                  }
+              ],
+    "Leona":  [
+                  {
+                      "title":  "The Light Bringer",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/leona-color-story/"
+                  }
+              ],
+    "Aurelion Sol":  [
+                         {
+                             "title":  "Twin Dawns",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/aurelionsol-color-story/"
+                         }
+                     ],
+    "Rek\u0027Sai":  [
+                         {
+                             "title":  "Sai Kahleek",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/reksai-color-story/"
+                         }
+                     ],
+    "Azir":  [
+                 {
+                     "title":  "Arisen",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/azir-color-story/"
+                 },
+                 {
+                     "title":  "Bloodline",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+                 },
+                 {
+                     "title":  "Twilight of the Gods",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/twilight-of-the-gods/"
+                 },
+                 {
+                     "title":  "The Legend of the Darkin",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/the-legend-of-the-darkin/"
+                 }
+             ],
+    "Taliyah":  [
+                    {
+                        "title":  "The Bird and the Branch",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/bird-and-branch-story/"
+                    },
+                    {
+                        "title":  "Bloodline",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+                    },
+                    {
+                        "title":  "Echoes in the Stone",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/taliyah-color-story/"
+                    }
+                ],
+    "Yasuo":  [
+                  {
+                      "title":  "The Bird and the Branch",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/bird-and-branch-story/"
+                  },
+                  {
+                      "title":  "A Sword Without a Sheath",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/a-sword-without-a-sheath-story/"
+                  },
+                  {
+                      "title":  "The Road to Ruin",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/the-road-to-ruin-story/"
+                  },
+                  {
+                      "title":  "Confessions of a Broken Blade: Part I",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-1-story/"
+                  },
+                  {
+                      "title":  "Confessions of a Broken Blade: Part 2",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-2-story/"
+                  },
+                  {
+                      "title":  "Confessions of a Broken Blade: Part 3",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-3-story/"
+                  },
+                  {
+                      "title":  "Brotherhood",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/yasuo-color-story/"
+                  }
+              ],
+    "Xerath":  [
+                   {
+                       "title":  "Unbound",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/xerath-color-story/"
+                   },
+                   {
+                       "title":  "Bloodline",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+                   }
+               ],
+    "Nasus":  [
+                  {
+                      "title":  "Ouroboros",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/nasus-color-story/"
+                  },
+                  {
+                      "title":  "Bloodline",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+                  },
+                  {
+                      "title":  "Twilight of the Gods",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/twilight-of-the-gods/"
+                  }
+              ],
+    "Renekton":  [
+                     {
+                         "title":  "Darkness Renews",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/renekton-color-story/"
+                     },
+                     {
+                         "title":  "Bloodline",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+                     },
+                     {
+                         "title":  "With Teeth",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/teeth/"
+                     }
+                 ],
+    "Sivir":  [
+                  {
+                      "title":  "Water",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/sivir-color-story/"
+                  },
+                  {
+                      "title":  "Bloodline",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+                  },
+                  {
+                      "title":  "Trial of the Masks",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/trial-of-the-masks/"
+                  }
+              ],
+    "Amumu":  [
+                  {
+                      "title":  "Greed and Tears",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/amumu-color-story/"
+                  }
+              ],
+    "Rammus":  [
+                   {
+                       "title":  "Caravan North",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/rammus-color-story/"
+                   }
+               ],
+    "Tristana":  [
+                     {
+                         "title":  "A Quiet Night",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/tristana-color-story/"
+                     },
+                     {
+                         "title":  "The Whispering Doodad",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/the-whispering-doodad/"
+                     }
+                 ],
+    "Ryze":  [
+                 {
+                     "title":  "An Old Friend",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/ryze-color-story/"
+                 },
+                 {
+                     "title":  "From The Ashes",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/from-the-ashes/"
+                 }
+             ],
+    "Kled":  [
+                 {
+                     "title":  "Where the Drakalops Roam",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/kled-color-story/"
+                 }
+             ],
+    "Evelynn":  [
+                    {
+                        "title":  "The Tallest Daisy",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/evelynn-color-story/"
+                    }
+                ],
+    "Yorick":  [
+                   {
+                       "title":  "Last Rites",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/yorick-color-story/"
+                   }
+               ],
+    "Elise":  [
+                  {
+                      "title":  "Strand by Silken Strand",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/elise-color-story/"
+                  }
+              ],
+    "Maokai":  [
+                   {
+                       "title":  "Nightbloom",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/maokai-color-story/"
+                   }
+               ],
+    "Ivern":  [
+                  {
+                      "title":  "Gift of Venom",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/ivern-color-story/"
+                  }
+              ],
+    "Fiora":  [
+                  {
+                      "title":  "A Matter of Honor",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/fiora-color-story/"
+                  }
+              ],
+    "Lee Sin":  [
+                    {
+                        "title":  "All That Glitters...",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/leesin-color-story/"
+                    }
+                ],
+    "Ezreal":  [
+                   {
+                       "title":  "The Elixir of Uloa",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/ezreal-color-story/"
+                   },
+                   {
+                       "title":  "An Explorer\u0027s Journey",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/an-explorers-journey/"
+                   },
+                   {
+                       "title":  "The Curator\u0027s Gambit",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/the-curators-gambit/"
+                   }
+               ],
+    "Jax":  [
+                {
+                    "title":  "None Shall Pass",
+                    "url":  "https://universe.leagueoflegends.com/en_US/story/jax-color-story/"
+                },
+                {
+                    "title":  "Where Icathia Once Stood",
+                    "url":  "https://universe.leagueoflegends.com/en_US/story/where-icathia-once-stood/"
+                }
+            ],
+    "Cassiopeia":  [
+                       {
+                           "title":  "The Shedding of Skin",
+                           "url":  "https://universe.leagueoflegends.com/en_US/story/cassiopeia-color-story/"
+                       }
+                   ],
+    "Fiddlesticks":  [
+                         {
+                             "title":  "Voices",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/fiddlesticks-color-story/"
+                         }
+                     ],
+    "Jinx":  [
+                 {
+                     "title":  "The Wedding Crasher",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/jinx-color-story/"
+                 }
+             ],
+    "Zac":  [
+                {
+                    "title":  "Protection",
+                    "url":  "https://universe.leagueoflegends.com/en_US/story/zac-color-story/"
+                }
+            ],
+    "Ekko":  [
+                 {
+                     "title":  "Lullaby",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/ekko-color-story/"
+                 }
+             ],
+    "Blitzcrank":  [
+                       {
+                           "title":  "Ensemble",
+                           "url":  "https://universe.leagueoflegends.com/en_US/story/blitzcrank-color-story/"
+                       }
+                   ],
+    "Camille":  [
+                    {
+                        "title":  "The Weakest Heart",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/camille-weakest-heart/"
+                    },
+                    {
+                        "title":  "Tea with the Gray Lady",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/camille-color-story/"
+                    }
+                ],
+    "Jayce":  [
+                  {
+                      "title":  "A Quick Fix",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/jayce-color-story/"
+                  }
+              ],
+    "Caitlyn":  [
+                    {
+                        "title":  "The Thrill of the Chase",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/caitlyn-color-story/"
+                    },
+                    {
+                        "title":  "Progress Day",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/piltover-progress-day/"
+                    }
+                ],
+    "Heimerdinger":  [
+                         {
+                             "title":  "From the Journal of Professor Cecil B. Heimerdinger",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/heimerdinger-color-story/"
+                         }
+                     ],
+    "Warwick":  [
+                    {
+                        "title":  "If They Run",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/warwick-color-story/"
+                    }
+                ],
+    "Vi":  [
+               {
+                   "title":  "Progress Day",
+                   "url":  "https://universe.leagueoflegends.com/en_US/story/piltover-progress-day/"
+               },
+               {
+                   "title":  "Interrogation 101",
+                   "url":  "https://universe.leagueoflegends.com/en_US/story/vi-color-story/"
+               }
+           ],
+    "Janna":  [
+                  {
+                      "title":  "Deep Breath",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/janna-color-story/"
+                  },
+                  {
+                      "title":  "City of Iron and Glass",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/zaun-cityironglass/"
+                  }
+              ],
+    "Dr. Mundo":  [
+                      {
+                          "title":  "Do No Harm",
+                          "url":  "https://universe.leagueoflegends.com/en_US/story/drmundo-color-story/"
+                      },
+                      {
+                          "title":  "Mundos Medikul Jernel",
+                          "url":  "https://universe.leagueoflegends.com/en_US/story/medikul-jernel/"
+                      }
+                  ],
+    "Twitch":  [
+                   {
+                       "title":  "Do Not Engage",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/twitch-color-story/"
+                   }
+               ],
+    "Orianna":  [
+                    {
+                        "title":  "Fieram",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/orianna-color-story/"
+                    }
+                ],
+    "Singed":  [
+                   {
+                       "title":  "Engineering the Nightmare",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/singed-thenightmare-story/"
+                   },
+                   {
+                       "title":  "The Host",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/the-host/"
+                   }
+               ],
+    "Shyvana":  [
+                    {
+                        "title":  "The Winged Beast",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/shyvana-color-story/"
+                    }
+                ],
+    "Lux":  [
+                {
+                    "title":  "Last Light",
+                    "url":  "https://universe.leagueoflegends.com/en_US/story/lux-color-story/"
+                },
+                {
+                    "title":  "For Demacia",
+                    "url":  "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+                },
+                {
+                    "title":  "Flesh and Stone",
+                    "url":  "https://universe.leagueoflegends.com/en_US/story/flesh-and-stone/"
+                }
+            ],
+    "Quinn":  [
+                  {
+                      "title":  "Rules of Survival",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/quinn-color-story/"
+                  }
+              ],
+    "Garen":  [
+                  {
+                      "title":  "The Soldier and the Hag",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/garen-color-story/"
+                  },
+                  {
+                      "title":  "For Demacia",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+                  }
+              ],
+    "Galio":  [
+                  {
+                      "title":  "A Hero Wakes",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/galio-color-story/"
+                  },
+                  {
+                      "title":  "Flesh and Stone",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/flesh-and-stone/"
+                  }
+              ],
+    "Jarvan IV":  [
+                      {
+                          "title":  "Ivory, Ebony, Jasper",
+                          "url":  "https://universe.leagueoflegends.com/en_US/story/jarvaniv-color-story/"
+                      }
+                  ],
+    "Vel\u0027Koz":  [
+                         {
+                             "title":  "A Different Hunger",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/velkoz-color-story/"
+                         },
+                         {
+                             "title":  "The Eye in the Abyss",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/the-eye-in-the-abyss/"
+                         }
+                     ],
+    "Ahri":  [
+                 {
+                     "title":  "The Garden of Forgetting",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/ahri-garden-forgetting/"
+                 },
+                 {
+                     "title":  "Eduard Santangelo\u0027s Vastaya Field Journal",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/vastaya-field-journal/"
+                 },
+                 {
+                     "title":  "A Fair Trade",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/ahri-color/"
+                 }
+             ],
+    "Nami":  [
+                 {
+                     "title":  "Eduard Santangelo\u0027s Vastaya Field Journal",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/vastaya-field-journal/"
+                 },
+                 {
+                     "title":  "First Steps",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/nami-first-steps/"
+                 }
+             ],
+    "Rakan":  [
+                  {
+                      "title":  "Eduard Santangelo\u0027s Vastaya Field Journal",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/vastaya-field-journal/"
+                  },
+                  {
+                      "title":  "Nothing Rhymes with Tubebow",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/rakan-color-story/"
+                  },
+                  {
+                      "title":  "A Piece of Shadow Cake",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/piece-of-shadow-cake/"
+                  }
+              ],
+    "Rengar":  [
+                   {
+                       "title":  "Eduard Santangelo\u0027s Vastaya Field Journal",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/vastaya-field-journal/"
+                   },
+                   {
+                       "title":  "Prey",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/rengar-prey/"
+                   }
+               ],
+    "Wukong":  [
+                   {
+                       "title":  "Eduard Santangelo\u0027s Vastaya Field Journal",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/vastaya-field-journal/"
+                   },
+                   {
+                       "title":  "Fast and Dumb",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/monkeyking-color/"
+                   }
+               ],
+    "Xayah":  [
+                  {
+                      "title":  "Eduard Santangelo\u0027s Vastaya Field Journal",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/vastaya-field-journal/"
+                  },
+                  {
+                      "title":  "Puboe Prison Break",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/xayah-color-story/"
+                  },
+                  {
+                      "title":  "Nothing Rhymes with Tubebow",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/rakan-color-story/"
+                  },
+                  {
+                      "title":  "A Piece of Shadow Cake",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/piece-of-shadow-cake/"
+                  }
+              ],
+    "Kayn":  [
+                 {
+                     "title":  "The Blade of Millennia",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/kayn-color-story/"
+                 },
+                 {
+                     "title":  "The Lure",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/the-lure/"
+                 }
+             ],
+    "Zed":  [
+                {
+                    "title":  "The Blade of Millennia",
+                    "url":  "https://universe.leagueoflegends.com/en_US/story/kayn-color-story/"
+                },
+                {
+                    "title":  "The Man with the Steel Cane",
+                    "url":  "https://universe.leagueoflegends.com/en_US/story/jhin-color-story/"
+                }
+            ],
+    "Urgot":  [
+                  {
+                      "title":  "Son of Ur",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/urgot-color-story/"
+                  }
+              ],
+    "Jhin":  [
+                 {
+                     "title":  "The Man with the Steel Cane",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/jhin-color-story/"
+                 }
+             ],
+    "Anivia":  [
+                   {
+                       "title":  "The Lost Tales of Ornn",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/tales-of-ornn/"
+                   },
+                   {
+                       "title":  "The Legend of the Frozen Watchers",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/legend-of-the-frozen-watchers/"
+                   }
+               ],
+    "Lissandra":  [
+                      {
+                          "title":  "The Lost Tales of Ornn",
+                          "url":  "https://universe.leagueoflegends.com/en_US/story/tales-of-ornn/"
+                      },
+                      {
+                          "title":  "The Eye in the Abyss",
+                          "url":  "https://universe.leagueoflegends.com/en_US/story/the-eye-in-the-abyss/"
+                      },
+                      {
+                          "title":  "The Dream Thief",
+                          "url":  "https://universe.leagueoflegends.com/en_US/story/dream-thief/"
+                      },
+                      {
+                          "title":  "The Legend of the Frozen Watchers",
+                          "url":  "https://universe.leagueoflegends.com/en_US/story/legend-of-the-frozen-watchers/"
+                      }
+                  ],
+    "Ornn":  [
+                 {
+                     "title":  "The Lost Tales of Ornn",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/tales-of-ornn/"
+                 },
+                 {
+                     "title":  "The Voice from the Hearth",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/ornn-color-story/"
+                 }
+             ],
+    "Volibear":  [
+                     {
+                         "title":  "The Lost Tales of Ornn",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/tales-of-ornn/"
+                     },
+                     {
+                         "title":  "The Voice from the Hearth",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/ornn-color-story/"
+                     },
+                     {
+                         "title":  "Stormbringer",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/volibear-color-story/"
+                     },
+                     {
+                         "title":  "The Legend of the Frozen Watchers",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/legend-of-the-frozen-watchers/"
+                     }
+                 ],
+    "Fizz":  [
+                 {
+                     "title":  "The Lucky Kraken",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/fizz-color-story/"
+                 }
+             ],
+    "Zoe":  [
+                {
+                    "title":  "Meet Zoe",
+                    "url":  "https://universe.leagueoflegends.com/en_US/story/zoe-color-story/"
+                }
+            ],
+    "Varus":  [
+                  {
+                      "title":  "Dark Kin",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/varus-color-story/"
+                  }
+              ],
+    "Swain":  [
+                  {
+                      "title":  "The Black Powder Plot",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/swain-color-story/"
+                  },
+                  {
+                      "title":  "The Principles of Strength",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/trifarian-legion/"
+                  },
+                  {
+                      "title":  "Proclamation of the Trifarix",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/proclamation-of-the-trifarix/"
+                  }
+              ],
+    "Darius":  [
+                   {
+                       "title":  "The Principles of Strength",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/trifarian-legion/"
+                   },
+                   {
+                       "title":  "The Winterspike Road",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/darius-color-story/"
+                   },
+                   {
+                       "title":  "Proclamation of the Trifarix",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/proclamation-of-the-trifarix/"
+                   }
+               ],
+    "Zilean":  [
+                   {
+                       "title":  "Where Icathia Once Stood",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/where-icathia-once-stood/"
+                   }
+               ],
+    "Kai\u0027Sa":  [
+                        {
+                            "title":  "The Girl Who Came Back",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/kaisa-color-story/"
+                        },
+                        {
+                            "title":  "Hollowspun",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/hollowspun/"
+                        }
+                    ],
+    "Yone":  [
+                 {
+                     "title":  "A Sword Without a Sheath",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/a-sword-without-a-sheath-story/"
+                 },
+                 {
+                     "title":  "Severed",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/yone-color-story/"
+                 }
+             ],
+    "Irelia":  [
+                   {
+                       "title":  "Stains on a Name",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/irelia-color-story/"
+                   }
+               ],
+    "Riven":  [
+                  {
+                      "title":  "Confessions of a Broken Blade: Part I",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-1-story/"
+                  },
+                  {
+                      "title":  "Confessions of a Broken Blade: Part 2",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-2-story/"
+                  },
+                  {
+                      "title":  "Confessions of a Broken Blade: Part 3",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-3-story/"
+                  },
+                  {
+                      "title":  "Seams and Scars",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/riven-color-story/"
+                  }
+              ],
+    "Pyke":  [
+                 {
+                     "title":  "THEN, TEETH",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/pyke-color-story/"
+                 }
+             ],
+    "Tahm Kench":  [
+                       {
+                           "title":  "The Gambler’s Woe",
+                           "url":  "https://universe.leagueoflegends.com/en_US/story/tahmkench-color-story/"
+                       }
+                   ],
+    "Nautilus":  [
+                     {
+                         "title":  "The Ophidian",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/nautilus-color-story/"
+                     },
+                     {
+                         "title":  "Dead in the Water",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/dead-in-the-water/"
+                     }
+                 ],
+    "Aatrox":  [
+                   {
+                       "title":  "The Cage",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/aatrox-color-story/"
+                   }
+               ],
+    "Syndra":  [
+                   {
+                       "title":  "The Dreaming Pool",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/the-dreaming-pool/"
+                   }
+               ],
+    "Brand":  [
+                  {
+                      "title":  "From The Ashes",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/from-the-ashes/"
+                  }
+              ],
+    "Akali":  [
+                  {
+                      "title":  "Leaving Weh\u0027le",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/akali-color-story/"
+                  },
+                  {
+                      "title":  "The Bow, and the Kunai",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/bow-and-kunai/"
+                  }
+              ],
+    "Nunu \u0026 Willump":  [
+                                {
+                                    "title":  "Stone Cold",
+                                    "url":  "https://universe.leagueoflegends.com/en_US/story/nunu-color-story/"
+                                },
+                                {
+                                    "title":  "Frozen Hearts",
+                                    "url":  "https://universe.leagueoflegends.com/en_US/story/frozen-hearts/"
+                                },
+                                {
+                                    "title":  "The Legend of the Frozen Watchers",
+                                    "url":  "https://universe.leagueoflegends.com/en_US/story/legend-of-the-frozen-watchers/"
+                                }
+                            ],
+    "Sona":  [
+                 {
+                     "title":  "The Lure",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/the-lure/"
+                 },
+                 {
+                     "title":  "Fragile Legacies",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/fragile-legacies/"
+                 }
+             ],
+    "Kassadin":  [
+                     {
+                         "title":  "Whom Does the Desert Know?",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/kassadin-color-story/"
+                     }
+                 ],
+    "Veigar":  [
+                   {
+                       "title":  "The True and Ghastly Tale of the Beast of Boleham Tower",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/veigar-color-story/"
+                   }
+               ],
+    "Vladimir":  [
+                     {
+                         "title":  "Art is Life",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/art-is-life/"
+                     },
+                     {
+                         "title":  "Alone",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/vladimir-color-story/"
+                     }
+                 ],
+    "Nocturne":  [
+                     {
+                         "title":  "The Shadow Door",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/nocturne-color-story/"
+                     }
+                 ],
+    "Nidalee":  [
+                    {
+                        "title":  "Human Blood",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/nidalee-color-story/"
+                    }
+                ],
+    "Neeko":  [
+                  {
+                      "title":  "The Monster of Kalduga Outpost",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/neeko-color-story/"
+                  }
+              ],
+    "Soraka":  [
+                   {
+                       "title":  "Halfway Between the Stars and Earth",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/soraka-color-story/"
+                   }
+               ],
+    "Ashe":  [
+                 {
+                     "title":  "The Harder Path",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/ashe-color-story/"
+                 }
+             ],
+    "Sylas":  [
+                  {
+                      "title":  "Turmoil",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/turmoil/"
+                  },
+                  {
+                      "title":  "The Recruit",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/sylas-color-story/"
+                  },
+                  {
+                      "title":  "The Shackles of Belief",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/shackles-of-belief/"
+                  }
+              ],
+    "Master Yi":  [
+                      {
+                          "title":  "Homecoming",
+                          "url":  "https://universe.leagueoflegends.com/en_US/story/masteryi-color-story/"
+                      }
+                  ],
+    "Annie":  [
+                  {
+                      "title":  "Trouble",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/annie-color-story/"
+                  }
+              ],
+    "Katarina":  [
+                     {
+                         "title":  "Message on a Blade\u0027s Edge",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/katarina-color-story/"
+                     },
+                     {
+                         "title":  "The Name of the Blade",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/name-of-the-blade/"
+                     }
+                 ],
+    "Sejuani":  [
+                    {
+                        "title":  "Silence for the Damned",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/silence-for-the-damned/"
+                    }
+                ],
+    "Udyr":  [
+                 {
+                     "title":  "Silence for the Damned",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/silence-for-the-damned/"
+                 },
+                 {
+                     "title":  "A Walk with the Voices",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/udyr-color-story/"
+                 }
+             ],
+    "Kayle":  [
+                  {
+                      "title":  "In the Fires of Justice",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/kayle-color-story/"
+                  },
+                  {
+                      "title":  "Canticle of the Winged Sisters",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/canticleofthewingedsisters/"
+                  }
+              ],
+    "Morgana":  [
+                    {
+                        "title":  "Canticle of the Winged Sisters",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/canticleofthewingedsisters/"
+                    },
+                    {
+                        "title":  "Prayer to a Crumbling Shrine",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/morgana-color-story/"
+                    }
+                ],
+    "Xin Zhao":  [
+                     {
+                         "title":  "What Once Sailed Free",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/whatoncesailedfree/"
+                     }
+                 ],
+    "Zyra":  [
+                 {
+                     "title":  "With the Flowers",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/zyra-color-story/"
+                 }
+             ],
+    "Draven":  [
+                   {
+                       "title":  "The Whispering Doodad",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/the-whispering-doodad/"
+                   }
+               ],
+    "Lulu":  [
+                 {
+                     "title":  "The Whispering Doodad",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/the-whispering-doodad/"
+                 }
+             ],
+    "Yuumi":  [
+                  {
+                      "title":  "The Biggest Catch",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/yuumi-color-story/"
+                  }
+              ],
+    "LeBlanc":  [
+                    {
+                        "title":  "Thorns of the Black Rose",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/leblanc-color-story/"
+                    },
+                    {
+                        "title":  "Everywhere, and Everyone",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/leblanc-everywhere-and-everyone/"
+                    }
+                ],
+    "Tryndamere":  [
+                       {
+                           "title":  "A Smoldering Coal",
+                           "url":  "https://universe.leagueoflegends.com/en_US/story/tryndamere-color-story/"
+                       }
+                   ],
+    "Mordekaiser":  [
+                        {
+                            "title":  "The Final Reign",
+                            "url":  "https://universe.leagueoflegends.com/en_US/story/mordekaiser-color-story/"
+                        }
+                    ],
+    "Qiyana":  [
+                   {
+                       "title":  "Fit to Rule",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/qiyana-color-story/"
+                   },
+                   {
+                       "title":  "The Axiomata",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/axiomata/"
+                   }
+               ],
+    "Malphite":  [
+                     {
+                         "title":  "Roots of a Poisoned Tree",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/malphite-color-story/"
+                     }
+                 ],
+    "Pantheon":  [
+                     {
+                         "title":  "For Those Who Have Fallen",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/pantheon-color-story/"
+                     }
+                 ],
+    "Kha\u0027Zix":  [
+                         {
+                             "title":  "Adaptation",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/khazix-color-story/"
+                         }
+                     ],
+    "Senna":  [
+                  {
+                      "title":  "The Voices of the Dead",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/senna-color-story/"
+                  },
+                  {
+                      "title":  "Redeemed",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/redeemed/"
+                  }
+              ],
+    "Karma":  [
+                  {
+                      "title":  "Remember Me",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/karma-color-story/"
+                  }
+              ],
+    "Aphelios":  [
+                     {
+                         "title":  "You Are the Weapon",
+                         "url":  "https://universe.leagueoflegends.com/en_US/story/aphelios-color-story/"
+                     }
+                 ],
+    "Sett":  [
+                 {
+                     "title":  "Big Head, Bad News",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/sett-color-story/"
+                 }
+             ],
+    "Kennen":  [
+                   {
+                       "title":  "The Bow, and the Kunai",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/bow-and-kunai/"
+                   }
+               ],
+    "Talon":  [
+                  {
+                      "title":  "The Name of the Blade",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/name-of-the-blade/"
+                  }
+              ],
+    "Rumble":  [
+                   {
+                       "title":  "Shuriman Trash",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/rumble-color-story/"
+                   }
+               ],
+    "Trundle":  [
+                    {
+                        "title":  "A Feast Fit for A King",
+                        "url":  "https://universe.leagueoflegends.com/en_US/story/feast-fit-for-a-king/"
+                    }
+                ],
+    "Lillia":  [
+                   {
+                       "title":  "The Garden of Dreaming",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/lillia-color-story/"
+                   }
+               ],
+    "Samira":  [
+                   {
+                       "title":  "Daredevil Impulse",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/samira-color-story/"
+                   }
+               ],
+    "Seraphine":  [
+                      {
+                          "title":  "Standing Room Only",
+                          "url":  "https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/"
+                      }
+                  ],
+    "Gragas":  [
+                   {
+                       "title":  "A Well-Earned Tip",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/gragas-color-story/"
+                   }
+               ],
+    "Viego":  [
+                  {
+                      "title":  "She",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/viego-color-story/"
+                  },
+                  {
+                      "title":  "In Sight of Land",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/in-sight-of-land/"
+                  }
+              ],
+    "Gwen":  [
+                 {
+                     "title":  "The Stranger Who Sews",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/gwen-color-story/"
+                 }
+             ],
+    "Akshan":  [
+                   {
+                       "title":  "In Search of Things Lost",
+                       "url":  "https://universe.leagueoflegends.com/en_US/story/akshan-color-story/"
+                   }
+               ],
+    "Vex":  [
+                {
+                    "title":  "The Meaning in Misery",
+                    "url":  "https://universe.leagueoflegends.com/en_US/story/vex-color-story/"
+                }
+            ],
+    "Bard":  [
+                 {
+                     "title":  "Testimony of the Balladeer",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/bard-color-story/"
+                 }
+             ],
+    "Zeri":  [
+                 {
+                     "title":  "The Unexpected Spark",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/zeri-color-story/"
+                 }
+             ],
+    "Renata Glasc":  [
+                         {
+                             "title":  "Right On Time",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/renataglasc-color-story/"
+                         }
+                     ],
+    "Bel\u0027Veth":  [
+                          {
+                              "title":  "Pinwheel",
+                              "url":  "https://universe.leagueoflegends.com/en_US/story/belveth-color-story/"
+                          }
+                      ],
+    "Nilah":  [
+                  {
+                      "title":  "An Intimate Evening at Oyster Bill’s",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/nilah-color-story/"
+                  }
+              ],
+    "K\u0027Sante":  [
+                         {
+                             "title":  "Everything We Should Have Said",
+                             "url":  "https://universe.leagueoflegends.com/en_US/story/ksante-color-story/"
+                         }
+                     ],
+    "Milio":  [
+                  {
+                      "title":  "Milio\u0027s Super-Special Adventure Reports",
+                      "url":  "https://universe.leagueoflegends.com/en_US/story/milios-reports/"
+                  }
+              ],
+    "Hwei":  [
+                 {
+                     "title":  "Paintings Framed in Half-Light",
+                     "url":  "https://universe.leagueoflegends.com/en_US/story/paintings-framed-in-half-light/"
+                 }
+             ]
+}

@@ -25,7 +25,10 @@
                             "title":  "Twin Dawns",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/aurelionsol-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Titan War · about 9000 BN",
@@ -46,7 +49,10 @@
                       ],
         "stories":  [
 
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "War of the Three Sisters · about 8000 BN",
@@ -111,7 +117,10 @@
                             "title":  "Gift of Venom",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/ivern-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Westward Migration · 6000 to 5000 BN",
@@ -132,7 +141,10 @@
                       ],
         "stories":  [
 
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Golden Age of Shurima · 5000 to 2500 BN",
@@ -169,7 +181,10 @@
                             "title":  "Darkness Renews",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/renekton-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Rebellion of Icathia · 2500 to 2000 BN",
@@ -215,7 +230,10 @@
                             "title":  "Dark Kin",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/varus-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Fall of Shurima · 2000 BN",
@@ -254,7 +272,10 @@
                             "title":  "Ouroboros",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/nasus-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Great Darkin War · 2000 to 550 BN",
@@ -287,7 +308,10 @@
                             "title":  "The Cage",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/aatrox-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Great Darkin War · 600 to 550 BN",
@@ -312,7 +336,10 @@
                             "title":  "Alone",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/vladimir-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Great Darkin War · 600 to 550 BN",
@@ -345,7 +372,19 @@
                             "title":  "Dark Kin",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/varus-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Zaahen",
+                          "from":  "Shurima",
+                          "to":  "Ionia"
+                      },
+                      {
+                          "champion":  "Varus",
+                          "from":  "Shurima",
+                          "to":  "Ionia"
+                      }
+                  ]
     },
     {
         "label":  "Great Darkin War · 550 BN",
@@ -381,7 +420,10 @@
                             "title":  "The Legend of the Darkin",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/the-legend-of-the-darkin/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Reign of the Iron Revenant · 400 to 100 BN",
@@ -410,7 +452,10 @@
                             "title":  "Thorns of the Black Rose",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/leblanc-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Ruination of Helia · 25 BN",
@@ -466,7 +511,10 @@
                             "title":  "An Old Friend",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/ryze-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Rune Wars · 25 to 13 BN",
@@ -487,7 +535,10 @@
                             "title":  "Where the Drakalops Roam",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/kled-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Rune Wars · 13 BN",
@@ -515,7 +566,10 @@
                             "title":  "From The Ashes",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/from-the-ashes/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Rune Wars · 13 to 3 BN",
@@ -536,7 +590,10 @@
                       ],
         "stories":  [
 
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Rune Wars · 13 to 3 BN",
@@ -569,7 +626,10 @@
                             "title":  "Prayer to a Crumbling Shrine",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/morgana-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Rune Wars · 13 to 3 BN",
@@ -599,7 +659,24 @@
                             "title":  "Canticle of the Winged Sisters",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/canticleofthewingedsisters/"
                         }
-                    ]
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Kayle",
+                          "from":  "Targon",
+                          "to":  "Demacia"
+                      },
+                      {
+                          "champion":  "Morgana",
+                          "from":  "Targon",
+                          "to":  "Demacia"
+                      },
+                      {
+                          "champion":  "Poppy",
+                          "from":  "Bandle City",
+                          "to":  "Demacia"
+                      }
+                  ]
     },
     {
         "label":  "Rune Wars · 13 to 3 BN",
@@ -623,7 +700,10 @@
                             "title":  "The Shadow Door",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/nocturne-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Resurgence of Civilizations · 0 AN",
@@ -647,7 +727,10 @@
                             "title":  "Thorns of the Black Rose",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/leblanc-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Resurgence of Civilizations · 0 to 292 AN",
@@ -668,7 +751,10 @@
                             "title":  "The Tallest Daisy",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/evelynn-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Resurgence of Civilizations · 0 to 97 AN",
@@ -698,7 +784,10 @@
                             "title":  "The Cage",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/aatrox-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Resurgence of Civilizations · about 97 AN",
@@ -731,7 +820,14 @@
                             "title":  "Prayer to a Crumbling Shrine",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/morgana-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Kayle",
+                          "from":  "Demacia",
+                          "to":  "Targon"
+                      }
+                  ]
     },
     {
         "label":  "Resurgence of Civilizations · about 97 AN",
@@ -752,7 +848,10 @@
                             "title":  "The Slayer",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/poppy-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Resurgence of Civilizations · 292 AN",
@@ -773,7 +872,10 @@
                       ],
         "stories":  [
 
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Resurgence of Civilizations · 292 to 349 AN",
@@ -798,7 +900,10 @@
                             "title":  "Flesh and Stone",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/flesh-and-stone/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Resurgence of Civilizations · 349 AN",
@@ -819,7 +924,10 @@
                       ],
         "stories":  [
 
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Resurgence of Civilizations · 498 AN",
@@ -840,7 +948,10 @@
                       ],
         "stories":  [
 
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Resurgence of Civilizations · 772 AN",
@@ -868,7 +979,10 @@
                             "title":  "City of Iron and Glass",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/zaun-cityironglass/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Resurgence of Civilizations · 787 AN",
@@ -892,7 +1006,10 @@
                             "title":  "The Lucky Kraken",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/fizz-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Resurgence of Civilizations · 789 AN",
@@ -920,7 +1037,10 @@
                             "title":  "Progress Day",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/piltover-progress-day/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "First Demacian-Noxian War · 892 to 895 AN",
@@ -954,7 +1074,14 @@
                             "title":  "In the Mind of Madness",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/sion-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Sion",
+                          "from":  "Noxus",
+                          "to":  "Demacia"
+                      }
+                  ]
     },
     {
         "label":  "First Demacian-Noxian War · 895 to 942 AN",
@@ -986,7 +1113,10 @@
                             "title":  "The Weakest Heart",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/camille-weakest-heart/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · about 945 to 978 AN",
@@ -1007,7 +1137,10 @@
                       ],
         "stories":  [
 
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 978 AN",
@@ -1026,7 +1159,10 @@
                       ],
         "stories":  [
 
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 981 AN",
@@ -1047,7 +1183,10 @@
                             "title":  "Daredevil Impulse",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/samira-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 982 to 989 AN",
@@ -1089,7 +1228,10 @@
                             "title":  "Interrogation 101",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/vi-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 984 to 989 AN",
@@ -1120,7 +1262,10 @@
                             "title":  "Silence for the Damned",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/silence-for-the-damned/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 984 to 989 AN",
@@ -1177,7 +1322,10 @@
                             "title":  "Severed",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/yone-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 989 to 991 AN",
@@ -1210,7 +1358,10 @@
                             "title":  "The Black Powder Plot",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/swain-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 989 to 991 AN",
@@ -1266,7 +1417,10 @@
                             "title":  "Trial of the Masks",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/trial-of-the-masks/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 990 AN",
@@ -1287,7 +1441,14 @@
                             "title":  "Dark Kin",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/varus-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Varus",
+                          "from":  "Ionia",
+                          "to":  "Shurima"
+                      }
+                  ]
     },
     {
         "label":  "Recent History · 990 AN",
@@ -1325,7 +1486,14 @@
                             "title":  "A Sword Without a Sheath",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/a-sword-without-a-sheath-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Riven",
+                          "from":  "Noxus",
+                          "to":  "Ionia"
+                      }
+                  ]
     },
     {
         "label":  "Recent History · 990 AN",
@@ -1368,7 +1536,10 @@
                             "title":  "For Demacia",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 990 AN",
@@ -1397,7 +1568,10 @@
                             "title":  "The Tallest Daisy",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/evelynn-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 993 to 994 AN",
@@ -1434,7 +1608,10 @@
                             "title":  "Shadow and Fortune",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 995 AN",
@@ -1458,7 +1635,10 @@
                             "title":  "Trouble",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/annie-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 995 AN",
@@ -1483,7 +1663,10 @@
                             "title":  "The Axiomata",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/axiomata/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 996 AN onward",
@@ -1531,7 +1714,10 @@
                             "title":  "For Demacia",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1552,7 +1738,10 @@
                             "title":  "Brotherhood",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/yasuo-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1578,7 +1767,10 @@
                             "title":  "The Thrill of the Chase",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/caitlyn-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1597,7 +1789,10 @@
                       ],
         "stories":  [
 
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1620,7 +1815,10 @@
                             "title":  "The Whispering Doodad",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/the-whispering-doodad/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1641,7 +1839,10 @@
                             "title":  "First Steps",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/nami-first-steps/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1662,7 +1863,14 @@
                             "title":  "The Girl Who Came Back",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/kaisa-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Kai\u0027Sa",
+                          "from":  "The Void (Icathia)",
+                          "to":  "Shurima"
+                      }
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1683,7 +1891,10 @@
                             "title":  "Meet Zoe",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/zoe-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1714,7 +1925,10 @@
                             "title":  "A Piece of Shadow Cake",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/piece-of-shadow-cake/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1737,7 +1951,10 @@
                             "title":  "Son of Ur",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/urgot-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1758,7 +1975,10 @@
                             "title":  "Daredevil Impulse",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/samira-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1782,7 +2002,10 @@
                             "title":  "The Dreaming Pool",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/the-dreaming-pool/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1800,7 +2023,14 @@
                       ],
         "stories":  [
 
-                    ]
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Riven",
+                          "from":  "Ionia",
+                          "to":  "Noxus"
+                      }
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1819,7 +2049,19 @@
                       ],
         "stories":  [
 
-                    ]
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Ahri",
+                          "from":  "Ionia",
+                          "to":  "Bilgewater"
+                      },
+                      {
+                          "champion":  "Yasuo",
+                          "from":  "Ionia",
+                          "to":  "Bilgewater"
+                      }
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1840,7 +2082,10 @@
                             "title":  "The Blade of Millennia",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/kayn-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1865,7 +2110,14 @@
                             "title":  "The Man with the Steel Cane",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/jhin-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Jhin",
+                          "from":  "Ionia",
+                          "to":  "Piltover"
+                      }
+                  ]
     },
     {
         "label":  "Recent History · 996 AN",
@@ -1894,7 +2146,24 @@
                             "title":  "The Blade of Millennia",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/kayn-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Akali",
+                          "from":  "Ionia",
+                          "to":  "Piltover"
+                      },
+                      {
+                          "champion":  "Shen",
+                          "from":  "Ionia",
+                          "to":  "Piltover"
+                      },
+                      {
+                          "champion":  "Zed",
+                          "from":  "Piltover",
+                          "to":  "Ionia"
+                      }
+                  ]
     },
     {
         "label":  "Recent History · 996 to 997 AN",
@@ -1968,7 +2237,10 @@
                             "title":  "The Despoiler of Havenfall",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/despoiler-of-havenfall/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 997 AN",
@@ -1998,7 +2270,10 @@
                             "title":  "Stormbringer",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/volibear-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2019,7 +2294,10 @@
                             "title":  "The Light Bringer",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/leona-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2040,7 +2318,10 @@
                             "title":  "The Unexpected Spark",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/zeri-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2074,7 +2355,10 @@
                             "title":  "Double Down",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/twistedfate-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2104,7 +2388,14 @@
                             "title":  "The Elixir of Uloa",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/ezreal-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Ezreal",
+                          "from":  "Piltover",
+                          "to":  "Shurima"
+                      }
+                  ]
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2127,7 +2418,10 @@
                             "title":  "Son of Ur",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/urgot-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2148,7 +2442,10 @@
                             "title":  "Trouble",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/annie-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2172,7 +2469,10 @@
                             "title":  "Pinwheel",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/belveth-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2203,7 +2503,10 @@
                             "title":  "Echoes in the Stone",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/taliyah-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     },
     {
         "label":  "Recent History · 997 AN",
@@ -2234,7 +2537,14 @@
                             "title":  "Whom Does the Desert Know?",
                             "url":  "https://universe.leagueoflegends.com/en_US/story/kassadin-color-story/"
                         }
-                    ]
+                    ],
+        "moves":  [
+                      {
+                          "champion":  "Kai\u0027Sa",
+                          "from":  "Shurima",
+                          "to":  "The Void (Icathia)"
+                      }
+                  ]
     },
     {
         "label":  "Now · 997 AN",
@@ -2250,6 +2560,9 @@
         "champions":  "*",
         "stories":  [
 
-                    ]
+                    ],
+        "moves":  [
+
+                  ]
     }
 ]
